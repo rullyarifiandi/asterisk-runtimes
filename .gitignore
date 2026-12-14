@@ -17,3 +17,5 @@
 !/.github/workflows/platforms.yml
 !/build-linux.sh
 !/.github/workflows/compile.yml
+!/components.cjs
+!/upstream-*-x64-v2.json

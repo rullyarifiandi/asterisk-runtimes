@@ -2,9 +2,12 @@ name: Check x64 runtime downloads
 on:
   workflow_dispatch:
   push:
+    branches: [main, parity-x64]
     paths:
       - 'upstream-*-x64.json'
       - 'check-platform.mjs'
+      - 'components.cjs'
+      - 'upstream-*-v2.json'
       - '.github/workflows/platforms.yml'
 permissions:
   contents: read
@@ -13,11 +16,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        group: [services, tools, base]
         os: [ubuntu-24.04, windows-2025]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - run: node check-platform.mjs
+      - run: node check-platform.mjs ${{ matrix.group }}

@@ -1,0 +1,1464 @@
+{
+  "platform": "win32-x64",
+  "revision": 1797260778122,
+  "packages": {
+    "wp": [
+      {
+        "version": "v3.0.1",
+        "path": "wp",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar",
+        "sha256": "9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161",
+        "size": 5828830
+      },
+      {
+        "version": "v3.0.0",
+        "path": "wp",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.0/wp-cli-3.0.0.phar",
+        "sha256": "c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99",
+        "size": 5813269
+      },
+      {
+        "version": "v2.12.0",
+        "path": "wp",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar",
+        "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c",
+        "size": 7142777
+      },
+      {
+        "version": "v2.11.0",
+        "sha256": "a39021ac809530ea607580dbf93afbc46ba02f86b6cffd03de4b126ca53079f6",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.11.0/wp-cli-2.11.0.phar",
+        "path": "wp"
+      },
+      {
+        "version": "v2.10.0",
+        "sha256": "4c6a93cecae7f499ca481fa7a6d6d4299c8b93214e5e5308e26770dbfd3631df",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.10.0/wp-cli-2.10.0.phar",
+        "path": "wp"
+      },
+      {
+        "version": "v2.9.0",
+        "sha256": "af6b7ccc21ed0907cb504db5a059f0e120117905a6017bfdd4375cee3c93d864",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.9.0/wp-cli-2.9.0.phar",
+        "path": "wp"
+      }
+    ],
+    "adminer": [
+      {
+        "version": "6.3.2",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.3.2/adminer-6.3.2.php",
+        "sha256": "ce483970a327d069b1e07e979b1e5fe201f5ba831a6f133b16edb8e404fc8ee3",
+        "size": 588974
+      },
+      {
+        "version": "6.3.1",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.3.1/adminer-6.3.1.php",
+        "sha256": "a9aed04e4e68c4e46283804a69ee70cad4fbf23203b46470b760868b2fd9bd76",
+        "size": 586294
+      },
+      {
+        "version": "6.3.0",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.3.0/adminer-6.3.0.php",
+        "sha256": "641e1a31e8cc333a309e202ef9446e1fd38c2069ed5f9ee509b80d70089d0503",
+        "size": 584036
+      },
+      {
+        "version": "6.2.0",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.2.0/adminer-6.2.0.php",
+        "sha256": "9047c00dfc8258c6046c6720d7d201eaa0ca016fa0fc554bf0c4c137306e1c16",
+        "size": 580795
+      },
+      {
+        "version": "6.1.2",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.1.2/adminer-6.1.2.php",
+        "sha256": "b32316156bd18ffa99c1a27617142c2e5ad72260e37f15da4e9937a3dbb15f57",
+        "size": 569128
+      },
+      {
+        "version": "6.1.1",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.1.1/adminer-6.1.1.php",
+        "sha256": "49c4d400994ef74bbb1b1b4d06c05445c1ba49ba3766b9092dce157750e09303",
+        "size": 562723
+      }
+    ],
+    "composer": [
+      {
+        "version": "2.11.4",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.4/composer.phar",
+        "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+        "size": 3846884
+      },
+      {
+        "version": "2.11.3",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.3/composer.phar",
+        "sha256": "04f8b003da4e3a2459056591fbfebd02b4dc3e5adeb158616b90cf55a65113ec",
+        "size": 3820169
+      },
+      {
+        "version": "2.11.2",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.2/composer.phar",
+        "sha256": "dd158c0afd41d15fac89e1b4e47b5d42911fe316c3687cd5edac98319b25d028",
+        "size": 3815650
+      },
+      {
+        "version": "2.11.1",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.1/composer.phar",
+        "sha256": "6f1b891e1d4927d62740276c540fb490e47689e19e102c49e8da849794882f8c",
+        "size": 3797852
+      },
+      {
+        "version": "2.11.0",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.0/composer.phar",
+        "sha256": "9674f12a2a181100d889ebfd0b4510805b3e94cea57869b14b383753d602599b",
+        "size": 3786815
+      },
+      {
+        "version": "2.10.3",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.10.3/composer.phar",
+        "sha256": "7a2d379d5b8ffdaa028580ef26494c36d2feef4b178d3dd1473a4dbc5e17c8d6",
+        "size": 3642137
+      }
+    ],
+    "pie": [
+      {
+        "version": "1.6.4",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.4/pie.phar",
+        "sha256": "16e87b4e3870dc3045690afaf0b6833dab4af23b418cebd121aedb96ffe1946d",
+        "size": 9778965
+      },
+      {
+        "version": "1.6.3",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.3/pie.phar",
+        "sha256": "88292fa1406b4ded8922f30fc9413510691a143936fbb8733287bde02e41f40f",
+        "size": 9750353
+      },
+      {
+        "version": "1.6.2",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.2/pie.phar",
+        "sha256": "30e4dd8f597fb72599f3ca6129e908f3d8f53095e23f2fb5a2152bb69ace9231",
+        "size": 9750338
+      },
+      {
+        "version": "1.6.1",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.1/pie.phar",
+        "sha256": "e99400532e25cd3b65cb7b6688df93c9296a689f01bb0a4471869a3cbbac83ba",
+        "size": 9301313
+      },
+      {
+        "version": "1.6.0",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.0/pie.phar",
+        "sha256": "81041b276f4e23dfdfa6dc941e5745f9adec824a1bcf6141e226181ef43f519e",
+        "size": 9279200
+      },
+      {
+        "version": "1.5.9",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.5.9/pie.phar",
+        "sha256": "da5fb436dc7e1a9b6e08e162302f55815bb8ddda19e3422782f7c7ff3db18a9a",
+        "size": 9823471
+      }
+    ],
+    "rustfs": [
+      {
+        "version": "1.0.7",
+        "path": "rustfs.exe",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-windows-x86_64-v1.0.7.zip",
+        "sha256": "d8f58a799836d964bd16440a042028d870130288b7c0c0924471983027d8dce8",
+        "size": 121635959,
+        "native": true
+      },
+      {
+        "version": "1.0.6",
+        "path": "rustfs.exe",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.6/rustfs-windows-x86_64-v1.0.6.zip",
+        "sha256": "d718157c08ffcbc32e667176f941d6d36b37c7d73335b9f82d4d30a2d5ea5393",
+        "size": 118469926,
+        "native": true
+      },
+      {
+        "version": "1.0.5",
+        "path": "rustfs.exe",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.5/rustfs-windows-x86_64-v1.0.5.zip",
+        "sha256": "4df180336d9774ab63eeb86b99935e697967018962bbba876e67f2932fd05dff",
+        "size": 117223006,
+        "native": true
+      },
+      {
+        "version": "1.0.4",
+        "path": "rustfs.exe",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.4/rustfs-windows-x86_64-v1.0.4.zip",
+        "sha256": "2e3af0b187dd70435dfdefe5f61aae7eede5a21fc9a2a2f07e289f727adbcfa6",
+        "size": 110271038,
+        "native": true
+      },
+      {
+        "version": "1.0.3",
+        "path": "rustfs.exe",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.3/rustfs-windows-x86_64-v1.0.3.zip",
+        "sha256": "c72e573b8dbadd1b294d76b46a33ff296afde01a52c3c321da579e74edf5ed32",
+        "size": 110212735,
+        "native": true
+      },
+      {
+        "version": "1.0.2",
+        "path": "rustfs.exe",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.2/rustfs-windows-x86_64-v1.0.2.zip",
+        "sha256": "d0da79da0f81037d938f3c967a90a639822b444a189bc9d2afd6144585859933",
+        "size": 110217680,
+        "native": true
+      }
+    ],
+    "meilisearch": [
+      {
+        "version": "1.60.1",
+        "path": "meilisearch.exe",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-windows-amd64.exe",
+        "sha256": "86ce09b09df50a0705bf4872c7c09e554122af1f2b9d0ff3ccbd92370ae6e2b3",
+        "size": 351623168,
+        "native": true
+      },
+      {
+        "version": "1.60.0",
+        "path": "meilisearch.exe",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-windows-amd64.exe",
+        "sha256": "139af6b8dfc88ebf1ba25858fba33d4f08c8e076a38bb45c33244a74d3d5bdd9",
+        "size": 353390592,
+        "native": true
+      },
+      {
+        "version": "1.59.0",
+        "path": "meilisearch.exe",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-windows-amd64.exe",
+        "sha256": "3cb7767a8bd6cfc83270fe7f01abdbc0159cac5e1ada6446aa2e9d51a3b54868",
+        "size": 353376768,
+        "native": true
+      },
+      {
+        "version": "1.58.0",
+        "path": "meilisearch.exe",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-windows-amd64.exe",
+        "sha256": "9199197db4a260ca079296de89364a1e2e725703dcefc44340c36f62d3bcf8fe",
+        "size": 353333248,
+        "native": true
+      },
+      {
+        "version": "1.57.0",
+        "path": "meilisearch.exe",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.57.0/meilisearch-windows-amd64.exe",
+        "sha256": "032cd009e73a16ff77bbbf1fc911a03d6f8672f57e02d8a43310c63732bf6888",
+        "size": 353078784,
+        "native": true
+      },
+      {
+        "version": "1.56.2",
+        "path": "meilisearch.exe",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.56.2/meilisearch-windows-amd64.exe",
+        "sha256": "9434f678eeebc2d65418d4aa7b09dc99a5ccd0851927fbc0627cb23d011c1da9",
+        "size": 353019392,
+        "native": true
+      }
+    ],
+    "bun": [
+      {
+        "version": "1.4.5",
+        "path": "bun-windows-x64-baseline/bun.exe",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-baseline.zip",
+        "sha256": "3c081c73865e7a3453a9d514cc2ba3d699880621bcf67bb17241ff5194cb1d4b",
+        "size": 54438042,
+        "native": true
+      },
+      {
+        "version": "1.4.4",
+        "path": "bun-windows-x64-baseline/bun.exe",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-windows-x64-baseline.zip",
+        "sha256": "0f20ce6674d4f2dbcc8c5d59fdf99f7ba45f8c3b367e0f5781cbfa30a1c78d99",
+        "size": 54731686,
+        "native": true
+      },
+      {
+        "version": "1.4.3",
+        "path": "bun-windows-x64-baseline/bun.exe",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.3/bun-windows-x64-baseline.zip",
+        "sha256": "d7a7d3eb216614544aab0cde2d8d9f2e4e87839bf5a30a1cd11d077f02d84e0c",
+        "size": 44639910,
+        "native": true
+      },
+      {
+        "version": "1.4.2",
+        "path": "bun-windows-x64-baseline/bun.exe",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.2/bun-windows-x64-baseline.zip",
+        "sha256": "78c221c2376f79731ccf4e4af0b3bb46d81fefa3296c5abee09ad8a1b21e68c6",
+        "size": 39807490,
+        "native": true
+      },
+      {
+        "version": "1.4.1",
+        "path": "bun-windows-x64-baseline/bun.exe",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.1/bun-windows-x64-baseline.zip",
+        "sha256": "2d1871e72b28165a8574a9c91de867cbe499f55b8c75facf4fb9e42888eddba6",
+        "size": 39811787,
+        "native": true
+      },
+      {
+        "version": "1.4.0",
+        "path": "bun-windows-x64-baseline/bun.exe",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.0/bun-windows-x64-baseline.zip",
+        "sha256": "b929c54a9badb104a16dedd23aab6152c86793ae653d4e6b13983ffd0c882a66",
+        "size": 40060227,
+        "native": true
+      }
+    ],
+    "deno": [
+      {
+        "version": "2.9.9",
+        "path": "deno.exe",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
+        "sha256": "efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade",
+        "size": 44360302,
+        "native": true
+      },
+      {
+        "version": "2.9.8",
+        "path": "deno.exe",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
+        "sha256": "cba84b26e0df5ae7f74fc66b86a95b866872a86292ebd84fa1e959927edd93bf",
+        "size": 42917472,
+        "native": true
+      },
+      {
+        "version": "2.9.7",
+        "path": "deno.exe",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.7/deno-x86_64-pc-windows-msvc.zip",
+        "sha256": "a0c3101b4158d1dfb7d6a78a7bf0f3de80c96bb423c152beec8beb22786f2238",
+        "size": 42630221,
+        "native": true
+      },
+      {
+        "version": "2.9.6",
+        "path": "deno.exe",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.6/deno-x86_64-pc-windows-msvc.zip",
+        "sha256": "15e5300b0ba3c3695a7621d90160a746ec9e710228cee639afa9d580f6e3cd11",
+        "size": 42601047,
+        "native": true
+      },
+      {
+        "version": "2.9.5",
+        "path": "deno.exe",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.5/deno-x86_64-pc-windows-msvc.zip",
+        "sha256": "171efab55ac6b9881fd53ee4c20f8bf3bb1340ffc618483746909014db12216a",
+        "size": 42691248,
+        "native": true
+      },
+      {
+        "version": "2.9.4",
+        "path": "deno.exe",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.4/deno-x86_64-pc-windows-msvc.zip",
+        "sha256": "68ed08b05c56cf887e9aa509947dc3f468f7e12f47a13e5c1abd51d46d1453ef",
+        "size": 42599274,
+        "native": true
+      }
+    ],
+    "caddy": [
+      {
+        "version": "v2.11.9",
+        "path": "caddy.exe",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_amd64.zip",
+        "sha256": "ad93112d335ee687100c4c9f11bced16ca590377976b7fe7883882b9e797e472",
+        "size": 18384117,
+        "native": true
+      },
+      {
+        "version": "v2.11.8",
+        "path": "caddy.exe",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.8/caddy_2.11.8_windows_amd64.zip",
+        "sha256": "eaf062366aeba9d782af7f70edb4b49097652be1af31e8141f9f2761aa25cb1f",
+        "size": 18387917,
+        "native": true
+      },
+      {
+        "version": "v2.11.7",
+        "path": "caddy.exe",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.7/caddy_2.11.7_windows_amd64.zip",
+        "sha256": "0a1edc0b799512051c57071ce0e798d3f2cf67dc98171366f1d2b326072e3b06",
+        "size": 18479498,
+        "native": true
+      },
+      {
+        "version": "v2.11.6",
+        "path": "caddy.exe",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.6/caddy_2.11.6_windows_amd64.zip",
+        "sha256": "07429393375227eb669e449764c5245eaac8fc69fc68b2f867717af794cc1153",
+        "size": 18451523,
+        "native": true
+      },
+      {
+        "version": "v2.11.4",
+        "path": "caddy.exe",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.4/caddy_2.11.4_windows_amd64.zip",
+        "sha256": "1708333f79e274c7697285afe6d592ab39314e0b131e9ec6bea08ad27df62ebf",
+        "size": 17559418,
+        "native": true
+      },
+      {
+        "version": "v2.11.3",
+        "path": "caddy.exe",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.3/caddy_2.11.3_windows_amd64.zip",
+        "sha256": "94ba71226d30a07d8eca3f971e88222fafb13f8bc46f391ed01afd6780f9c030",
+        "size": 17489189,
+        "native": true
+      }
+    ],
+    "mailpit": [
+      {
+        "version": "v1.35.1",
+        "path": "mailpit.exe",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.35.1/mailpit-windows-amd64.zip",
+        "sha256": "9d2c3cff5066130b4ec441a6d4e8bc53bc291ad9eaaab640ae120f912d708d27",
+        "size": 11399149,
+        "native": true
+      },
+      {
+        "version": "v1.35.0",
+        "path": "mailpit.exe",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.35.0/mailpit-windows-amd64.zip",
+        "sha256": "ab7e1b51b8ba38d82ba8862ed8ca16bb2733b5490e311d741bbaf4156a3ef33b",
+        "size": 11383068,
+        "native": true
+      },
+      {
+        "version": "v1.34.1",
+        "path": "mailpit.exe",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-windows-amd64.zip",
+        "sha256": "6a562cb4d37d5806fa024e0614de7513e0b132934d47bd9b249bed1ff31eced3",
+        "size": 11348991,
+        "native": true
+      },
+      {
+        "version": "v1.34.0",
+        "path": "mailpit.exe",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.34.0/mailpit-windows-amd64.zip",
+        "sha256": "8f080d41374bf22686606374a0a483c8563c1bf29ae078179792392ff8c911d7",
+        "size": 11288840,
+        "native": true
+      },
+      {
+        "version": "v1.33.1",
+        "path": "mailpit.exe",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.33.1/mailpit-windows-amd64.zip",
+        "sha256": "0bcf8f1e7c21005b30c206064ff2f37dac602ef66774e558379d326f5673d652",
+        "size": 11186131,
+        "native": true
+      },
+      {
+        "version": "v1.33.0",
+        "path": "mailpit.exe",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.33.0/mailpit-windows-amd64.zip",
+        "sha256": "47122dd828ff80dcaef62b2952c478b178afadadf066c990489608e537121bfd",
+        "size": 11134450,
+        "native": true
+      }
+    ],
+    "cloudflared": [
+      {
+        "version": "2026.12.0",
+        "path": "cloudflared.exe",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-windows-amd64.exe",
+        "sha256": "d0e5ea55d46d0d28e5b55029f5a960b08751594634eb75e43652aeeb0082bcba",
+        "size": 55584112,
+        "native": true
+      },
+      {
+        "version": "2026.11.2",
+        "path": "cloudflared.exe",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-windows-amd64.exe",
+        "sha256": "555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113",
+        "size": 55470800,
+        "native": true
+      },
+      {
+        "version": "2026.11.1",
+        "path": "cloudflared.exe",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.1/cloudflared-windows-amd64.exe",
+        "sha256": "341deda3db5ec498a0482254d6c38c0b7cf01a30c37bb5dd95d2216d08955e35",
+        "size": 55483112,
+        "native": true
+      },
+      {
+        "version": "2026.11.0",
+        "path": "cloudflared.exe",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.0/cloudflared-windows-amd64.exe",
+        "sha256": "d5c1d82031da6253dcdcff64c944cd0fe063016edeb2e4fd088075fc9bd52d0a",
+        "size": 55397592,
+        "native": true
+      },
+      {
+        "version": "2026.10.7",
+        "path": "cloudflared.exe",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.10.7/cloudflared-windows-amd64.exe",
+        "sha256": "2493dbc168923bb3e59e5e7716f71deced92992eea9acd6e9d74f84ac7751343",
+        "size": 55390512,
+        "native": true
+      },
+      {
+        "version": "2026.10.6",
+        "path": "cloudflared.exe",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.10.6/cloudflared-windows-amd64.exe",
+        "sha256": "d521b3bf68982165f0d06d76732f22d9a105ef057ff3ae4c0986f3a23190950f",
+        "size": 55390656,
+        "native": true
+      }
+    ],
+    "silo": [
+      {
+        "version": "20261207070000.0.0",
+        "path": "silo.exe",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo_20261207070000.0.0_windows_amd64.zip",
+        "sha256": "08f06a06987f666be75ce6a197c152bb37c9cc118c720686e3a1238f6b33faf0",
+        "size": 38669502,
+        "native": true
+      },
+      {
+        "version": "20261112000000.0.0",
+        "path": "silo.exe",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo_20261112000000.0.0_windows_amd64.zip",
+        "sha256": "4064756dcea753b21480f985bde045e111e4b68a593a5ad0e4e932625574e8e0",
+        "size": 37717959,
+        "native": true
+      },
+      {
+        "version": "20261109000000.0.0",
+        "path": "silo.exe",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-09T00-00-00Z/silo_20261109000000.0.0_windows_amd64.zip",
+        "sha256": "942d4e2b00d169f419361e6d73f8bd25ba39d340860c785b3b631caef1b046c4",
+        "size": 37583947,
+        "native": true
+      },
+      {
+        "version": "20261026000000.0.0",
+        "path": "silo.exe",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-10-26T00-00-00Z/silo_20261026000000.0.0_windows_amd64.zip",
+        "sha256": "4c11b43c35d00111cdc6fa6aae6da6e695945cf77c7d8b3884059ba71c897db6",
+        "size": 35678903,
+        "native": true
+      }
+    ],
+    "mercure": [
+      {
+        "version": "1.1.8",
+        "path": "mercure.exe",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.8/mercure_Windows_x86_64.zip",
+        "sha256": "3013c36200ed66f4aed0f8ce1248128283d72df701245ed4e875e977698950d3",
+        "size": 38117258,
+        "native": true
+      },
+      {
+        "version": "1.1.7",
+        "path": "mercure.exe",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.7/mercure_Windows_x86_64.zip",
+        "sha256": "8eac9dae8438aff15115d56b7c4bd4218a2756020fedaf35c40951e85485145f",
+        "size": 37698787,
+        "native": true
+      },
+      {
+        "version": "1.1.6",
+        "path": "mercure.exe",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.6/mercure_Windows_x86_64.zip",
+        "sha256": "e01f4eabc9799abc7e2466519e56227063ffb0c9ef51a7bf836f1cd90d18b5c8",
+        "size": 37635097,
+        "native": true
+      },
+      {
+        "version": "1.1.5",
+        "path": "mercure.exe",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.5/mercure_Windows_x86_64.zip",
+        "sha256": "78c2648e41014fd7538c1d461ff000557c9fb7741a893fe9127d351ad7289d88",
+        "size": 36826123,
+        "native": true
+      },
+      {
+        "version": "1.1.4",
+        "path": "mercure.exe",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.4/mercure_Windows_x86_64.zip",
+        "sha256": "aa587c9c4c56b6fca31c503aafafb53395c9dff487e0cdf2beb5224f5988e5b0",
+        "size": 37027904,
+        "native": true
+      },
+      {
+        "version": "1.1.2",
+        "path": "mercure.exe",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.2/mercure_Windows_x86_64.zip",
+        "sha256": "0d8976aa87a5665243b30f4062fa3d7d776af3a1333a083096f595cb33d810c8",
+        "size": 36976956,
+        "native": true
+      }
+    ],
+    "gh": [
+      {
+        "version": "v2.107.0",
+        "path": "bin/gh.exe",
+        "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_amd64.zip",
+        "sha256": "c3614688f33174151507c695fecdcf6cb66455106a6c6bcd765d6b1ef71c2135",
+        "size": 15381716,
+        "native": true
+      },
+      {
+        "version": "v2.106.1",
+        "path": "bin/gh.exe",
+        "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_windows_amd64.zip",
+        "sha256": "13a7ffb0aee8d0a172a6749916dd6d7b6b5013d4c3b08ef0533c6be769f61425",
+        "size": 15357413,
+        "native": true
+      },
+      {
+        "version": "v2.106.0",
+        "path": "bin/gh.exe",
+        "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_windows_amd64.zip",
+        "sha256": "d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844",
+        "size": 15265298,
+        "native": true
+      },
+      {
+        "version": "v2.105.0",
+        "path": "bin/gh.exe",
+        "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_windows_amd64.zip",
+        "sha256": "8813a72c899900afaa10e3fec8fbc64b908c89dbfe837e95ed2fa500fc140627",
+        "size": 15212614,
+        "native": true
+      },
+      {
+        "version": "v2.104.0",
+        "path": "bin/gh.exe",
+        "url": "https://github.com/cli/cli/releases/download/v2.104.0/gh_2.104.0_windows_amd64.zip",
+        "sha256": "08c06d10482f12c478018cd259f64acbd5f625712cadf331aad19ba973c879e5",
+        "size": 15169772,
+        "native": true
+      },
+      {
+        "version": "v2.103.3",
+        "path": "bin/gh.exe",
+        "url": "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_windows_amd64.zip",
+        "sha256": "98d0cfa794721665d7973dd728c78aff7bd836d58f10f6d7a03568eccb0a22e0",
+        "size": 15197187,
+        "native": true
+      }
+    ],
+    "codex": [
+      {
+        "version": "v0.177.4",
+        "path": "codex.exe",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-x86_64-pc-windows-msvc.exe",
+        "sha256": "a7e945068d6eee4c2f6ffbaf0e7532fb1f2fbee787f87c967c0303d81a19b03b",
+        "size": 389464880,
+        "native": true
+      },
+      {
+        "version": "v0.177.3",
+        "path": "codex.exe",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-x86_64-pc-windows-msvc.exe",
+        "sha256": "93964f27dbf1e66e88abb933a8dc31e8e8985228ed3a12d001edff8753d082c2",
+        "size": 389073712,
+        "native": true
+      },
+      {
+        "version": "v0.177.1",
+        "path": "codex.exe",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.177.1/codex-x86_64-pc-windows-msvc.exe",
+        "sha256": "ab1015a9ca50a0cb7cbc97a80b7d4f8f91472a5f9d66c44db25eb357b9d56f50",
+        "size": 388978480,
+        "native": true
+      },
+      {
+        "version": "v0.176.1",
+        "path": "codex.exe",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.176.1/codex-x86_64-pc-windows-msvc.exe",
+        "sha256": "c3dd3d8f4084b7de56aae981a318519365bcc3bdff58dabbf632256d7457d259",
+        "size": 387691312,
+        "native": true
+      },
+      {
+        "version": "v0.177.0",
+        "path": "codex.exe",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.177.0/codex-x86_64-pc-windows-msvc.exe",
+        "sha256": "a467c76b4acc4a63bf9be5f41c1829dc5022a7e46597a6f01bd995c980ad2c75",
+        "size": 388983088,
+        "native": true
+      },
+      {
+        "version": "v0.175.0",
+        "path": "codex.exe",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-x86_64-pc-windows-msvc.exe",
+        "sha256": "69d0b85808aac67e80670ac1ef90f608957f8fb0460ecbb3c88c16d100c39403",
+        "size": 378520880,
+        "native": true
+      }
+    ],
+    "ftp": [
+      {
+        "version": "1.76.1",
+        "path": "rclone-v1.76.1-windows-amd64/rclone.exe",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip",
+        "sha256": "dd427474e0cdb8bf1461c742340c893f153ec7bede92e5c1c80659248ec1dfa8",
+        "size": 31728496,
+        "native": true
+      },
+      {
+        "version": "1.76.0",
+        "path": "rclone-v1.76.0-windows-amd64/rclone.exe",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-amd64.zip",
+        "sha256": "8b4fd2737ade4e70c057ef4a49deb7cffe94b0fb9d7587c189d149823f21a1dc",
+        "size": 32193987,
+        "native": true
+      },
+      {
+        "version": "1.75.2",
+        "path": "rclone-v1.75.2-windows-amd64/rclone.exe",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.75.2/rclone-v1.75.2-windows-amd64.zip",
+        "sha256": "8a9db2bad1dc79a65b3348fd857069598e2aab7cf4d118b77b1df23055aff818",
+        "size": 31634900,
+        "native": true
+      },
+      {
+        "version": "1.75.1",
+        "path": "rclone-v1.75.1-windows-amd64/rclone.exe",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.75.1/rclone-v1.75.1-windows-amd64.zip",
+        "sha256": "200eb602c126d82aa38b51e0f6b9ae837473ff99b51278d3f6f837574c494d6e",
+        "size": 31488864,
+        "native": true
+      },
+      {
+        "version": "1.75.0",
+        "path": "rclone-v1.75.0-windows-amd64/rclone.exe",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.75.0/rclone-v1.75.0-windows-amd64.zip",
+        "sha256": "203581f0a7baeae873f2347483a798c79e2eaf5c384a4e9d866aa374f1c89ac0",
+        "size": 31472895,
+        "native": true
+      },
+      {
+        "version": "1.74.4",
+        "path": "rclone-v1.74.4-windows-amd64/rclone.exe",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.74.4/rclone-v1.74.4-windows-amd64.zip",
+        "sha256": "ef097ef9de37a57feb7d9f9c7afb34148ad3c65be8025f1d8f7f521554a701ea",
+        "size": 29347029,
+        "native": true
+      }
+    ],
+    "frankenphp": [
+      {
+        "version": "1.14.1",
+        "path": "frankenphp.exe",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.14.1/frankenphp-windows-x86_64.zip",
+        "sha256": "68fa27192fb0e95b881e23666fd3f0754dd927bd874081235239ff404e6f3683",
+        "size": 63638992,
+        "native": true
+      },
+      {
+        "version": "1.14.0",
+        "path": "frankenphp.exe",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.14.0/frankenphp-windows-x86_64.zip",
+        "sha256": "12be6919ab48a48188b4047d81234ac9e64036a6ab58094999c7a6f6efb307e7",
+        "size": 63599420,
+        "native": true
+      },
+      {
+        "version": "1.13.6",
+        "path": "frankenphp.exe",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.13.6/frankenphp-windows-x86_64.zip",
+        "sha256": "076c319a28b37a428b9c757ffa11b98dfc6ede42ec064c61629d279a2a9e5ad9",
+        "size": 61121660,
+        "native": true
+      },
+      {
+        "version": "1.13.5",
+        "path": "frankenphp.exe",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.13.5/frankenphp-windows-x86_64.zip",
+        "sha256": "80ec80de9722e44341c476fe53bc8fad744866fa027f9a4c19bd4c0c554e3631",
+        "size": 60866630,
+        "native": true
+      },
+      {
+        "version": "1.13.4",
+        "path": "frankenphp.exe",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.13.4/frankenphp-windows-x86_64.zip",
+        "sha256": "22e92d1465437480ca3b6c0618a6f1d2377f7ecd5ae212ba705ed035478d72d1",
+        "size": 60433055,
+        "native": true
+      },
+      {
+        "version": "1.13.3",
+        "path": "frankenphp.exe",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.13.3/frankenphp-windows-x86_64.zip",
+        "sha256": "89b99aed53fbf8bfe718a816a987001d499bf92e2e1288e882285a8d940ba00e",
+        "size": 60415937,
+        "native": true
+      }
+    ],
+    "opencode": [
+      {
+        "version": "v2.5.1",
+        "path": "opencode.exe",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-windows-x64.zip",
+        "sha256": "0072544b2a8bc9c8abbd866c7989bf41e70e8ff003b077acec8edbe63e7fe430",
+        "size": 135743746,
+        "native": true
+      },
+      {
+        "version": "v2.5.0",
+        "path": "opencode.exe",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.0/opencode-windows-x64.zip",
+        "sha256": "fd11c8b03af5d443ffea1173b4e991e91aedafcc34005d2580cc51fbe1a35ed6",
+        "size": 135308214,
+        "native": true
+      },
+      {
+        "version": "v2.4.6",
+        "path": "opencode.exe",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.6/opencode-windows-x64.zip",
+        "sha256": "a7419f73dc9c4ec0f12ab13573d13d425346a9ea04dcb6abadda99d9eaf2bfad",
+        "size": 135228987,
+        "native": true
+      },
+      {
+        "version": "v2.4.5",
+        "path": "opencode.exe",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-windows-x64.zip",
+        "sha256": "81c16317fe4edc8cdc550219b059cf57baa585bbf63c0233700add9eefe04c20",
+        "size": 134846213,
+        "native": true
+      },
+      {
+        "version": "v2.4.4",
+        "path": "opencode.exe",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-windows-x64.zip",
+        "sha256": "17b890858f5d13a1adca08bacaf866d15baa63c46cf68ff9309493989a7ffa2d",
+        "size": 132938540,
+        "native": true
+      },
+      {
+        "version": "v2.4.3",
+        "path": "opencode.exe",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.3/opencode-windows-x64.zip",
+        "sha256": "4b78df40b66b70bb1f7c02690294d4a0467c38f4563b2f35309b402bc77ad92d",
+        "size": 132301057,
+        "native": true
+      }
+    ],
+    "postgresql@17": [
+      {
+        "version": "19.0",
+        "path": "postgresql-19.0.0-x86_64-pc-windows-msvc/bin/postgres.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/19.0.0/postgresql-19.0.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "5b0ceae52de3dbb356a2003fd95c5a323e220bab1e1b6e3ba3bb0da61f8b9ef9",
+        "size": 50076707,
+        "native": true
+      },
+      {
+        "version": "18.7-ast3",
+        "path": "postgresql-18.7.0-x86_64-pc-windows-msvc/bin/postgres.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/18.7.0/postgresql-18.7.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "64948bd862b2f9c253067d3476e971b8b31291376fb004c5c7d5d016509401f7",
+        "size": 49797717,
+        "native": true,
+        "extensions": {
+          "vector": {
+            "url": "https://github.com/1Henryc/pgvector-windows-binaries/releases/download/v0.8.7/pgvector-v0.8.7-pg18-windows-x64.zip",
+            "size": 164793,
+            "sha256": "54e767b3f6f1b9a2b61363f999d1cc090a975831b9a052487d2dca65456ee925"
+          }
+        }
+      },
+      {
+        "version": "17.12-ast3",
+        "path": "postgresql-17.12.0-x86_64-pc-windows-msvc/bin/postgres.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/17.12.0/postgresql-17.12.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "e45909100dd4d7309981054d5625e70612150999d106741d1c01a5443be918bf",
+        "size": 49403508,
+        "native": true,
+        "extensions": {
+          "vector": {
+            "url": "https://github.com/1Henryc/pgvector-windows-binaries/releases/download/v0.8.7/pgvector-v0.8.7-pg17-windows-x64.zip",
+            "size": 164989,
+            "sha256": "7174a717cfc9e10b215c43e9d7ea3ec0617881b8aeeb51b241de574da40ca31a"
+          },
+          "postgis": {
+            "url": "https://github.com/townlight/third-party/releases/download/postgis-bundle-pg17-3.6.2/postgis-bundle-pg17-3.6.2x64.zip",
+            "size": 123959035,
+            "sha256": "7ba180ee2a352987b9a2f194673652c59483b55852295ccf401dceccd8765425"
+          }
+        }
+      },
+      {
+        "version": "16.16-ast3",
+        "path": "postgresql-16.16.0-x86_64-pc-windows-msvc/bin/postgres.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/16.16.0/postgresql-16.16.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "9bd12299e754ff546cc4ceafb284c39fc65722cb1d930ded114077517a6ed855",
+        "size": 48747996,
+        "native": true,
+        "extensions": {
+          "vector": {
+            "url": "https://github.com/1Henryc/pgvector-windows-binaries/releases/download/v0.8.7/pgvector-v0.8.7-pg16-windows-x64.zip",
+            "size": 164889,
+            "sha256": "64f5582ed39602e7dbfc753674016a3e5c818a6e11266d187b83873e0417411d"
+          }
+        }
+      },
+      {
+        "version": "15.20",
+        "path": "postgresql-15.20.0-x86_64-pc-windows-msvc/bin/postgres.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/15.20.0/postgresql-15.20.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "d60356c5d111a953a0b69d98e2f009a987323ec1dca6b0bde77488fb32202f1f",
+        "size": 83461667,
+        "native": true
+      }
+    ],
+    "pgtools": [
+      {
+        "version": "19.0",
+        "path": "postgresql-19.0.0-x86_64-pc-windows-msvc/bin/pg_dump.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/19.0.0/postgresql-19.0.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "5b0ceae52de3dbb356a2003fd95c5a323e220bab1e1b6e3ba3bb0da61f8b9ef9",
+        "size": 50076707,
+        "native": true
+      },
+      {
+        "version": "18.7",
+        "path": "postgresql-18.7.0-x86_64-pc-windows-msvc/bin/pg_dump.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/18.7.0/postgresql-18.7.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "64948bd862b2f9c253067d3476e971b8b31291376fb004c5c7d5d016509401f7",
+        "size": 49797717,
+        "native": true
+      },
+      {
+        "version": "17.12",
+        "path": "postgresql-17.12.0-x86_64-pc-windows-msvc/bin/pg_dump.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/17.12.0/postgresql-17.12.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "e45909100dd4d7309981054d5625e70612150999d106741d1c01a5443be918bf",
+        "size": 49403508,
+        "native": true
+      },
+      {
+        "version": "16.16",
+        "path": "postgresql-16.16.0-x86_64-pc-windows-msvc/bin/pg_dump.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/16.16.0/postgresql-16.16.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "9bd12299e754ff546cc4ceafb284c39fc65722cb1d930ded114077517a6ed855",
+        "size": 48747996,
+        "native": true
+      },
+      {
+        "version": "15.20",
+        "path": "postgresql-15.20.0-x86_64-pc-windows-msvc/bin/pg_dump.exe",
+        "url": "https://github.com/theseus-rs/postgresql-binaries/releases/download/15.20.0/postgresql-15.20.0-x86_64-pc-windows-msvc.zip",
+        "sha256": "d60356c5d111a953a0b69d98e2f009a987323ec1dca6b0bde77488fb32202f1f",
+        "size": 83461667,
+        "native": true
+      }
+    ],
+    "php": [
+      {
+        "version": "8.6.0",
+        "path": "php-cgi.exe",
+        "url": "https://github.com/shivammathur/php-builder-windows/releases/download/php8.6/php-8.6.0-nts-Win32-vs18-x64.zip",
+        "sha256": "d4783fffe1f4ab072600daff1622a7a2df936957a787a338c59e3dbd4d846d98",
+        "size": 39660643,
+        "native": true
+      },
+      {
+        "version": "8.5.13",
+        "path": "php-cgi.exe",
+        "url": "https://github.com/shivammathur/php-builder-windows/releases/download/php8.5/php-8.5.13-nts-Win32-vs17-x64.zip",
+        "sha256": "4ae6c72bc0ca4f6b8f3e9b107874bae0135699f3aabe6c26a1f6103d040eea97",
+        "size": 36399949,
+        "native": true
+      },
+      {
+        "version": "8.4.28",
+        "path": "php-cgi.exe",
+        "url": "https://github.com/shivammathur/php-builder-windows/releases/download/php8.4/php-8.4.28-nts-Win32-vs17-x64.zip",
+        "sha256": "c1f9280588b7b6ad7b518969022f0b0175f106fab9d0639ad0e4ce7cd47ac1ed",
+        "size": 35384096,
+        "native": true
+      },
+      {
+        "version": "8.3.37",
+        "path": "php-cgi.exe",
+        "url": "https://github.com/shivammathur/php-builder-windows/releases/download/php8.3/php-8.3.37-nts-Win32-vs16-x64.zip",
+        "sha256": "38808a798485e1c0938dfcce7e942131415fc6c7834f83a5a85a4c4edb5539d6",
+        "size": 34185054,
+        "native": true
+      },
+      {
+        "version": "8.2.36",
+        "path": "php-cgi.exe",
+        "url": "https://github.com/shivammathur/php-builder-windows/releases/download/php8.2/php-8.2.36-nts-Win32-vs16-x64.zip",
+        "sha256": "0b541b7e9db3c55b9324f3f1f30f084a340657d1b57ca4f7a3acaca6b2e8a799",
+        "size": 33785611,
+        "native": true
+      }
+    ],
+    "mkcert": [
+      {
+        "version": "v1.4.4",
+        "path": "mkcert.exe",
+        "url": "https://github.com/FiloSottile/mkcert/releases/download/v1.4.4/mkcert-v1.4.4-windows-amd64.exe",
+        "sha256": "d2660b50a9ed59eada480750561c96abc2ed4c9a38c6a24d93e30e0977631398",
+        "size": 4896256,
+        "native": true
+      }
+    ],
+    "phpunit": [
+      {
+        "version": "12.5.48-ast2",
+        "path": "phpunit",
+        "url": "https://github.com/rullyarifiandi/asterisk-runtimes/releases/download/runtime-1797255215944/darwin-arm64-phpunit-12.5.48-ast2.tar.gz",
+        "size": 1042961,
+        "sha256": "31dc6b19548254ca0be6a0201c78a6ab78fdb552c6e6edbb586715b11dbbd29c",
+        "portableScript": true
+      }
+    ],
+    "phpmyadmin": [
+      {
+        "version": "5.2.3-ast2",
+        "path": "phpMyAdmin-5.2.3-all-languages/index.php",
+        "url": "https://github.com/rullyarifiandi/asterisk-runtimes/releases/download/runtime-1797255215944/darwin-arm64-phpmyadmin-5.2.3-ast2.tar.gz",
+        "size": 16228681,
+        "sha256": "f07d040e8f33b6b261c982f140685fd3ba26c977c0de794c91065c0f6c7867a6",
+        "portableScript": true
+      }
+    ],
+    "npm": [
+      {
+        "version": "12.2.3-ast2",
+        "path": "package/bin/npm-cli.js",
+        "url": "https://github.com/rullyarifiandi/asterisk-runtimes/releases/download/runtime-1797256738134/darwin-arm64-npm-12.2.3-ast2.tar.gz",
+        "size": 3708053,
+        "sha256": "7571dc19ee9eec69410626a3816d9087607a3098b5ec3d35a0f6dd46fafcd461",
+        "portableScript": true
+      }
+    ],
+    "mongo-express": [
+      {
+        "version": "1.1.0-rc-4-ast2",
+        "path": "package/app.js",
+        "url": "https://github.com/rullyarifiandi/asterisk-runtimes/releases/download/runtime-1797256738134/darwin-arm64-mongo-express-1.1.0-rc-4-ast2.tar.gz",
+        "size": 10771034,
+        "sha256": "0058d9acf5df0278d0f5bf9e672fb19de7cc01b0b4d1954506dc3dea8991c5dc",
+        "portableScript": true
+      }
+    ],
+    "yarn": [
+      {
+        "version": "v1.22.22",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.22/yarn-v1.22.22.tar.gz",
+        "path": "yarn-v1.22.22/bin/yarn.js",
+        "sha256": "88268464199d1611fcf73ce9c0a6c4d44c7d5363682720d8506f6508addf36a0",
+        "native": true
+      },
+      {
+        "version": "v1.22.21",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.21/yarn-v1.22.21.tar.gz",
+        "path": "yarn-v1.22.21/bin/yarn.js",
+        "sha256": "a55bb4e85405f5dfd6e7154a444e7e33ad305d7ca858bad8546e932a6688df08",
+        "native": true
+      },
+      {
+        "version": "v1.22.20",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.20/yarn-v1.22.20.tar.gz",
+        "path": "yarn-v1.22.20/bin/yarn.js",
+        "sha256": "b0c3b56a1f6f35ab5045336f357c03969a60b0e6bedfc06dd61eb4d9ca141a94",
+        "native": true
+      },
+      {
+        "version": "v1.22.19",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.19/yarn-v1.22.19.tar.gz",
+        "path": "yarn-v1.22.19/bin/yarn.js",
+        "sha256": "732620bac8b1690d507274f025f3c6cfdc3627a84d9642e38a07452cc00e0f2e",
+        "native": true
+      },
+      {
+        "version": "v1.22.18",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.18/yarn-v1.22.18.tar.gz",
+        "path": "yarn-v1.22.18/bin/yarn.js",
+        "sha256": "816e5c073b3d35936a398d1fe769ebbcd517298e3510b649e8fc67cd3a62e113",
+        "native": true
+      },
+      {
+        "version": "v1.22.17",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.17/yarn-v1.22.17.tar.gz",
+        "path": "yarn-v1.22.17/bin/yarn.js",
+        "sha256": "267982c61119a055ba2b23d9cf90b02d3d16c202c03cb0c3a53b9633eae37249",
+        "native": true
+      }
+    ],
+    "pnpm": [
+      {
+        "version": "11.29.1",
+        "path": "pnpm.exe",
+        "url": "https://github.com/pnpm/pnpm/releases/download/v11.29.1/pnpm-win32-x64.zip",
+        "size": 44241054,
+        "sha256": "64f013632b5805e400c7d016e5ee816f9842ede9507bc62b2fd62577cd32abc2",
+        "native": true
+      },
+      {
+        "version": "12.29.0",
+        "path": "pnpm.exe",
+        "url": "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-win32-x64.zip",
+        "size": 25974088,
+        "sha256": "0b8b9573e705d006127853a4cc4f8214d549e112600ad07d0ac2041e2a197adb",
+        "native": true
+      },
+      {
+        "version": "12.28.0",
+        "path": "pnpm.exe",
+        "url": "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-win32-x64.zip",
+        "size": 25745219,
+        "sha256": "5082ff8539cf12b5a47e860c70e474659c9947c0ef73a57dcc8f4dd1ea85c61a",
+        "native": true
+      },
+      {
+        "version": "12.27.0",
+        "path": "pnpm.exe",
+        "url": "https://github.com/pnpm/pnpm/releases/download/v12.27.0/pnpm-win32-x64.zip",
+        "size": 25707901,
+        "sha256": "0c8318242fc0e9b023d369385af8287ad48daddc3c51f5c862dbcba19bbcf674",
+        "native": true
+      },
+      {
+        "version": "12.26.0",
+        "path": "pnpm.exe",
+        "url": "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-win32-x64.zip",
+        "size": 25309214,
+        "sha256": "a69c7aad32dd39eef8f1dbb0cc06d81d12e58cd77ba9aae8f2f45ebd8895bd7d",
+        "native": true
+      },
+      {
+        "version": "12.25.1",
+        "path": "pnpm.exe",
+        "url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-win32-x64.zip",
+        "size": 24986886,
+        "sha256": "729c9e30a2d00c1d8fb36e179e7e90d1d0da885da6ce4df8c22fb393c390d101",
+        "native": true
+      }
+    ],
+    "python3": [
+      {
+        "version": "20261211",
+        "path": "python/python.exe",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.13.18%2B20261211-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+        "size": 22421509,
+        "sha256": "4a00e4412e88a7fd2ca85331432f975f1da007e125b304a36c5b21a7a443bdfc"
+      },
+      {
+        "version": "20261210",
+        "path": "python/python.exe",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.13.18%2B20261210-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+        "size": 22419837,
+        "sha256": "a70ce55205f261e3157a6768ddfc08dd71c86568a34bc61acdae22027e16d72a"
+      },
+      {
+        "version": "20261208",
+        "path": "python/python.exe",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.13.18%2B20261208-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+        "size": 22422103,
+        "sha256": "6d098792842b513c60c6e96f087257553cc705b9e06e8d7a200e10021eaf1c05"
+      },
+      {
+        "version": "20261201",
+        "path": "python/python.exe",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.13.18%2B20261201-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+        "size": 22395253,
+        "sha256": "cf57a88854708ab4db73fbc025cad94bc690edf199302e64c6dcad5723417382"
+      },
+      {
+        "version": "20261124",
+        "path": "python/python.exe",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.13.18%2B20261124-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+        "size": 22380134,
+        "sha256": "a455077dd29dd8637b3ab6d745fc0a210d3504a0dd6bd31195ce1e11a81ec9ae"
+      },
+      {
+        "version": "20261123",
+        "path": "python/python.exe",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261123/cpython-3.13.18%2B20261123-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+        "size": 22377225,
+        "sha256": "96a8324c30e163daa32fe7a865a1fbb159f4a91033aaffb0066e2c21c2330a7f"
+      }
+    ],
+    "mysql": [
+      {
+        "version": "8.4.13.1",
+        "path": "bin/mysqld.exe",
+        "url": "https://github.com/hadziqmtqn/devid-binaries/releases/download/db-2026.12.01-16/mysql-8.4.13.1-windows-x86_64.tar.gz",
+        "size": 83836611,
+        "sha256": "e6ad2b10258d06c1c598712308e3faddfd5919e33e3ac98392a2b26a7044ab8e"
+      },
+      {
+        "version": "9.7.4.1",
+        "path": "bin/mysqld.exe",
+        "url": "https://github.com/hadziqmtqn/devid-binaries/releases/download/db-2026.12.01-16/mysql-9.7.4.1-windows-x86_64.tar.gz",
+        "size": 91265753,
+        "sha256": "587df1f0f0a6ae270adaf318dd0086e4cb62835f2ab31791ddd834469714e728"
+      }
+    ],
+    "rust": [
+      {
+        "version": "1.100.1",
+        "path": "bin/rustc.exe",
+        "url": "https://github.com/Jennyand5548/rust-toolchain-mirror/releases/download/v1.100.1/rust-1.100.1-x86_64-pc-windows-msvc.tar.gz",
+        "size": 424187200,
+        "sha256": "2be1ade78ae86ea4903d6b1cc6171f093a62558092af2eff63391a15865e9928"
+      }
+    ],
+    "ollama": [
+      {
+        "version": "v0.40.22",
+        "path": "ollama.exe",
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-windows-amd64.zip",
+        "size": 1770695005,
+        "sha256": "8c07d3b7cdc20d8d5a5e129b44f2001e1bd55a06623c448ddcfa91673103f0a8"
+      }
+    ],
+    "nginx": [
+      {
+        "version": "1.31.11",
+        "path": "nginx-1.31.11/nginx.exe",
+        "url": "https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.zip",
+        "size": 2798452,
+        "sha256": "1913c83d49159b2624106da6337095d34d835056ce585b91dd3aa76178f16538"
+      },
+      {
+        "version": "1.30.9",
+        "path": "nginx-1.30.9/nginx.exe",
+        "url": "https://github.com/nginx/nginx/releases/download/release-1.30.9/nginx-1.30.9.zip",
+        "size": 2777101,
+        "sha256": "db2abd0f1a9fcee92a07ecaeb929a721fe40efe1171ea8cecb3317297791559a"
+      },
+      {
+        "version": "1.31.10",
+        "path": "nginx-1.31.10/nginx.exe",
+        "url": "https://github.com/nginx/nginx/releases/download/release-1.31.10/nginx-1.31.10.zip",
+        "size": 2797066,
+        "sha256": "f1ce5ab677b51bff3f40be1a696b7aa8c959897d8148ed824faee8f0a3a3a22a"
+      },
+      {
+        "version": "1.30.8",
+        "path": "nginx-1.30.8/nginx.exe",
+        "url": "https://github.com/nginx/nginx/releases/download/release-1.30.8/nginx-1.30.8.zip",
+        "size": 2775867,
+        "sha256": "ccd0c03ff665d4534e6595e455624ededc9eeb11a81a6a128920fcc928be1151"
+      },
+      {
+        "version": "1.31.9",
+        "path": "nginx-1.31.9/nginx.exe",
+        "url": "https://github.com/nginx/nginx/releases/download/release-1.31.9/nginx-1.31.9.zip",
+        "size": 2797360,
+        "sha256": "6902ed577b34c0dfc744cdc28a4ebfcb3b73712e015fbd2aef2c3bfbab20dba5"
+      },
+      {
+        "version": "1.30.7",
+        "path": "nginx-1.30.7/nginx.exe",
+        "url": "https://github.com/nginx/nginx/releases/download/release-1.30.7/nginx-1.30.7.zip",
+        "size": 2775743,
+        "sha256": "204bb1685b777d7124e9afba2a1dc51edb0eccdfb366262186eb55803a382e02"
+      }
+    ],
+    "httpd": [
+      {
+        "version": "2.4.72",
+        "path": "bin/httpd.exe",
+        "url": "https://github.com/ServBay/Apache-Windows-Portable/releases/download/apache-2.4.72-win-x64/apache-2.4.72-win-x64.zip",
+        "size": 17105553,
+        "sha256": "4ac8ea852e0d807b5b099ac400d3966206b10a1ffec25dcec84ca0f958c8bb62"
+      },
+      {
+        "version": "2.4.71",
+        "path": "bin/httpd.exe",
+        "url": "https://github.com/ServBay/Apache-Windows-Portable/releases/download/apache-2.4.71-win-x64/apache-2.4.71-win-x64.zip",
+        "size": 20960500,
+        "sha256": "f7ab9fe690c8a7857a6ac990f27d0ad43b834096888b255bf5e659d6ff3c06c0"
+      },
+      {
+        "version": "2.4.70",
+        "path": "bin/httpd.exe",
+        "url": "https://github.com/ServBay/Apache-Windows-Portable/releases/download/apache-2.4.70-win-x64/apache-2.4.70-win-x64.zip",
+        "size": 20959559,
+        "sha256": "b895f533b7f74bb7657805f8300691024de0dc1f0323413841abe3356c1866b6"
+      },
+      {
+        "version": "2.4.69",
+        "path": "bin/httpd.exe",
+        "url": "https://github.com/ServBay/Apache-Windows-Portable/releases/download/apache-2.4.69-win-x64/apache-2.4.69-win-x64.zip",
+        "size": 20948557,
+        "sha256": "bf5338dbf66b98d2b355e263f8e6a00e0ad5da1b00b24650933838f354af73de"
+      },
+      {
+        "version": "2.4.68",
+        "path": "bin/httpd.exe",
+        "url": "https://github.com/ServBay/Apache-Windows-Portable/releases/download/apache-2.4.68-win-x64/apache-2.4.68-win-x64.zip",
+        "size": 20944657,
+        "sha256": "8c0a5642019e738efa167e6e481af0b9ae32c0789dfabf17fee37aaaeb98c8cd"
+      },
+      {
+        "version": "2.4.66",
+        "path": "bin/httpd.exe",
+        "url": "https://github.com/ServBay/Apache-Windows-Portable/releases/download/apache-2.4.66-win-x64/apache-2.4.66-win-x64.zip",
+        "size": 20419687,
+        "sha256": "539cd76c66e5a4a9457a0337fe7ed959416c3f0b7ae19324e2723d3da999d0c3"
+      }
+    ],
+    "git": [
+      {
+        "version": "2.56.1.2",
+        "path": "cmd/git.exe",
+        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip",
+        "size": 52686313,
+        "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28"
+      },
+      {
+        "version": "2.56.1",
+        "path": "cmd/git.exe",
+        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/MinGit-2.56.1-64-bit.zip",
+        "size": 39849768,
+        "sha256": "4a92850b6e917da4fd010669b614b55dccf5b0ec333a534cc4be4700dfefdafd"
+      },
+      {
+        "version": "2.56.0.4",
+        "path": "cmd/git.exe",
+        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/MinGit-2.56.0.4-64-bit.zip",
+        "size": 39846926,
+        "sha256": "e3bf78351fe777fba47ddee5950082f8a98bb0f02604fdc7ba3ee2cb68ffa877"
+      },
+      {
+        "version": "2.56.0.3",
+        "path": "cmd/git.exe",
+        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.3/MinGit-2.56.0.3-64-bit.zip",
+        "size": 39854943,
+        "sha256": "2e5619966e588fde5f8122c5557cad50c0fbafcaed736689f40ec1dfb1d78ea7"
+      },
+      {
+        "version": "2.56.0.2",
+        "path": "cmd/git.exe",
+        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.2/MinGit-2.56.0.2-64-bit.zip",
+        "size": 39806486,
+        "sha256": "da35e72aa21c005a5a0d298cfbae110bc1609a815730ea0dde84b01a1b3cd3be"
+      },
+      {
+        "version": "2.56.0",
+        "path": "cmd/git.exe",
+        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.1/MinGit-2.56.0-64-bit.zip",
+        "size": 39602073,
+        "sha256": "064b440ff870ed5198527e8f3a92cdf5bd2fd0fedf5e718af95e3fdaddeff718"
+      }
+    ],
+    "valkey": [
+      {
+        "version": "9.1.3",
+        "path": "Valkey-9.1.3-win64/bin/valkey-server.exe",
+        "url": "https://github.com/SamuelMarks/valkey-windows/releases/download/9.1.3/Valkey-9.1.3-win64.zip",
+        "size": 10516102,
+        "sha256": "ea44972a994e468049426ab1e2285d458ad49dae718b6c014a28417e7ea790a7"
+      },
+      {
+        "version": "9.1.2",
+        "path": "Valkey-9.1.2-win64/bin/valkey-server.exe",
+        "url": "https://github.com/SamuelMarks/valkey-windows/releases/download/9.1.2/Valkey-9.1.2-win64.zip",
+        "size": 9655584,
+        "sha256": "6049b4fded14a3a2c2abdd93635c6a26f586f9b3e5c3d2bf64f2f4fd9f9e4802"
+      },
+      {
+        "version": "9.1.1",
+        "path": "Valkey-9.1.1-win64/bin/valkey-server.exe",
+        "url": "https://github.com/SamuelMarks/valkey-windows/releases/download/9.1.1/Valkey-9.1.1-win64.zip",
+        "size": 9656111,
+        "sha256": "1a068bd0a00ad64635a3c2bb66737676a1d198b22f93dd8e7e5e6665c05c79ae"
+      }
+    ],
+    "redis": [
+      {
+        "version": "8.12.2",
+        "path": "Redis-8.12.2-Windows-x64-msys2/redis-server.exe",
+        "url": "https://github.com/redis-windows/redis-windows/releases/download/8.12.2/Redis-8.12.2-Windows-x64-msys2.zip",
+        "size": 16070695,
+        "sha256": "885bbe7c561448d65b7330a74b173a215a9003ef6299eaf765d6e0f9f775c16a"
+      },
+      {
+        "version": "8.12.1",
+        "path": "Redis-8.12.1-Windows-x64-msys2/redis-server.exe",
+        "url": "https://github.com/redis-windows/redis-windows/releases/download/8.12.1/Redis-8.12.1-Windows-x64-msys2.zip",
+        "size": 16071001,
+        "sha256": "4483fe095a9c72f1f2cded83e219a35e24d54edd2b5e36b25474823b5ba92723"
+      },
+      {
+        "version": "8.12.0",
+        "path": "Redis-8.12.0-Windows-x64-msys2/redis-server.exe",
+        "url": "https://github.com/redis-windows/redis-windows/releases/download/8.12.0/Redis-8.12.0-Windows-x64-msys2.zip",
+        "size": 16012401,
+        "sha256": "867e67057399f016ca836379cfffba4f7ba6aeb410227f85c465071235f83140"
+      },
+      {
+        "version": "8.10.3",
+        "path": "Redis-8.10.3-Windows-x64-msys2/redis-server.exe",
+        "url": "https://github.com/redis-windows/redis-windows/releases/download/8.10.3/Redis-8.10.3-Windows-x64-msys2.zip",
+        "size": 14036243,
+        "sha256": "af16df340525b431e9ec8dabfd625d5e7a233f82805b5418819904ea909c447f"
+      },
+      {
+        "version": "8.10.2",
+        "path": "Redis-8.10.2-Windows-x64-msys2/redis-server.exe",
+        "url": "https://github.com/redis-windows/redis-windows/releases/download/8.10.2/Redis-8.10.2-Windows-x64-msys2.zip",
+        "size": 13938657,
+        "sha256": "7c8cebd50347eaa1d9e784da842ed47a4f33394637835531d6614777b950ee85"
+      },
+      {
+        "version": "8.8.3",
+        "path": "Redis-8.8.3-Windows-x64-msys2/redis-server.exe",
+        "url": "https://github.com/redis-windows/redis-windows/releases/download/8.8.3/Redis-8.8.3-Windows-x64-msys2.zip",
+        "size": 13619667,
+        "sha256": "c2ebc76c007a12c96d7dd64e252a194d9e6a06fe801dfb834ca071314fd662e7"
+      }
+    ],
+    "memcached": [
+      {
+        "version": "1.6.45",
+        "path": "Memcached-1.6.45-win64/bin/memcached.exe",
+        "url": "https://github.com/SamuelMarks/memcached-windows/releases/download/v1.6.45/Memcached-1.6.45-win64.zip",
+        "size": 7815263,
+        "sha256": "4b8629dcf8d05cd9c5f173085e172eff62eb91ec13b7f86d6fb3e79fb5d1c02f"
+      }
+    ],
+    "mariadb": [
+      {
+        "version": "13.2.1-preview",
+        "path": "mariadb-13.2.1-winx64/bin/mariadbd.exe",
+        "url": "https://github.com/markusfoo/mariadb-windows-builds/releases/download/v13.2.1/mariadb-13.2.1-winx64-generic.zip",
+        "size": 77192312,
+        "sha256": "a7ebb151c607eac0b1ee21bb30aa5d363c201e3f8f29a8513bfb057878e3e9e5"
+      }
+    ],
+    "minio": [
+      {
+        "version": "2025.10.15",
+        "path": "minio.exe",
+        "url": "https://github.com/rullyarifiandi/asterisk-runtimes/releases/download/components-x64-20261214/minio-2025.10.15-windows-x64.tar.gz",
+        "size": 65475119,
+        "sha256": "b6d9aa4141e864cb9baab848a0dfa0c7f9f94bab6054ba1fa9fe68322c7e13ce"
+      }
+    ]
+  },
+  "signature": "23O9oQ5Af9PwY2ci0UI+NTfLBYVD9YoSwZOhgxk9AH2XhRQ3lbYsq31fQ8ibs8Mc82DsDyMIV5qpKyznCpcqCA=="
+}
