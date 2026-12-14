@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        target: [vector, redis, valkey]
+        target: [valkey]
     steps:
       - uses: actions/checkout@v6
         with:

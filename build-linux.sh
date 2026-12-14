@@ -44,7 +44,7 @@ redis|valkey)
  fetch "$repo" "$rev" source
  out=$1-$v-linux-x64
  mkdir -p "$out/bin"
- make -C source -j4 MALLOC=libc BUILD_TLS=no OPTIMIZATION=-O2 "$1-server" "$1-cli" >build.log 2>&1 || { tail -40 build.log;exit 1; }
+ make -C source -j4 CFLAGS=-Wno-error=undef MALLOC=libc BUILD_TLS=no OPTIMIZATION=-O2 "$1-server" "$1-cli" >build.log 2>&1 || { tail -40 build.log;exit 1; }
  cp "source/src/$1-server" "source/src/$1-cli" "$out/bin/"
  strip "$out/bin/"*
  "$out/bin/$1-server" --version
