@@ -79,10 +79,10 @@ module.exports = async function probe(id, bin, root, run, cli) {
     case "phpmyadmin":
     case "adminer": {
       const ext = join(dirname(cli), "ext");
-      args = win
+      const ini = join(dir, "php.ini");
+      const settings = win
         ? [
-            "-d",
-            "extension_dir=" + ext,
+            'extension_dir="' + norm(ext) + '"',
             ...[
               "mysqli",
               "mbstring",
@@ -94,21 +94,23 @@ module.exports = async function probe(id, bin, root, run, cli) {
               "zip",
             ]
               .filter((x) => fs.existsSync(join(ext, "php_" + x + ".dll")))
-              .flatMap((x) => ["-d", "extension=" + x]),
+              .map((x) => "extension=" + x),
           ]
         : [];
-      // Keep PHP 8.6 deprecation notices out of the response and session headers.
       if (id === "phpmyadmin")
-        args.push(
-          "-d",
-          "display_errors=0",
-          "-d",
-          "log_errors=1",
-          "-d",
-          "error_reporting=8191",
-          "-d",
+        settings.push(
+          "display_errors=Off",
+          "log_errors=On",
+          "error_reporting=E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED",
           "output_buffering=65536",
         );
+      fs.writeFileSync(ini, settings.join("\n") + "\n");
+      args = ["-c", ini];
+      run(cli, [
+        ...args,
+        "-r",
+        'if (!extension_loaded("mysqli") || !extension_loaded("sodium") || !extension_loaded("mbstring")) exit(1);',
+      ]);
       if (id === "phpmyadmin")
         fs.writeFileSync(
           join(dirname(bin), "config.inc.php"),
