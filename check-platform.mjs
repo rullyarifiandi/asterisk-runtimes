@@ -316,7 +316,12 @@ for (const [id, list] of Object.entries({
         ].includes(id)
       ? "tools"
       : "base";
-  if (process.argv[2] && process.argv[2] !== group) continue;
+  if (
+    process.argv[2] === "admin"
+      ? id !== "phpmyadmin"
+      : process.argv[2] && process.argv[2] !== group
+  )
+    continue;
   for (const row of list.slice(
     0,
     ["php", "postgresql@17", "node"].includes(id) ? list.length : 1,

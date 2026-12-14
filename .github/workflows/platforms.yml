@@ -2,7 +2,7 @@ name: Check x64 runtime downloads
 on:
   workflow_dispatch:
   push:
-    branches: [main, parity-x64]
+    branches: [main, parity-x64, php-win]
     paths:
       - 'upstream-*-x64.json'
       - 'check-platform.mjs'
@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        group: [services, tools, base]
+        group: ${{ fromJSON(github.ref_name == 'php-win' && '["admin"]' || '["services", "tools", "base"]') }}
         os: [ubuntu-24.04, windows-2025]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 15

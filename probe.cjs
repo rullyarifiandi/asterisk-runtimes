@@ -87,6 +87,7 @@ module.exports = async function probe(id, bin, root, run, cli) {
               "mysqli",
               "mbstring",
               "openssl",
+              "sodium",
               "curl",
               "pdo_mysql",
               "pdo_pgsql",
@@ -104,7 +105,7 @@ module.exports = async function probe(id, bin, root, run, cli) {
           "-d",
           "log_errors=1",
           "-d",
-          "error_reporting=E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED",
+          "error_reporting=8191",
         );
       if (id === "phpmyadmin")
         fs.writeFileSync(
@@ -132,7 +133,8 @@ module.exports = async function probe(id, bin, root, run, cli) {
               body
                 .replace(/<[^>]*>/g, "")
                 .trim()
-                .slice(0, 170),
+                .replace(/\s+/g, " ")
+                .slice(-280),
           );
       };
       break;
