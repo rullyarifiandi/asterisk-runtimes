@@ -78,33 +78,8 @@ module.exports = async function probe(id, bin, root, run, cli) {
   switch (id) {
     case "phpmyadmin":
     case "adminer": {
-      const ext = join(dirname(cli), "ext");
       const ini = join(dir, "php.ini");
-      const settings = win
-        ? [
-            'extension_dir="' + norm(ext) + '"',
-            ...[
-              "mysqli",
-              "mbstring",
-              "openssl",
-              "sodium",
-              "curl",
-              "pdo_mysql",
-              "pdo_pgsql",
-              "zip",
-            ]
-              .filter((x) => fs.existsSync(join(ext, "php_" + x + ".dll")))
-              .map((x) => "extension=" + x),
-          ]
-        : [];
-      if (id === "phpmyadmin")
-        settings.push(
-          "display_errors=Off",
-          "log_errors=On",
-          "error_reporting=E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED",
-          "output_buffering=65536",
-        );
-      fs.writeFileSync(ini, settings.join("\n") + "\n");
+      require("./components.cjs").adminIni(cli, id, ini);
       args = ["-c", ini];
       run(cli, [
         ...args,
@@ -126,22 +101,6 @@ module.exports = async function probe(id, bin, root, run, cli) {
           signal: AbortSignal.timeout(3000),
         });
         const body = await res.text();
-        if (
-          id === "phpmyadmin" &&
-          !body.toLowerCase().includes("password") &&
-          !check.reported
-        ) {
-          check.reported = true;
-          console.log(
-            "PHP diagnostics",
-            run(cli, [
-              ...args.slice(0, -4),
-              "-r",
-              'echo PHP_VERSION," ",error_reporting()," ",ini_get("display_errors")," ",ini_get("output_buffering")," ",php_ini_loaded_file();',
-            ]),
-            body.replace(/<[^>]*>/g, "").slice(-520),
-          );
-        }
         if (
           !res.ok ||
           !body.toLowerCase().includes(id) ||

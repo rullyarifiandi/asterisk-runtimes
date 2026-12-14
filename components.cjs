@@ -84,3 +84,35 @@ function projectionEnv(bin) {
   return proj ? { PROJ_DATA: proj, PROJ_LIB: proj } : {};
 }
 module.exports = { overlay, rust, projectionEnv };
+
+// A private PHP configuration for the bundled database tools.
+module.exports.adminIni = function adminIni(cli, id, ini) {
+  const ext = join(dirname(cli), "ext");
+
+  const settings =
+    process.platform === "win32"
+      ? [
+          'extension_dir="' + ext.replaceAll("\\", "/") + '"',
+          ...[
+            "mysqli",
+            "mbstring",
+            "openssl",
+            "sodium",
+            "curl",
+            "pdo_mysql",
+            "pdo_pgsql",
+            "zip",
+          ]
+            .filter((x) => fs.existsSync(join(ext, "php_" + x + ".dll")))
+            .map((x) => "extension=" + x),
+        ]
+      : [];
+  if (id === "phpmyadmin")
+    settings.push(
+      "display_errors=Off",
+      "log_errors=On",
+      "error_reporting=E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED",
+      "output_buffering=65536",
+    );
+  fs.writeFileSync(ini, settings.join("\n") + "\n");
+};
