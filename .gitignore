@@ -20,3 +20,4 @@
 !/components.cjs
 !/upstream-*-x64-v2.json
 !/probe.cjs
+!/.github/workflows/event.yml
