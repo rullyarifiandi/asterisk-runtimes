@@ -37,6 +37,21 @@ Open the [macOS release](https://github.com/rullyarifiandi/asterisk-runtimes/rel
 
 This product includes PHP software, freely available from <http://www.php.net/software/>. This software is based in part on the work of the Independent JPEG Group. The PL/pgSQL debugger API is copyright 2004–2024 EnterpriseDB Corporation under the [Artistic License 2.0](https://opensource.org/license/artistic-2-0). Its source and README are in the PostgreSQL source archive.
 
+### Additional developer tools and services
+
+The [next Apple Silicon release](https://github.com/rullyarifiandi/asterisk-runtimes/releases/tag/runtime-1797256738134) adds the following eleven packages. Download source assets from the same tag as the binary. The release's signed `staged.json` lists their digests. Licenses are included with each package, including in `ASTERISK-NOTICES`. All programs retain their original terms.
+
+| Package | Distribution details |
+| --- | --- |
+| PostgreSQL CLI 17.12 | The `pgtools` package includes pg_dump, pg_restore, psql and other clients with their runtime libraries from Postgres.app 3.0. See the [PostgreSQL source archive](https://github.com/rullyarifiandi/asterisk-runtimes/releases/download/runtime-1797255215944/sources-postgresql-17.12.tar). |
+| Python 3.13.18 | The version identifier uses the python-build-standalone release date 20261211. CPython, pip and dependency licenses are included. This portable interpreter does not install a system Python framework. |
+| Rust 1.100.1 | Includes rustc, Cargo and the standard library. The source archive is `sources-rust-1.100.1.tar.xz`. See share/doc/rust and share/doc/cargo for component notices. |
+| npm 12.2.3 | Standard npm distribution with a separate launcher. Get [the standard package](https://registry.npmjs.org/npm/-/npm-12.2.3.tgz) or extract npm.tgz from `sources-native.tar`. Requires Node.js. |
+| WP-CLI 3.0.1 and PIE 1.6.4 | PHP command line programs. `sources-native.tar` contains the projects, dependency sources and php-sources.json. |
+| Mongo Express 1.1.0-rc-4 | Release candidate with bundled dependencies. Requires Node.js and MongoDB. Project source in `sources-native.tar`. |
+| Mercure 1.1.8, MinIO 2025-10-15 and Silo 2026-12-07 | Independent AGPL services. Retain the notices and review the network and source provisions before deploying or redistributing. For source download both `sources-native.tar` and `sources-go-modules.tar`. The latter contains build information and module archives verified against the binary module lists. |
+| Ollama 0.40.22 | CLI and native libraries. No model weights. See the included notices and both Go source assets above. |
+
 ## Publish a reviewed build
 
 Review redistribution rights, sources, notices and dependencies for each version. Place only the reviewed archives in a dedicated directory. Use a separate JSON file with the same platform, package and version arrays as `catalog.json` under `platforms`. Each input row needs `version`, `filename`, `path` and the HTTPS upstream `url`. Include a distribution notice in each package. The publisher accepts only the reviewed package names and platform listed in the script.

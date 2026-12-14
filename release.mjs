@@ -183,7 +183,7 @@ function stage() {
 }
 const inventoryFile = "staged.json";
 const reviewed = new Set(
-  "adminer caddy cloudflared codex composer ftp gh git httpd mailpit mariadb memcached mkcert mongodb mysql nginx php phpmyadmin phpunit pnpm postgresql@17 redis valkey yarn".split(
+  "adminer caddy cloudflared codex composer ftp gh git httpd mailpit mariadb memcached mercure minio mkcert mongo-express mongodb mysql nginx npm ollama pgtools php phpmyadmin phpunit pie pnpm postgresql@17 python3 redis rust silo valkey wp yarn".split(
     " ",
   ),
 );
@@ -225,6 +225,9 @@ function expectedAssets(doc, inventory) {
         assert(reviewed.has(id) && platform === "darwin-arm64");
         const version = v.version.replace(/^v/, "").replace(/-ast[0-9]+$/, "");
         const base = id.split("@")[0];
+        if (["minio", "silo", "mercure", "ollama"].includes(id))
+          required.add("sources-go-modules.tar");
+        if (id === "rust") required.add("sources-rust-" + version + ".tar.xz");
         if (
           [
             "postgresql",
@@ -278,7 +281,14 @@ function stageAssets() {
       const versions = (doc.platforms[platform][id] ??= []);
       const fresh = [];
       for (const { filename, version, path, url } of list) {
-        assert(/^v?\d+(?:\.\d+)+-ast[1-9]\d*$/.test(version));
+        assert(typeof version === "string" && version.length <= 91);
+        const format =
+          id === "python3"
+            ? /^\d{8}-ast[1-9]\d*$/
+            : id === "mongo-express"
+              ? /^\d+\.\d+\.\d+(?:-rc-\d+)?-ast[1-9]\d*$/
+              : /^v?\d+(?:\.\d+)+-ast[1-9]\d*$/;
+        assert(format.test(version), version);
         assert.equal(filename, id + "-" + version + ".tar.gz");
         assert(
           ![...versions, ...fresh].some((v) => v.version === version),

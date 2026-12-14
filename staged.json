@@ -1,34 +1,18 @@
 {
-  "tag": "runtime-1797255215944",
+  "tag": "runtime-1797256738134",
   "sources": {
-    "sources-mariadb-11.8.3.tar.gz": {
-      "size": 119640174,
-      "sha256": "1014a85c768de8f9e9c6d4bf0b42617f3b1588be1ad371f71674ea32b87119c0"
-    },
-    "sources-mongodb-7.0.14.tar.gz": {
-      "size": 87128519,
-      "sha256": "94b49d6e52f03aea83d2a7abcd03aca63044f99c1fc393bbccc2a94385869420"
-    },
-    "sources-mysql-8.4.13.tar.gz": {
-      "size": 479316148,
-      "sha256": "f6ddc7f7fb6462bab8b533b13c06af3fff57fa9ca12259b81ab13cd9930b9d58"
+    "sources-go-modules.tar": {
+      "size": 807945728,
+      "sha256": "57a77875965a0e0769cecb9f203384d9307131e1fb01ec5c7529f877ef63a3d1"
     },
     "sources-native.tar": {
-      "size": 171190784,
-      "sha256": "ef222940e0b74104e93465040f1f843c6e401bcc5afdbb9dec455bf45f2a667b"
+      "size": 80518144,
+      "sha256": "601e68c085c9fd48b1d8a2117ce8f125455c4a3840f7fdeb639f9a9d1df36fc7"
     },
-    "sources-phpmyadmin-5.2.3.tar.xz": {
-      "size": 20148540,
-      "sha256": "df1e7a4363db80af7916f4c6b7ceb25457baf50b3647c05b48ef59199be075e0"
-    },
-    "sources-postgresql-17.12.tar": {
-      "size": 351655424,
-      "sha256": "cf69a84b6c77f9a394f6f948798917aad93f9927efef5e8a0bbdb549f30b838f"
-    },
-    "sources-redis-7.4.2.tar.gz": {
-      "size": 3533864,
-      "sha256": "4ddebbf09061cbb589011786febdb34f29767dd7f89dbe712d2b68e808af6a1f"
+    "sources-rust-1.100.1.tar.xz": {
+      "size": 263344852,
+      "sha256": "0478d9d8c0e462dfc51bc277c77dab80de8f93d83a39ad8f258bf92e6678a5ad"
     }
   },
-  "signature": "ZabCEWt6nPvSznoVMmp9MIJW0A0cMeC8Evo98CCEBNJUn0pp1gCgitoVPf7YOFEubba26lfUzyoqdnxaSVZZAQ=="
+  "signature": "/3wvfedpvrIDBF4SuB3FcRY65P12nz2hClt/JrymxB4CbgMN774oJPjvYlR8jGr65dwtUiPM0BkB8qrmQ2cTCA=="
 }

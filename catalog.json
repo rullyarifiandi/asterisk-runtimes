@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1797255215944,
+  "revision": 1797256738134,
   "platforms": {
     "darwin-arm64": {
       "node": [
@@ -317,6 +317,127 @@
           "tag": "runtime-1797255215944",
           "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.tar.gz"
         }
+      ],
+      "npm": [
+        {
+          "version": "12.2.3-ast2",
+          "filename": "npm-12.2.3-ast2.tar.gz",
+          "path": "commands/npm",
+          "size": 3708053,
+          "sha256": "7571dc19ee9eec69410626a3816d9087607a3098b5ec3d35a0f6dd46fafcd461",
+          "tag": "runtime-1797256738134",
+          "url": "https://registry.npmjs.org/npm/-/npm-12.2.3.tgz"
+        }
+      ],
+      "python3": [
+        {
+          "version": "20261211-ast2",
+          "filename": "python3-20261211-ast2.tar.gz",
+          "path": "python/bin/python3.13",
+          "size": 23981711,
+          "sha256": "0c13a1b91f33b4b4fbc01cd83361f3a8d4754e7d6b17cc93393cc66b878d3d80",
+          "tag": "runtime-1797256738134",
+          "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.13.18%2B20261211-aarch64-apple-darwin-install_only_stripped.tar.gz"
+        }
+      ],
+      "wp": [
+        {
+          "version": "v3.0.1-ast2",
+          "filename": "wp-v3.0.1-ast2.tar.gz",
+          "path": "wp",
+          "size": 1419099,
+          "sha256": "55f934b8206ce5f34e10e4cab8bc27421545050a56627b0fc39fb6f70bc0b5f2",
+          "tag": "runtime-1797256738134",
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar"
+        }
+      ],
+      "pie": [
+        {
+          "version": "1.6.4-ast2",
+          "filename": "pie-1.6.4-ast2.tar.gz",
+          "path": "pie",
+          "size": 2020241,
+          "sha256": "536acc192278a740c50fbaecb99ec84e0299c339fc83e5b6ef8a8f8a328a077f",
+          "tag": "runtime-1797256738134",
+          "url": "https://github.com/php/pie/releases/download/1.6.4/pie.phar"
+        }
+      ],
+      "mongo-express": [
+        {
+          "version": "1.1.0-rc-4-ast2",
+          "filename": "mongo-express-1.1.0-rc-4-ast2.tar.gz",
+          "path": "package/app.js",
+          "size": 10771034,
+          "sha256": "0058d9acf5df0278d0f5bf9e672fb19de7cc01b0b4d1954506dc3dea8991c5dc",
+          "tag": "runtime-1797256738134",
+          "url": "https://registry.npmjs.org/mongo-express/-/mongo-express-1.1.0-rc-4.tgz"
+        }
+      ],
+      "rust": [
+        {
+          "version": "1.100.1-ast2",
+          "filename": "rust-1.100.1-ast2.tar.gz",
+          "path": "bin/rustc",
+          "size": 158436555,
+          "sha256": "34233547927b929a656b4ff9782090cd500533f2a21740e793a9a698f99924e9",
+          "tag": "runtime-1797256738134",
+          "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-aarch64-apple-darwin.tar.xz"
+        }
+      ],
+      "pgtools": [
+        {
+          "version": "17.12-ast2",
+          "filename": "pgtools-17.12-ast2.tar.gz",
+          "path": "bin/pg_dump",
+          "size": 8055615,
+          "sha256": "e8655221961925e8116dc5531eb346da6659e8ecb8b3570d535736b77bcc34d5",
+          "tag": "runtime-1797256738134",
+          "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v3.0/Postgres-3.0-14-15-16-17-18-19.dmg"
+        }
+      ],
+      "mercure": [
+        {
+          "version": "1.1.8-ast2",
+          "filename": "mercure-1.1.8-ast2.tar.gz",
+          "path": "mercure",
+          "size": 38100744,
+          "sha256": "69471654a72c9e90ab713a883519369c4a4da7c726cbabe4ad6d1ec4b384ca3b",
+          "tag": "runtime-1797256738134",
+          "url": "https://github.com/dunglas/mercure/releases/download/v1.1.8/mercure_Darwin_arm64.tar.gz"
+        }
+      ],
+      "ollama": [
+        {
+          "version": "v0.40.22-ast2",
+          "filename": "ollama-v0.40.22-ast2.tar.gz",
+          "path": "ollama",
+          "size": 214035712,
+          "sha256": "e328e815f726814e5179f53ea0c7a5d90f2ad67811cadc2ff0504278c6c60cbd",
+          "tag": "runtime-1797256738134",
+          "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-darwin.tgz"
+        }
+      ],
+      "minio": [
+        {
+          "version": "2025.10.15-ast2",
+          "filename": "minio-2025.10.15-ast2.tar.gz",
+          "path": "minio",
+          "size": 39668790,
+          "sha256": "33840a44bc8cce04ff476110561e28b3c51cc11d9a1485957ffbbc3963b0779d",
+          "tag": "runtime-1797256738134",
+          "url": "https://github.com/minio/minio/archive/refs/tags/RELEASE.2025-10-15T17-29-55Z.tar.gz"
+        }
+      ],
+      "silo": [
+        {
+          "version": "20261207070000.0.0-ast2",
+          "filename": "silo-20261207070000.0.0-ast2.tar.gz",
+          "path": "silo",
+          "size": 37579309,
+          "sha256": "4bdefc7a9655eb89f9466558ea014814573f63d212c48e8ca3bab2155c37ea74",
+          "tag": "runtime-1797256738134",
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo_20261207070000.0.0_darwin_arm64.tar.gz"
+        }
       ]
     },
     "linux-x64": {
@@ -408,5 +529,5 @@
       ]
     }
   },
-  "signature": "z1KJ42tSeM66IcmDoW0UGOxsuPHy6mOjQaoE/6qmLCMYnsdBLKUsYdyjA9Y5jcxDfDvz+ct/TFs1aMRooO45AQ=="
+  "signature": "XlnuKruEw88uWZ5ojBaqYejMg690h+a4l+5TwlL49KHF/uBCPj79tea3uX0OrD6CkzFPMm6cCM37Kzz44hWlDQ=="
 }
