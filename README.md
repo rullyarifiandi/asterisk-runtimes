@@ -4,6 +4,8 @@ Open **Settings → Environment → Runtime registry** in Asterisk Desktop and u
 
 Node.js, Go and SQLite are unchanged upstream archives. Versions ending in `-astN` are independent Asterisk builds or repacks. The signed catalog records package filenames, upstream references, release tags and SHA-256 digests. The public key in `publisher.pem` lets clients verify signatures. The signing key stays with the publisher. See the license and third-party notices inside the [Node.js](https://github.com/nodejs/node/blob/main/LICENSE) and [Go](https://go.dev/LICENSE) archives and [SQLite's public domain statement](https://www.sqlite.org/copyright.html). This project is independent of the upstream projects.
 
+See the [runtime license review](./LICENSE-AUDIT.md) and [archive inventory](./license-inventory.csv) for distribution decisions.
+
 ## Publish an update
 
 The maintainer needs Node.js, curl, tar, Git and the matching local Ed25519 key. Set ASTERISK_SIGNING_KEY to its file path if using a custom location. Keep private keys off GitHub. Use a clean checkout of the latest main after the preceding release succeeds.
@@ -75,6 +77,6 @@ The inventory in `staged.json` signs source archive sizes and SHA-256 digests. G
 
 ## Additional macOS arm64 versions
 
-Desktop 0.7.1 also verifies [upstream.json](./upstream.json) on main with the pinned publisher key. This supplemental index contains download URLs and checksums. RustFS, FrankenPHP, Meilisearch, Bun, Deno, Typesense and pgAdmin 4 download from upstream. These files are subject to each publisher's terms and availability. Refresh the registry for new signed entries. The client keeps a bundled fallback.
+Desktop 0.7.2 verifies [upstream.json](./upstream.json) on main with the pinned publisher key. Both catalogs use GitHub Releases for downloads. Some packages such as Bun, Deno, Meilisearch Community, FrankenPHP and RustFS download directly from their projects on GitHub. The client excludes SSPL entries in the historical archive catalog. Older clients may still have prior sources configured.
 
-This release adds 25 Apple Silicon builds across PHP, Apache HTTP Server, nginx, Memcached, Redis, Valkey and Git. See sources-native.tar for source archives and build instructions, plus the matching sources-redis archives for Redis. Back up databases before switching versions. Separate PostgreSQL major versions use separate clusters and require an explicit data migration.
+The latest runtime release adds 25 Apple Silicon builds across PHP, Apache HTTP Server, nginx, Memcached, Redis, Valkey and Git. See sources-native.tar for source archives and build instructions, plus the matching sources-redis archives for Redis. Back up databases before switching versions. Separate PostgreSQL major versions use separate clusters and require an explicit data migration.

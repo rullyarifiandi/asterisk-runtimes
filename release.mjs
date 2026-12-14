@@ -223,6 +223,10 @@ function expectedAssets(doc, inventory) {
     for (const [id, versions] of Object.entries(entries)) {
       for (const v of versions.filter((item) => item.tag === tag)) {
         assert(reviewed.has(id) && platform === "darwin-arm64");
+        assert(
+          id !== "mongodb" && (id !== "redis" || /^8\./.test(v.version)),
+          "Source-available runtime excluded by policy",
+        );
         const version = v.version.replace(/^v/, "").replace(/-ast[0-9]+$/, "");
         const base = id.split("@")[0];
         if (["minio", "silo", "mercure", "ollama"].includes(id))
@@ -289,6 +293,10 @@ function stageAssets() {
               ? /^\d+\.\d+\.\d+(?:-rc-\d+)?-ast[1-9]\d*$/
               : /^v?\d+(?:\.\d+)+-ast[1-9]\d*$/;
         assert(format.test(version), version);
+        assert(
+          id !== "mongodb" && (id !== "redis" || /^8\./.test(version)),
+          "Source-available runtime excluded by policy",
+        );
         assert.equal(filename, id + "-" + version + ".tar.gz");
         assert(
           ![...versions, ...fresh].some((v) => v.version === version),

@@ -9,3 +9,5 @@
 !/release.mjs
 !/staged.json
 !/upstream.json
+!/LICENSE-AUDIT.md
+!/license-inventory.csv
