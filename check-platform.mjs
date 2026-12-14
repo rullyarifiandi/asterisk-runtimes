@@ -52,9 +52,19 @@ async function install(id, row) {
       (async () => {
         const dir = fs.mkdtempSync(join(root, "bin-")),
           file = join(dir, "archive");
-        const res = await fetch(url, { signal: AbortSignal.timeout(150000) });
-        assert(res.ok, id + " HTTP " + res.status);
-        const bytes = Buffer.from(await res.arrayBuffer());
+        let bytes;
+        for (let attempt = 0; attempt < 3; attempt++) {
+          try {
+            const res = await fetch(url, {
+              signal: AbortSignal.timeout(120000),
+            });
+            assert(res.ok, id + " HTTP " + res.status);
+            bytes = Buffer.from(await res.arrayBuffer());
+            break;
+          } catch (error) {
+            if (attempt === 2) throw error;
+          }
+        }
         assert.equal(
           crypto.createHash("sha256").update(bytes).digest("hex"),
           row.sha256,
@@ -76,7 +86,9 @@ async function install(id, row) {
   fs.chmodSync(bin, 0o755);
   return bin;
 }
+let pgPort = 39874;
 function pg(bin) {
+  const port = String(pgPort++);
   const sibling = (name) => join(dirname(bin), name + suffix);
   const dir = fs.mkdtempSync(join(root, "database-"));
   const opts = ["-D", dir];
@@ -90,22 +102,33 @@ function pg(bin) {
     "-A",
     "trust",
   ]);
-  const ctl = (args) => run(sibling("pg_ctl"), [...opts, ...args]);
-  ctl([
-    "-l",
-    join(dir, "server.log"),
-    "-o",
-    "-h 127.0.0.1 -p 39874" + (win ? "" : " -k ''"),
-    "-w",
-    "start",
-  ]);
+  const ctl = (args) =>
+    run(sibling("pg_ctl"), [...opts, ...args], {
+      stdio: "ignore",
+      timeout: 45000,
+    });
+  try {
+    ctl([
+      "-l",
+      join(dir, "server.log"),
+      "-o",
+      "-h 127.0.0.1 -p " + port + (win ? "" : " -k ''"),
+      "-w",
+      "start",
+    ]);
+  } catch (error) {
+    const log = join(dir, "server.log");
+    if (fs.existsSync(log))
+      console.error(fs.readFileSync(log, "utf8").slice(-750));
+    throw error;
+  }
   try {
     assert.equal(
       run(sibling("psql"), [
         "-h",
         "127.0.0.1",
         "-p",
-        "39874",
+        port,
         "-U",
         "runner",
         "-d",
