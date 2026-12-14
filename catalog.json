@@ -1,9 +1,18 @@
 {
   "schema": 1,
-  "revision": 1797253506393,
+  "revision": 1797253547819,
   "platforms": {
     "darwin-arm64": {
       "node": [
+        {
+          "version": "26.15.0",
+          "filename": "node-26.15.0.tar.gz",
+          "path": "node-v26.15.0-darwin-arm64/bin/node",
+          "sha256": "6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406",
+          "size": 58355930,
+          "tag": "runtime-1797253547819",
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
+        },
         {
           "version": "26.2.0",
           "filename": "node-26.2.0.tar.gz",
@@ -13,10 +22,41 @@
           "tag": "runtime-1797253506393",
           "url": "https://nodejs.org/dist/v26.2.0/node-v26.2.0-darwin-arm64.tar.gz"
         }
+      ],
+      "go": [
+        {
+          "version": "1.27.5",
+          "filename": "go-1.27.5.tar.gz",
+          "path": "go/bin/go",
+          "sha256": "fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0",
+          "size": 68324942,
+          "tag": "runtime-1797253547819",
+          "url": "https://go.dev/dl/go1.27.5.darwin-arm64.tar.gz"
+        }
+      ],
+      "sqlite3": [
+        {
+          "version": "3.55.0",
+          "filename": "sqlite3-3.55.0.zip",
+          "path": "sqlite3",
+          "sha256": "46953198ba5d158507d41b518c8e7aa5621e5ceb9da19f128f18b9f90195e9eb",
+          "size": 2890564,
+          "tag": "runtime-1797253547819",
+          "url": "https://www.sqlite.org/2026/sqlite-tools-osx-arm64-3550000.zip"
+        }
       ]
     },
     "linux-x64": {
       "node": [
+        {
+          "version": "26.15.0",
+          "filename": "node-26.15.0.tar.gz",
+          "path": "node-v26.15.0-linux-x64/bin/node",
+          "sha256": "a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0",
+          "size": 63894106,
+          "tag": "runtime-1797253547819",
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.gz"
+        },
         {
           "version": "26.2.0",
           "filename": "node-26.2.0.tar.gz",
@@ -26,10 +66,41 @@
           "tag": "runtime-1797253506393",
           "url": "https://nodejs.org/dist/v26.2.0/node-v26.2.0-linux-x64.tar.gz"
         }
+      ],
+      "go": [
+        {
+          "version": "1.27.5",
+          "filename": "go-1.27.5.tar.gz",
+          "path": "go/bin/go",
+          "sha256": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
+          "size": 70771336,
+          "tag": "runtime-1797253547819",
+          "url": "https://go.dev/dl/go1.27.5.linux-amd64.tar.gz"
+        }
+      ],
+      "sqlite3": [
+        {
+          "version": "3.55.0",
+          "filename": "sqlite3-3.55.0.zip",
+          "path": "sqlite3",
+          "sha256": "77e83378033c617c880d5ee6973a4900118193d2ab5003992b7094e82f48aa59",
+          "size": 2782892,
+          "tag": "runtime-1797253547819",
+          "url": "https://www.sqlite.org/2026/sqlite-tools-linux-x64-3550000.zip"
+        }
       ]
     },
     "win32-x64": {
       "node": [
+        {
+          "version": "26.15.0",
+          "filename": "node-26.15.0.zip",
+          "path": "node-v26.15.0-win-x64/node.exe",
+          "sha256": "879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53",
+          "size": 41178511,
+          "tag": "runtime-1797253547819",
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip"
+        },
         {
           "version": "26.2.0",
           "filename": "node-26.2.0.zip",
@@ -39,8 +110,30 @@
           "tag": "runtime-1797253506393",
           "url": "https://nodejs.org/dist/v26.2.0/node-v26.2.0-win-x64.zip"
         }
+      ],
+      "go": [
+        {
+          "version": "1.27.5",
+          "filename": "go-1.27.5.zip",
+          "path": "go/bin/go.exe",
+          "sha256": "d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1847",
+          "size": 79174232,
+          "tag": "runtime-1797253547819",
+          "url": "https://go.dev/dl/go1.27.5.windows-amd64.zip"
+        }
+      ],
+      "sqlite3": [
+        {
+          "version": "3.55.0",
+          "filename": "sqlite3-3.55.0.zip",
+          "path": "sqlite3.exe",
+          "sha256": "dc37d68b0009281e489531dbd76b078161e5d002a08056ec4f79e6e31542ebfe",
+          "size": 4676892,
+          "tag": "runtime-1797253547819",
+          "url": "https://www.sqlite.org/2026/sqlite-tools-win-x64-3550000.zip"
+        }
       ]
     }
   },
-  "signature": "EdG/CkXzm+Via4Ghy6YcFCC3a6mu+yIHcFbMiWhFwFjYYLl2YJSWbwjUpRpjH7mvDCtJQepB0u9zEmu1M0utCw=="
+  "signature": "fjMfNJLmStWhwZgvy2KCMN6GD0cEHEWNt0H6hPR0W06cpVkXQc+exQXqeaHw8ryl1ElUHMyydgBbTqYKK3EPBg=="
 }

@@ -1,6 +1,6 @@
 # Asterisk runtime catalog
 
-Open **Settings → Environment → Runtime registry** in Asterisk Desktop and use this repository's HTTPS URL in the GitHub Releases field. The [latest signed catalog](../../releases/latest/download/catalog.json) lists versions by platform. New releases include only new archives. Older entries keep their original release tags.
+Open **Settings → Environment → Runtime registry** in Asterisk Desktop and use this repository's HTTPS URL in the GitHub Releases field. The [latest signed catalog](https://github.com/rullyarifiandi/asterisk-runtimes/releases/latest/download/catalog.json) lists versions by platform. New releases include only new archives. Older entries keep their original release tags.
 
 Each published file is an unchanged upstream archive. Original filenames, download URLs and SHA-256 digests are recorded in the signed catalog. See the license and third-party notices inside the [Node.js](https://github.com/nodejs/node/blob/main/LICENSE) and [Go](https://go.dev/LICENSE) archives and [SQLite's public domain statement](https://www.sqlite.org/copyright.html). This project is independent of the upstream projects.
 
