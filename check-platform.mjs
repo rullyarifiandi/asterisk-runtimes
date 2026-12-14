@@ -116,6 +116,7 @@ function pg(bin, row) {
     run(sibling("pg_ctl"), [...opts, ...args], {
       stdio: "ignore",
       timeout: 45000,
+      env: { ...process.env, ...components.projectionEnv(bin) },
     });
   try {
     ctl([
@@ -157,6 +158,12 @@ function pg(bin, row) {
     if (row.extensions?.postgis) {
       q("CREATE EXTENSION postgis");
       assert.equal(q("SELECT ST_AsText(ST_Point(10,20))"), "POINT(10 20)");
+      assert.equal(
+        q(
+          "SELECT ST_SRID(ST_Transform(ST_SetSRID(ST_Point(10,20),4326),3857))",
+        ),
+        "3857",
+      );
       console.log("POSTGIS", row.version);
     }
     assert.equal(

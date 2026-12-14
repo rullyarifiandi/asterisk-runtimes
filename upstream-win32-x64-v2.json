@@ -1,6 +1,6 @@
 {
   "platform": "win32-x64",
-  "revision": 1797260778122,
+  "revision": 1797261505775,
   "packages": {
     "wp": [
       {
@@ -1434,11 +1434,11 @@
     ],
     "memcached": [
       {
-        "version": "1.6.45",
+        "version": "1.6.45-ast1",
         "path": "Memcached-1.6.45-win64/bin/memcached.exe",
-        "url": "https://github.com/SamuelMarks/memcached-windows/releases/download/v1.6.45/Memcached-1.6.45-win64.zip",
-        "size": 7815263,
-        "sha256": "4b8629dcf8d05cd9c5f173085e172eff62eb91ec13b7f86d6fb3e79fb5d1c02f"
+        "url": "https://github.com/rullyarifiandi/asterisk-runtimes/releases/download/components-x64-20261214/memcached-1.6.45-ast1-windows-x64.zip",
+        "size": 217258,
+        "sha256": "cc3977862abc4b36b2929c7b566b45361b67b125925b1cd899d129b68ffd582b"
       }
     ],
     "mariadb": [
@@ -1460,5 +1460,5 @@
       }
     ]
   },
-  "signature": "23O9oQ5Af9PwY2ci0UI+NTfLBYVD9YoSwZOhgxk9AH2XhRQ3lbYsq31fQ8ibs8Mc82DsDyMIV5qpKyznCpcqCA=="
+  "signature": "8B80mAyodf5i8gsMZ/RUCueyMTlAqeElNbjMwCm69Kee5hSm2JIjk+MaUns0tUuy5SiJu1fdW0aFouc+eZiPDQ=="
 }

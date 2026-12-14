@@ -1,6 +1,8 @@
 const fs = require("node:fs");
 const { join, dirname } = require("node:path");
 function merge(root, dest) {
+  if (!fs.lstatSync(root).isDirectory() || !fs.lstatSync(dest).isDirectory())
+    throw Error("Unexpected extension directory");
   for (const file of fs.readdirSync(root, { withFileTypes: true })) {
     const source = join(root, file.name),
       target = join(dest, file.name);
@@ -31,7 +33,25 @@ function overlay(bin, name, temp) {
       : temp;
   for (const folder of ["bin", "lib", "share"]) {
     const part = join(root, folder);
-    if (fs.existsSync(part)) merge(part, join(prefix, folder));
+    if (fs.existsSync(part)) {
+      const target = join(prefix, folder);
+      fs.mkdirSync(target, { recursive: true });
+      merge(part, target);
+    }
+  }
+  for (const file of fs.readdirSync(root, { withFileTypes: true })) {
+    if (
+      file.isFile() &&
+      /^(license|copying|notice|build\.sh)/i.test(file.name)
+    ) {
+      const notices = join(prefix, "Asterisk-notices", name);
+      fs.mkdirSync(notices, { recursive: true });
+      fs.copyFileSync(
+        join(root, file.name),
+        join(notices, file.name),
+        fs.constants.COPYFILE_EXCL,
+      );
+    }
   }
   const control = join(prefix, "share", "extension", name + ".control");
   if (!fs.statSync(control).isFile()) throw Error("Missing " + name);
@@ -55,4 +75,12 @@ function rust(out, version, platform) {
   }
   fs.rmSync(root, { recursive: true });
 }
-module.exports = { overlay, rust };
+function projectionEnv(bin) {
+  const share = join(dirname(dirname(bin)), "share");
+  const proj = [
+    join(share, "proj"),
+    join(share, "contrib", "postgis-3.6", "proj"),
+  ].find((dir) => fs.existsSync(join(dir, "proj.db")));
+  return proj ? { PROJ_DATA: proj, PROJ_LIB: proj } : {};
+}
+module.exports = { overlay, rust, projectionEnv };
