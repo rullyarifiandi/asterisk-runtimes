@@ -1,0 +1,1526 @@
+{
+  "revision": 1797258185858,
+  "packages": {
+    "adminer": [
+      {
+        "version": "6.3.2",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.3.2/adminer-6.3.2.php",
+        "sha256": "ce483970a327d069b1e07e979b1e5fe201f5ba831a6f133b16edb8e404fc8ee3",
+        "size": 588974
+      },
+      {
+        "version": "6.3.1",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.3.1/adminer-6.3.1.php",
+        "sha256": "a9aed04e4e68c4e46283804a69ee70cad4fbf23203b46470b760868b2fd9bd76",
+        "size": 586294
+      },
+      {
+        "version": "6.3.0",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.3.0/adminer-6.3.0.php",
+        "sha256": "641e1a31e8cc333a309e202ef9446e1fd38c2069ed5f9ee509b80d70089d0503",
+        "size": 584036
+      },
+      {
+        "version": "6.2.0",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.2.0/adminer-6.2.0.php",
+        "sha256": "9047c00dfc8258c6046c6720d7d201eaa0ca016fa0fc554bf0c4c137306e1c16",
+        "size": 580795
+      },
+      {
+        "version": "6.1.2",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.1.2/adminer-6.1.2.php",
+        "sha256": "b32316156bd18ffa99c1a27617142c2e5ad72260e37f15da4e9937a3dbb15f57",
+        "size": 569128
+      },
+      {
+        "version": "6.1.1",
+        "path": "adminer.php",
+        "url": "https://github.com/vrana/adminer/releases/download/v6.1.1/adminer-6.1.1.php",
+        "sha256": "49c4d400994ef74bbb1b1b4d06c05445c1ba49ba3766b9092dce157750e09303",
+        "size": 562723
+      }
+    ],
+    "bun": [
+      {
+        "version": "1.4.5",
+        "path": "bun-darwin-aarch64/bun",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-aarch64.zip",
+        "sha256": "b5d6bc2e13caf14e57c89661e89efd073ff16165b41bfe43882616410609cd10",
+        "size": 39827261
+      },
+      {
+        "version": "1.4.4",
+        "path": "bun-darwin-aarch64/bun",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-darwin-aarch64.zip",
+        "sha256": "c240d7f0ccb90c263a849fcdb09b7ee62630d921348ed6aafda86b9d577bc510",
+        "size": 40323673
+      },
+      {
+        "version": "1.4.3",
+        "path": "bun-darwin-aarch64/bun",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.3/bun-darwin-aarch64.zip",
+        "sha256": "80afd4c069b46a6fa8f3ec520bebc750a7843e4a8d5b9583d29ad436c00a3403",
+        "size": 30530705
+      },
+      {
+        "version": "1.4.2",
+        "path": "bun-darwin-aarch64/bun",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.2/bun-darwin-aarch64.zip",
+        "sha256": "90987a3a16d7db556d886ac3d551e7b6d3edf0a1cf43acaed622e8676be1d12f",
+        "size": 25377591
+      },
+      {
+        "version": "1.4.1",
+        "path": "bun-darwin-aarch64/bun",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.1/bun-darwin-aarch64.zip",
+        "sha256": "d8973ce835fa7867e5cc79afee6fc6f1ae0117aa4bd5fc2546fd00c512f71386",
+        "size": 25395498
+      },
+      {
+        "version": "1.4.0",
+        "path": "bun-darwin-aarch64/bun",
+        "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.0/bun-darwin-aarch64.zip",
+        "sha256": "c669e97f6164e1c96e0701748db98dfa77492908cbd8394c7557134a735de381",
+        "size": 25568657
+      }
+    ],
+    "caddy": [
+      {
+        "version": "v2.11.9",
+        "path": "caddy",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_mac_arm64.tar.gz",
+        "sha256": "d075afc620376679a77b453399bf7ada264cab3280b2833e4ed1372abc0c1c13",
+        "size": 17162425
+      },
+      {
+        "version": "v2.11.8",
+        "path": "caddy",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.8/caddy_2.11.8_mac_arm64.tar.gz",
+        "sha256": "efb5b0cb4e24091d9788075e57a4949a6c7905704b099c77ffb61a0b0a0422c8",
+        "size": 17156524
+      },
+      {
+        "version": "v2.11.7",
+        "path": "caddy",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.7/caddy_2.11.7_mac_arm64.tar.gz",
+        "sha256": "cda3030e5d5b13eb9f0b6fb541037f633bddd958c070c5f561d7a5cccb581665",
+        "size": 17297953
+      },
+      {
+        "version": "v2.11.6",
+        "path": "caddy",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.6/caddy_2.11.6_mac_arm64.tar.gz",
+        "sha256": "4ad5a757d4ebb880e0a2bb333410a0089f09348d9e74693bcf13be0669675f6e",
+        "size": 17267020
+      },
+      {
+        "version": "v2.11.4",
+        "path": "caddy",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.4/caddy_2.11.4_mac_arm64.tar.gz",
+        "sha256": "9efb0af2d6cf09cfb5053c0e51721b9b3d4956d346234f39368d943d25a3c9a7",
+        "size": 16448366
+      },
+      {
+        "version": "v2.11.3",
+        "path": "caddy",
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.3/caddy_2.11.3_mac_arm64.tar.gz",
+        "sha256": "b37757be82ef630dddf359e6f1685731a1c657576ce80c469e0e3e6a8fb49e9d",
+        "size": 16382463
+      }
+    ],
+    "claude": [
+      {
+        "version": "2.1.346",
+        "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.346.tgz",
+        "path": "package/claude",
+        "sha512": "cb948d5363728c967742c9b2f7095ac517b6402d23d44b0433d2999f331e0927a1552cc20dbd2d3f573d2ce5b5809d61864ccf0e79d34164805e4ab5d2eb7fa6"
+      },
+      {
+        "version": "2.1.345",
+        "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.345.tgz",
+        "path": "package/claude",
+        "sha512": "7c4e4277d8550021941f058d57cff1d5ff7866fc68ef2caa73e8a414aff5709db2ae05d5c6d64693a4238cc31a0836f631da0ce0107c193a485b322b6ccd017f"
+      },
+      {
+        "version": "2.1.341",
+        "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.341.tgz",
+        "path": "package/claude",
+        "sha512": "183f395f43a4ebbe9be61ba2545bd9959c674836f2c410d1a5ccf371f1e7e3353fcc0a932d53e41104040466b80908690958233f53e1fd688edfa5a81fd4e6d0"
+      },
+      {
+        "version": "2.1.340",
+        "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.340.tgz",
+        "path": "package/claude",
+        "sha512": "8e346a213318efc23a677b185645a045a86cbdcac2bbaf9f4dbe61e5b620f036e39cf588d3ce4b484555ce30748a2ae9a80fc331c5a579cb834097963f51650a"
+      },
+      {
+        "version": "2.1.339",
+        "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.339.tgz",
+        "path": "package/claude",
+        "sha512": "f4518792b73f71a1be9707b85e022f0c0fea402dd23685ac98c1e5e3e208e4e5c5b0f4abb14142343bc3d5f9ccf47e4a461198f57eabbe4b10005090e46d70aa"
+      },
+      {
+        "version": "2.1.337",
+        "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.337.tgz",
+        "path": "package/claude",
+        "sha512": "edc15fb6268bd3385e59d94cf61d38c91d99838dfbb5cdfdf7486b28249dbb8154f6a268c20d59473a8229d18c25968ff64ee4148b3096d0470e8364de20c05d"
+      }
+    ],
+    "cloudflared": [
+      {
+        "version": "2026.12.0",
+        "path": "cloudflared",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-arm64.tgz",
+        "sha256": "898c3fbb9660b56c1badc03e9cb978e9c503c206dc9ce611126da681de726d60",
+        "size": 19979778
+      },
+      {
+        "version": "2026.11.2",
+        "path": "cloudflared",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-darwin-arm64.tgz",
+        "sha256": "f6d58eeec91ad1ec5fd1f7e4a587303772929b2625be5d24068033851c36ff55",
+        "size": 19889939
+      },
+      {
+        "version": "2026.11.1",
+        "path": "cloudflared",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.1/cloudflared-darwin-arm64.tgz",
+        "sha256": "02fe4bcf08f2c09699cff30658228a739a0c47fb75f3653d1b8772a27ade4462",
+        "size": 19898712
+      },
+      {
+        "version": "2026.11.0",
+        "path": "cloudflared",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.0/cloudflared-darwin-arm64.tgz",
+        "sha256": "8c2f90277ef06a6080bb40b964d33f09f1188102f8798f2e344174b6cf41accf",
+        "size": 19890696
+      },
+      {
+        "version": "2026.10.7",
+        "path": "cloudflared",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.10.7/cloudflared-darwin-arm64.tgz",
+        "sha256": "3586ccf397e98e5f437e60e7c307ca6ac463e110580503af8bb8e6f9ebf831bd",
+        "size": 19847161
+      },
+      {
+        "version": "2026.10.6",
+        "path": "cloudflared",
+        "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.10.6/cloudflared-darwin-arm64.tgz",
+        "sha256": "ea1e5105d35bbe16cee5b2f7b4742059ada341fbd35938ed827c24b85efa51c8",
+        "size": 19846488
+      }
+    ],
+    "codex": [
+      {
+        "version": "v0.177.4",
+        "path": "codex-aarch64-apple-darwin",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-aarch64-apple-darwin.tar.gz",
+        "sha256": "3e43ec65bf306ff632639c68dda3be8569abae488898e5ac32fd33ddaf0338f1",
+        "size": 115173177
+      },
+      {
+        "version": "v0.177.3",
+        "path": "codex-aarch64-apple-darwin",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-aarch64-apple-darwin.tar.gz",
+        "sha256": "f6b0aa9a547a3e51c160103e7bc75d5070842e8986d9b134b52d25ee4b70ba34",
+        "size": 115004227
+      },
+      {
+        "version": "v0.177.1",
+        "path": "codex-aarch64-apple-darwin",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.177.1/codex-aarch64-apple-darwin.tar.gz",
+        "sha256": "fa0640e9c260af6d9165c773e521c1644d62b9a922eed4c3d4604ba97b9dbc7c",
+        "size": 114972377
+      },
+      {
+        "version": "v0.177.0",
+        "path": "codex-aarch64-apple-darwin",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.177.0/codex-aarch64-apple-darwin.tar.gz",
+        "sha256": "f38f7d395be61c4641e3e40a7acfeb7cd9173dab2d06fba6857b5f4482e0e79d",
+        "size": 114964624
+      },
+      {
+        "version": "v0.176.1",
+        "path": "codex-aarch64-apple-darwin",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.176.1/codex-aarch64-apple-darwin.tar.gz",
+        "sha256": "488acd6d78e139c59f422804d998e237c361089a45f78f16c38fd9119b79b2f2",
+        "size": 114476901
+      },
+      {
+        "version": "v0.175.0",
+        "path": "codex-aarch64-apple-darwin",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-aarch64-apple-darwin.tar.gz",
+        "sha256": "256570f8e2078e860bf28b03edd0f4494f30423a7ac87dfd6c4ea1263b263c3d",
+        "size": 112201237
+      }
+    ],
+    "composer": [
+      {
+        "version": "2.11.4",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.4/composer.phar",
+        "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+        "size": 3846884
+      },
+      {
+        "version": "2.11.3",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.3/composer.phar",
+        "sha256": "04f8b003da4e3a2459056591fbfebd02b4dc3e5adeb158616b90cf55a65113ec",
+        "size": 3820169
+      },
+      {
+        "version": "2.11.2",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.2/composer.phar",
+        "sha256": "dd158c0afd41d15fac89e1b4e47b5d42911fe316c3687cd5edac98319b25d028",
+        "size": 3815650
+      },
+      {
+        "version": "2.11.1",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.1/composer.phar",
+        "sha256": "6f1b891e1d4927d62740276c540fb490e47689e19e102c49e8da849794882f8c",
+        "size": 3797852
+      },
+      {
+        "version": "2.11.0",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.11.0/composer.phar",
+        "sha256": "9674f12a2a181100d889ebfd0b4510805b3e94cea57869b14b383753d602599b",
+        "size": 3786815
+      },
+      {
+        "version": "2.10.3",
+        "path": "composer",
+        "url": "https://github.com/composer/composer/releases/download/2.10.3/composer.phar",
+        "sha256": "7a2d379d5b8ffdaa028580ef26494c36d2feef4b178d3dd1473a4dbc5e17c8d6",
+        "size": 3642137
+      }
+    ],
+    "deno": [
+      {
+        "version": "2.9.9",
+        "path": "deno",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip",
+        "sha256": "09a92f9c78ae8f6215631156dd5585f038aa81f9e20d185d6f8a7dcfe925e17f",
+        "size": 39730351
+      },
+      {
+        "version": "2.9.8",
+        "path": "deno",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.zip",
+        "sha256": "9f0bf660393da2eaff044cdc7444cb08c73f235849b61d224d825a194ce7c98e",
+        "size": 38770795
+      },
+      {
+        "version": "2.9.7",
+        "path": "deno",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.7/deno-aarch64-apple-darwin.zip",
+        "sha256": "5cd46d6268f6f78f5d88bdc7159d20bd44cdaa4b3303474839f87ec6fe7ae25c",
+        "size": 38469316
+      },
+      {
+        "version": "2.9.6",
+        "path": "deno",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.6/deno-aarch64-apple-darwin.zip",
+        "sha256": "213a2f304f04d3c9cb5220669afad138f60a5aab1fe80962abdeb8f35807a472",
+        "size": 38446106
+      },
+      {
+        "version": "2.9.5",
+        "path": "deno",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.5/deno-aarch64-apple-darwin.zip",
+        "sha256": "b796aadd131f6930560c1ee040cf0d6f53933fbb987464e9ff46bd7ea4830615",
+        "size": 38511993
+      },
+      {
+        "version": "2.9.4",
+        "path": "deno",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.4/deno-aarch64-apple-darwin.zip",
+        "sha256": "6d17647fdbf9c587a581dba205054c4ccf732dae0a196cc1e9b44c07589db412",
+        "size": 37845574
+      }
+    ],
+    "frankenphp": [
+      {
+        "version": "1.14.1",
+        "path": "frankenphp",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.14.1/frankenphp-mac-arm64",
+        "sha256": "a79e18c7c6a52abd4fe9b4489d9b52ce0dc28bc84b25978782be84d4a272d757",
+        "size": 209392168
+      },
+      {
+        "version": "1.14.0",
+        "path": "frankenphp",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.14.0/frankenphp-mac-arm64",
+        "sha256": "1eb1b72d3329366ce29700ec3f155989973d2a41a7d075d86c43be4ce38aa224",
+        "size": 206181784
+      },
+      {
+        "version": "1.13.6",
+        "path": "frankenphp",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.13.6/frankenphp-mac-arm64",
+        "sha256": "7548cb696349f6831f2a3b06da83fed33f3ba1eba0b202cf9baad3b7eed9253c",
+        "size": 202135768
+      },
+      {
+        "version": "1.13.5",
+        "path": "frankenphp",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.13.5/frankenphp-mac-arm64",
+        "sha256": "2de72f9e9c5ad6bac2057a4fa74ad6fa7f5f260d5528b75b9f2f24569aa9c982",
+        "size": 201478248
+      },
+      {
+        "version": "1.13.4",
+        "path": "frankenphp",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.13.4/frankenphp-mac-arm64",
+        "sha256": "8c767bc3b8d1bfac287748aff4d62ade240f7e2cd1984196e5d5a84fd3a47629",
+        "size": 201323208
+      },
+      {
+        "version": "1.13.3",
+        "path": "frankenphp",
+        "url": "https://github.com/php/frankenphp/releases/download/v1.13.3/frankenphp-mac-arm64",
+        "sha256": "7cffdb2f25e7e6206dba907cdfdd2fabc44876aaec1a2a4783e588f7b953d7b8",
+        "size": 199423512
+      }
+    ],
+    "ftp": [
+      {
+        "version": "1.76.1",
+        "path": "rclone-v1.76.1-osx-arm64/rclone",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-arm64.zip",
+        "sha256": "f8a11796fca19cf93e8f2ea9975c63ce976b48975af3f3ccf734441479eac292",
+        "size": 32753681
+      },
+      {
+        "version": "1.76.0",
+        "path": "rclone-v1.76.0-osx-arm64/rclone",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-osx-arm64.zip",
+        "sha256": "e72dc90b70f4947a7b72b61bde4a4fbba5777b2874fb448951ffdde67ebd0ab7",
+        "size": 33189281
+      },
+      {
+        "version": "1.75.2",
+        "path": "rclone-v1.75.2-osx-arm64/rclone",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.75.2/rclone-v1.75.2-osx-arm64.zip",
+        "sha256": "610ab7d48615135dfc60b763858b11a426a0d3d1160c1bb76fb0ae6011b02edd",
+        "size": 32648708
+      },
+      {
+        "version": "1.75.1",
+        "path": "rclone-v1.75.1-osx-arm64/rclone",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.75.1/rclone-v1.75.1-osx-arm64.zip",
+        "sha256": "c61d7a371c62bcbbe882c3423aa4b8bf63485c248dd0f692997b8f0c3f6d0c6f",
+        "size": 32496453
+      },
+      {
+        "version": "1.75.0",
+        "path": "rclone-v1.75.0-osx-arm64/rclone",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.75.0/rclone-v1.75.0-osx-arm64.zip",
+        "sha256": "35e8f2a666ce789b29111db0dd843ddabc0d59c6b609d07bcaae5d1a07cba6f8",
+        "size": 32473219
+      },
+      {
+        "version": "1.74.4",
+        "path": "rclone-v1.74.4-osx-arm64/rclone",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.74.4/rclone-v1.74.4-osx-arm64.zip",
+        "sha256": "c2100e2d4a4b3be04c55cd45380cafe7647e1ad772bb055f52f00876ed701167",
+        "size": 30390226
+      }
+    ],
+    "gh": [
+      {
+        "version": "v2.107.0",
+        "path": "gh_2.107.0_macOS_arm64/bin/gh",
+        "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_macOS_arm64.zip",
+        "sha256": "91e143fc21df77ec3130b7e68711f71075dd6aae330296f25fc8819a2f574fbe",
+        "size": 14294049
+      },
+      {
+        "version": "v2.106.1",
+        "path": "gh_2.106.1_macOS_arm64/bin/gh",
+        "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_arm64.zip",
+        "sha256": "629e8b6ea3d0e915091e65ef6477515c839885eba7c188383dc8773702c746d1",
+        "size": 14264707
+      },
+      {
+        "version": "v2.106.0",
+        "path": "gh_2.106.0_macOS_arm64/bin/gh",
+        "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_macOS_arm64.zip",
+        "sha256": "22b2b723dfbc69b6022b1b08604ff51c0db5aa8b6774b4ced1a47b8413a995d6",
+        "size": 14183624
+      },
+      {
+        "version": "v2.105.0",
+        "path": "gh_2.105.0_macOS_arm64/bin/gh",
+        "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_macOS_arm64.zip",
+        "sha256": "2a5d03103ae444927383b93d9ffd65579a26e2eb900ce1cf11f55258d5319ded",
+        "size": 14135394
+      },
+      {
+        "version": "v2.104.0",
+        "path": "gh_2.104.0_macOS_arm64/bin/gh",
+        "url": "https://github.com/cli/cli/releases/download/v2.104.0/gh_2.104.0_macOS_arm64.zip",
+        "sha256": "23b12706219b9892e44236f988444a24adcf29284e16b35e03ba5b863fb6eb8e",
+        "size": 14087367
+      },
+      {
+        "version": "v2.103.3",
+        "path": "gh_2.103.3_macOS_arm64/bin/gh",
+        "url": "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_macOS_arm64.zip",
+        "sha256": "d700207eae9ae98fe2b89535c2c087c07823d4628c56364695a5a07ef311c062",
+        "size": 14106091
+      }
+    ],
+    "go": [
+      {
+        "version": "1.27.5",
+        "url": "https://go.dev/dl/go1.27.5.darwin-arm64.tar.gz",
+        "path": "go/bin/go",
+        "sha256": "fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0"
+      },
+      {
+        "version": "1.27.4",
+        "url": "https://go.dev/dl/go1.27.4.darwin-arm64.tar.gz",
+        "path": "go/bin/go",
+        "sha256": "91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4"
+      },
+      {
+        "version": "1.27.3",
+        "url": "https://go.dev/dl/go1.27.3.darwin-arm64.tar.gz",
+        "path": "go/bin/go",
+        "sha256": "dd3908cf20959d798c1e06ebe5b72213f0505ce01373b40ce3110975a6cd99c2"
+      },
+      {
+        "version": "1.27.2",
+        "url": "https://go.dev/dl/go1.27.2.darwin-arm64.tar.gz",
+        "path": "go/bin/go",
+        "sha256": "76812b213b1b2302c978d28fa52fa92d541704b9e7d9d5db8002c50e4018c4c5"
+      },
+      {
+        "version": "1.27.1",
+        "url": "https://go.dev/dl/go1.27.1.darwin-arm64.tar.gz",
+        "path": "go/bin/go",
+        "sha256": "ee215d57e0ec269c60cc9ceca68e6bda321ba9ee5afe24f4b0988703c2d87d12"
+      },
+      {
+        "version": "1.27.0",
+        "url": "https://go.dev/dl/go1.27.0.darwin-arm64.tar.gz",
+        "path": "go/bin/go",
+        "sha256": "90493b3bbd5e10f91d12153198bf1994fd756399b4fec93b49b0c6e2acdeeb3e"
+      }
+    ],
+    "mailpit": [
+      {
+        "version": "v1.35.1",
+        "path": "mailpit",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.35.1/mailpit-darwin-arm64.tar.gz",
+        "sha256": "b4a10f859ceaef30f19aa320571a4ea0c885d127e67dcede2bb4da66dd15443a",
+        "size": 10549683
+      },
+      {
+        "version": "v1.35.0",
+        "path": "mailpit",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.35.0/mailpit-darwin-arm64.tar.gz",
+        "sha256": "fe06e41ba3d4d91687377236a05c3d11adc2736c7576d52fb0debcc9dedc1b76",
+        "size": 10536590
+      },
+      {
+        "version": "v1.34.1",
+        "path": "mailpit",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-darwin-arm64.tar.gz",
+        "sha256": "78d38a3a625d52133cc1542fda6f2936eae9e27b21996b89ca777a85d906144e",
+        "size": 10498804
+      },
+      {
+        "version": "v1.34.0",
+        "path": "mailpit",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.34.0/mailpit-darwin-arm64.tar.gz",
+        "sha256": "32933e0bd17e9738f19ab2eb5ec4d50e183448c9f29ba97e762d418a0f72e854",
+        "size": 10481453
+      },
+      {
+        "version": "v1.33.1",
+        "path": "mailpit",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.33.1/mailpit-darwin-arm64.tar.gz",
+        "sha256": "15703838762355d42befeb1c942f3a5cc53bcf1fa3ba6abc216a05dd254a8ac2",
+        "size": 10386778
+      },
+      {
+        "version": "v1.33.0",
+        "path": "mailpit",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.33.0/mailpit-darwin-arm64.tar.gz",
+        "sha256": "0c4abbf289c6d8ee3c11adc2f93d9a1b45084e25104e19a0d9b06e847e98e0fb",
+        "size": 10406800
+      }
+    ],
+    "meilisearch": [
+      {
+        "version": "1.60.1",
+        "path": "meilisearch",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-macos-apple-silicon",
+        "sha256": "e800373fab30225177a40a86196d9ec00cce4009f9c83207d4a735eec1c49c6a",
+        "size": 347158928
+      },
+      {
+        "version": "1.60.0",
+        "path": "meilisearch",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-macos-apple-silicon",
+        "sha256": "1b1664460d4b8889ff007155142cf321d33fe4a4f93793f635115d5601a41591",
+        "size": 348725712
+      },
+      {
+        "version": "1.59.0",
+        "path": "meilisearch",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-macos-apple-silicon",
+        "sha256": "2a6c4dda0fcb3645bda7c5f02e90e3ce8c36f695bb01c8124bed8c2d7da12085",
+        "size": 348741728
+      },
+      {
+        "version": "1.58.0",
+        "path": "meilisearch",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-macos-apple-silicon",
+        "sha256": "9b700b556f33932d8960569e867e137eb4cbc657dd6ac0e0f59578d3cdb54bf4",
+        "size": 348725616
+      },
+      {
+        "version": "1.57.0",
+        "path": "meilisearch",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.57.0/meilisearch-macos-apple-silicon",
+        "sha256": "fdf28ee5e71bf0bad35d1a95b17cee87e635c80d8985954ecb637c7de90b83c9",
+        "size": 348444336
+      },
+      {
+        "version": "1.56.1",
+        "path": "meilisearch",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.56.1/meilisearch-macos-apple-silicon",
+        "sha256": "293b48304c8452cf67c5ab3f5882e542bfe63d52f357bb155f576412cb6f739d",
+        "size": 348419472
+      }
+    ],
+    "mercure": [
+      {
+        "version": "1.1.8",
+        "path": "mercure",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.8/mercure_Darwin_arm64.tar.gz",
+        "sha256": "9f9a313a81e7376e9e27735a6668264e440b51e095a1d610a9f70cd098aa3bb7",
+        "size": 37166700
+      },
+      {
+        "version": "1.1.7",
+        "path": "mercure",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.7/mercure_Darwin_arm64.tar.gz",
+        "sha256": "d9eb2f4aa1703b551c37f4691079431b5d02d347a0d2117ffa48007745ffa687",
+        "size": 36730094
+      },
+      {
+        "version": "1.1.6",
+        "path": "mercure",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.6/mercure_Darwin_arm64.tar.gz",
+        "sha256": "97bfe77d2a9f2eb6b59cb6c1059c86e574b7506a6c4f37c12b95965516f86169",
+        "size": 36672457
+      },
+      {
+        "version": "1.1.5",
+        "path": "mercure",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.5/mercure_Darwin_arm64.tar.gz",
+        "sha256": "1c9efafed4490fcd19e9b809109fcfbcd862480155a5f7efb081b815fb23a160",
+        "size": 35823225
+      },
+      {
+        "version": "1.1.4",
+        "path": "mercure",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.4/mercure_Darwin_arm64.tar.gz",
+        "sha256": "31d59d7d91f9ca4f0c3adbea05812dbecb8f0d1d4c05fa705619c8d8c3a1ee17",
+        "size": 36072274
+      },
+      {
+        "version": "1.1.2",
+        "path": "mercure",
+        "url": "https://github.com/dunglas/mercure/releases/download/v1.1.2/mercure_Darwin_arm64.tar.gz",
+        "sha256": "eaf29dc027da93df93f19ff3c780daa6f61992a120199f9d0a0c34e8fe44b961",
+        "size": 36020450
+      }
+    ],
+    "mkcert": [
+      {
+        "version": "v1.4.4",
+        "url": "https://github.com/FiloSottile/mkcert/releases/download/v1.4.4/mkcert-v1.4.4-darwin-arm64",
+        "path": "mkcert",
+        "sha256": "c8af0df44bce04359794dad8ea28d750437411d632748049d08644ffb66a60c6"
+      }
+    ],
+    "mongodb": [
+      {
+        "version": "8.0.40",
+        "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.40.tgz",
+        "path": "mongodb-macos-aarch64-8.0.40/bin/mongod",
+        "sha256": "fce61aed3543cbd0cf1578130742b2df21d384bc7ceae3a310f2109c716bf015"
+      },
+      {
+        "version": "8.0.38",
+        "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.38.tgz",
+        "path": "mongodb-macos-aarch64-8.0.38/bin/mongod",
+        "sha256": "5c372533187a7789b6b2f4d7856f0651557dfbed572dbe5f4c23f43578fc74df"
+      },
+      {
+        "version": "8.0.37",
+        "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.37.tgz",
+        "path": "mongodb-macos-aarch64-8.0.37/bin/mongod",
+        "sha256": "c694a98c0df979f3f27220b5a7b40d3a28c6f8b67fd0a0de4153de659cdae69f"
+      },
+      {
+        "version": "8.0.34",
+        "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.34.tgz",
+        "path": "mongodb-macos-aarch64-8.0.34/bin/mongod",
+        "sha256": "3255cbf2e70cc5de04220046e006067d20068656d1bfa674828768a51d20d5a6"
+      },
+      {
+        "version": "8.0.32",
+        "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.32.tgz",
+        "path": "mongodb-macos-aarch64-8.0.32/bin/mongod",
+        "sha256": "f81cb258434d548dca7244d599c82eb339043d8dedd0b1b807870c9d263117f2"
+      }
+    ],
+    "mysql": [
+      {
+        "version": "8.4.13",
+        "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13-macos15-arm64.tar.gz",
+        "path": "mysql-8.4.13-macos15-arm64/bin/mysqld",
+        "sha256": "f324f8950e24d4147470bbc6a6ef0b90ef93b91d3fc74154b3d2ba085b44912a"
+      },
+      {
+        "version": "8.4.11",
+        "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.11-macos15-arm64.tar.gz",
+        "path": "mysql-8.4.11-macos15-arm64/bin/mysqld",
+        "sha256": "b96e00493bc3499b9ffd7f08d65c5d64933af0383a8287d9873b64f94c2d6009"
+      },
+      {
+        "version": "8.4.10",
+        "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.10-macos15-arm64.tar.gz",
+        "path": "mysql-8.4.10-macos15-arm64/bin/mysqld",
+        "sha256": "282618afd5cb662b94ac837f210b0ccb87ef156dd4c03eb88e094702a5c9ea1f"
+      },
+      {
+        "version": "8.4.9",
+        "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.9-macos15-arm64.tar.gz",
+        "path": "mysql-8.4.9-macos15-arm64/bin/mysqld",
+        "sha256": "5e1e11782219f81e2246f64f5515af451c36c1167c8158760e17a6854e6e8971"
+      }
+    ],
+    "node": [
+      {
+        "version": "26.15.0",
+        "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz",
+        "path": "node-v26.15.0-darwin-arm64/bin/node",
+        "sha256": "6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406"
+      },
+      {
+        "version": "25.9.0",
+        "url": "https://nodejs.org/dist/v25.9.0/node-v25.9.0-darwin-arm64.tar.gz",
+        "path": "node-v25.9.0-darwin-arm64/bin/node",
+        "sha256": "e479f3c469d3d9303a44f00a8ea37a3788395d171bb8059c48a4bbbd2e371b59"
+      },
+      {
+        "version": "24.24.0",
+        "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz",
+        "path": "node-v24.24.0-darwin-arm64/bin/node",
+        "sha256": "a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14"
+      },
+      {
+        "version": "23.11.1",
+        "url": "https://nodejs.org/dist/v23.11.1/node-v23.11.1-darwin-arm64.tar.gz",
+        "path": "node-v23.11.1-darwin-arm64/bin/node",
+        "sha256": "255509d2c4fe8e1d6fefb950ad8db285ed75ba543e18744d83dc139f978e404d"
+      },
+      {
+        "version": "22.24.0",
+        "url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz",
+        "path": "node-v22.24.0-darwin-arm64/bin/node",
+        "sha256": "3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b"
+      }
+    ],
+    "npm": [
+      {
+        "version": "12.2.3",
+        "url": "https://registry.npmjs.org/npm/-/npm-12.2.3.tgz",
+        "path": "package/bin/npm-cli.js",
+        "sha512": "a2f98d4517bbe89bdca7513a88e78f43a1fd66be1730eaea81f69e18d86d46f3f75d29762e8fdaf42d4de7f8d194b2ebb2a09e9bfa268067591e96796baca7d5"
+      },
+      {
+        "version": "12.2.2",
+        "url": "https://registry.npmjs.org/npm/-/npm-12.2.2.tgz",
+        "path": "package/bin/npm-cli.js",
+        "sha512": "2a09606d9c9a71fee31fe147b8d46a56e0b3422f15848d9aec9f3b231e3716c3d3b99a065a62175c6759b4150e03bf6fc0bf8825112a511573ba903b3ec41370"
+      },
+      {
+        "version": "12.2.1",
+        "url": "https://registry.npmjs.org/npm/-/npm-12.2.1.tgz",
+        "path": "package/bin/npm-cli.js",
+        "sha512": "6ca0a6151553fc107e60f1186d9c10d57508dcde6de31292a54d4cc4e8e8ef3de25b3281274657442d7115d10df930bb3794ddcb0681cdfd9d317189abf7b63d"
+      },
+      {
+        "version": "12.2.0",
+        "url": "https://registry.npmjs.org/npm/-/npm-12.2.0.tgz",
+        "path": "package/bin/npm-cli.js",
+        "sha512": "66c2632a94e796649738b2d7894d710c2cc2e1696893823066687f6b0d8a52e5f2b54eeaeaa32ffdc513ecca1e49ff794a5c2ec3f9515d879f1b3182b291cf35"
+      },
+      {
+        "version": "12.1.0",
+        "url": "https://registry.npmjs.org/npm/-/npm-12.1.0.tgz",
+        "path": "package/bin/npm-cli.js",
+        "sha512": "17286eeb6a4dc7bd180acff9f9d1262504c556648ac2fa39080d2abc19060d1a686f8d8c27a1b6450dad77178a3389d89c8643aa4600c4482ab687a39fd406b5"
+      },
+      {
+        "version": "12.0.2",
+        "url": "https://registry.npmjs.org/npm/-/npm-12.0.2.tgz",
+        "path": "package/bin/npm-cli.js",
+        "sha512": "b885e890b9418fa1693544d05f53e64f9a73ec194837d4258b15fecdd692347b1dd2a517b1b0cbaf9d31cd8e92c3b70956bd2ecc72833a57b4b3098f5bfa7943"
+      }
+    ],
+    "ollama": [
+      {
+        "version": "v0.40.22",
+        "path": "ollama",
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-darwin.tgz",
+        "sha256": "52d17a0e4611b998c30aab437361a93503e0a9d0c9dc89e8f7eec21794aaa042",
+        "size": 193525367
+      },
+      {
+        "version": "v0.40.21",
+        "path": "ollama",
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.21/ollama-darwin.tgz",
+        "sha256": "f6eb3742fafa6ed9bfe337ddcb8047a4fc369bb75f4eb4097761624e19c012ac",
+        "size": 191122583
+      },
+      {
+        "version": "v0.40.20",
+        "path": "ollama",
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.20/ollama-darwin.tgz",
+        "sha256": "67fb8a3df48a0ebf7467c4d1fc25907ba83b9baa31db9954776d6940e7b427b0",
+        "size": 191011235
+      },
+      {
+        "version": "v0.40.19",
+        "path": "ollama",
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-darwin.tgz",
+        "sha256": "c335802128e9ac33fc0599fa9da661c3d44fbe0dc0176bb6a2f4134386205942",
+        "size": 189225505
+      },
+      {
+        "version": "v0.40.18",
+        "path": "ollama",
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.18/ollama-darwin.tgz",
+        "sha256": "015261f434d31d7f0781f8ba6b59cc8e1f70ecb562a4e6db44dfdd5e02f7e562",
+        "size": 188838885
+      },
+      {
+        "version": "v0.40.17",
+        "path": "ollama",
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.17/ollama-darwin.tgz",
+        "sha256": "4b9db20d077c5a1e52fb4a6f2e6791f76ae945fd07c9b1a5647c82e927826653",
+        "size": 187626746
+      }
+    ],
+    "opencode": [
+      {
+        "version": "v2.5.1",
+        "path": "opencode",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-darwin-arm64.zip",
+        "sha256": "f24bb17c7176a9064827b5098d953583aed4df89b01432ae99abfe3e6068e5ca",
+        "size": 118286994
+      },
+      {
+        "version": "v2.5.0",
+        "path": "opencode",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.0/opencode-darwin-arm64.zip",
+        "sha256": "992307bd3be830513e7b4825865e2b73b26f246231aec5fe13f21f09297744e8",
+        "size": 117840740
+      },
+      {
+        "version": "v2.4.6",
+        "path": "opencode",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.6/opencode-darwin-arm64.zip",
+        "sha256": "95a6c89aa5e6a73ba96ce74ac991c2a9069e15dee55b06abc3ef0b8c8bcc952e",
+        "size": 117772299
+      },
+      {
+        "version": "v2.4.5",
+        "path": "opencode",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-darwin-arm64.zip",
+        "sha256": "97077ee772f5ec5f6a5ab9c8365b1022c3fe83368f4aec83d38eb544dfb3400e",
+        "size": 117406524
+      },
+      {
+        "version": "v2.4.4",
+        "path": "opencode",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-darwin-arm64.zip",
+        "sha256": "c625fe4af6a9351b80f11eecb3932a58484bd3c83dd71dfe4428fbe327317b7b",
+        "size": 115557588
+      },
+      {
+        "version": "v2.4.3",
+        "path": "opencode",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.3/opencode-darwin-arm64.zip",
+        "sha256": "81a7abcf4587e2d48ff814206a41ae9ff3937efec155eb4e74d4ba034e678233",
+        "size": 114965807
+      }
+    ],
+    "pgadmin4": [
+      {
+        "version": "9.20",
+        "path": "pgAdmin 4.app/Contents/MacOS/pgAdmin 4",
+        "native": true,
+        "url": "https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v9.20/macos/pgadmin4-9.20-arm64.dmg",
+        "size": 233732598,
+        "sha256": "746d4a3b216769baf435b83b8bdc7986a22aa61a7c014aceecd8194f07aef1aa"
+      },
+      {
+        "version": "9.19",
+        "path": "pgAdmin 4.app/Contents/MacOS/pgAdmin 4",
+        "native": true,
+        "url": "https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v9.19/macos/pgadmin4-9.19-arm64.dmg",
+        "size": 234409999,
+        "sha256": "8827d9444752497602f15cb01bd4014378510a2fdd118902686da3f36713b8ed"
+      },
+      {
+        "version": "9.18",
+        "path": "pgAdmin 4.app/Contents/MacOS/pgAdmin 4",
+        "native": true,
+        "url": "https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v9.18/macos/pgadmin4-9.18-arm64.dmg",
+        "size": 234671255,
+        "sha256": "f374c5a971194be3bc837b43b6652fcd088189078e54a76e0aa03a418f0e4e02"
+      },
+      {
+        "version": "9.17",
+        "path": "pgAdmin 4.app/Contents/MacOS/pgAdmin 4",
+        "native": true,
+        "url": "https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v9.17/macos/pgadmin4-9.17-arm64.dmg",
+        "size": 233075920,
+        "sha256": "c49fe899451596ffcf18dbf4c452c89bcec3082dbc31838d46b7dbda792d84df"
+      },
+      {
+        "version": "9.16",
+        "path": "pgAdmin 4.app/Contents/MacOS/pgAdmin 4",
+        "native": true,
+        "url": "https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v9.16/macos/pgadmin4-9.16-arm64.dmg",
+        "size": 228497463,
+        "sha256": "ba8da45576cae9ed91b23d67094c97de1daf3b793b42a4fe65c1ff1a120ea174"
+      }
+    ],
+    "pgtools": [
+      {
+        "version": "19.0",
+        "path": "bin/pg_dump",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v3.0/Postgres-3.0-19.dmg",
+        "sha256": "403ac1942c2d505d1784e1c71f2792f88c4d8f87eb4be83a0e7db1114bacf031",
+        "size": 129124913
+      },
+      {
+        "version": "18.7",
+        "path": "bin/pg_dump",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.7/Postgres-2.9.7-18.dmg",
+        "sha256": "e00a4a45e322bb966253bab691c83fac06ec8eacf6833da27c98d4179f5052f6",
+        "size": 122645410
+      },
+      {
+        "version": "17.12",
+        "path": "bin/pg_dump",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.7/Postgres-2.9.7-17.dmg",
+        "sha256": "e1f45cf63f2dfc4120e9ef3caae7ffe70dade56d54b9f0e00235dce347f847c9",
+        "size": 119766608
+      },
+      {
+        "version": "17.11",
+        "path": "bin/pg_dump",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.6/Postgres-2.9.6-17.dmg",
+        "sha256": "b38bb00b8c8702a568270aab85995c550f7f93d1503b818efdc5ff9a519b7168",
+        "size": 119621638
+      },
+      {
+        "version": "17.10",
+        "path": "bin/pg_dump",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.5/Postgres-2.9.5-17.dmg",
+        "sha256": "9189567e943edfa2441c4bc72751bcfb9b417fb3f7cc32d2252991e92b22d2d0",
+        "size": 119557094
+      },
+      {
+        "version": "17.9",
+        "path": "bin/pg_dump",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.4/Postgres-2.9.4-17.dmg",
+        "sha256": "62a63d5f76752826d6f08340faebd1f1f95d4a867a43a9edb75ccbf3df41c78b",
+        "size": 119482409
+      }
+    ],
+    "php": [
+      {
+        "version": "8.5.13",
+        "path": "php-fpm",
+        "cli": {
+          "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.5.13-cli-macos-aarch64.tar.gz",
+          "sha256": "b701da79416f1953d1adf967c14e92f5a555a2f3d179e43a4f81071695180d6a"
+        },
+        "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.5.13-fpm-macos-aarch64.tar.gz",
+        "sha256": "120c9da77b7f4d3a4739b787b268b6bf4c41991c5a9e782bbb50d356d72a8658"
+      },
+      {
+        "version": "8.5.12",
+        "path": "php-fpm",
+        "cli": {
+          "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.5.12-cli-macos-aarch64.tar.gz",
+          "sha256": "fc5aeb060dffb8732bdbd9e90634c14905e94226701a128ad3f978350334bd75"
+        },
+        "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.5.12-fpm-macos-aarch64.tar.gz",
+        "sha256": "dd51f1d36e91d6ba4dd5c8d5ed46181f4e6ecab3d7c020c9350c761429d5e426"
+      },
+      {
+        "version": "8.4.28",
+        "path": "php-fpm",
+        "cli": {
+          "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.4.28-cli-macos-aarch64.tar.gz",
+          "sha256": "605174f85010c3169c41e036fe3748957cf349f7112769f290c2711e6d558f0f"
+        },
+        "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.4.28-fpm-macos-aarch64.tar.gz",
+        "sha256": "f0a9b5464606d72c7ddacf0ea01af789821da4dd4716a32633dbcec1ca2709f4"
+      },
+      {
+        "version": "8.4.27",
+        "path": "php-fpm",
+        "cli": {
+          "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.4.27-cli-macos-aarch64.tar.gz",
+          "sha256": "9f87fd88dc3df917cf7ed60ddbdd9848b3d9d11c2740024e0139a91cd318e912"
+        },
+        "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.4.27-fpm-macos-aarch64.tar.gz",
+        "sha256": "140fda2fc6a900f21ca4d303bb478975a8351e130b3a55c8b43978b1bc62ef94"
+      },
+      {
+        "version": "8.3.37",
+        "path": "php-fpm",
+        "cli": {
+          "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.3.37-cli-macos-aarch64.tar.gz",
+          "sha256": "aebd05bbd01d4627ee6e9dcd1adf4ebeed6ac947d85ee194ec188e5e52300ee2"
+        },
+        "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.3.37-fpm-macos-aarch64.tar.gz",
+        "sha256": "d8e576ff9f83ea3080c6eb3b169956b5b8f6a357443fc14613500b6e1a84bf26"
+      },
+      {
+        "version": "8.2.36",
+        "path": "php-fpm",
+        "cli": {
+          "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.2.36-cli-macos-aarch64.tar.gz",
+          "sha256": "8a90fbd59df30499692a85edc6802dd1f471886bca0dffde9f013b5298d38a02"
+        },
+        "url": "https://dl.static-php.dev/v3/php-bin/bulk/php-8.2.36-fpm-macos-aarch64.tar.gz",
+        "sha256": "8b9a6d048ea0b326edc510be565f6cf945ebe7017c84bd1ecd0649a240178a94"
+      }
+    ],
+    "phpmyadmin": [
+      {
+        "version": "5.2.3",
+        "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.tar.gz",
+        "path": "phpMyAdmin-5.2.3-all-languages/index.php",
+        "sha256": "12ba1c425fa4071abbd4e7668c9ebdeac0b0755a467a6d6d5026122bb47c102b"
+      },
+      {
+        "version": "5.2.2",
+        "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.2/phpMyAdmin-5.2.2-all-languages.tar.gz",
+        "path": "phpMyAdmin-5.2.2-all-languages/index.php",
+        "sha256": "8551c8bf3b166f232d5cf64bac877472e9d0cb8f2fe1858fab24f975e7d765b6"
+      },
+      {
+        "version": "5.2.1",
+        "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.tar.gz",
+        "path": "phpMyAdmin-5.2.1-all-languages/index.php",
+        "sha256": "61c763f209817d1b5d96a4c0eab65b4e36bce744f78e73bef3bebd1c07481c46"
+      },
+      {
+        "version": "5.2.0",
+        "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.0/phpMyAdmin-5.2.0-all-languages.tar.gz",
+        "path": "phpMyAdmin-5.2.0-all-languages/index.php",
+        "sha256": "f794528eebf1b723a29b89d239963e979a251fb484fd6e788919bf8cbca7db39"
+      },
+      {
+        "version": "5.1.4",
+        "url": "https://files.phpmyadmin.net/phpMyAdmin/5.1.4/phpMyAdmin-5.1.4-all-languages.tar.gz",
+        "path": "phpMyAdmin-5.1.4-all-languages/index.php",
+        "sha256": "3fa76c21367ac1b10a087541213c7d62a923185475e6ed820c074cd9baaffa12"
+      }
+    ],
+    "phpunit": [
+      {
+        "version": "13.5.2",
+        "url": "https://phar.phpunit.de/phpunit-13.5.2.phar",
+        "path": "phpunit",
+        "sha256": "1e7392ca29b4e0caec0a8a7891947e671dd3620204e2b3f38056fdea846c93a8"
+      },
+      {
+        "version": "13.5.1",
+        "url": "https://phar.phpunit.de/phpunit-13.5.1.phar",
+        "path": "phpunit",
+        "sha256": "930eb38d4bb54e80839a06dd98686e867d809cf4a8a36ed96657c63554728cdb"
+      },
+      {
+        "version": "13.5.0",
+        "url": "https://phar.phpunit.de/phpunit-13.5.0.phar",
+        "path": "phpunit",
+        "sha256": "869bab5bdd7160b28a6afa7404b63d270cb0850aa1ef7450b575985f08fa23a8"
+      },
+      {
+        "version": "13.4.0",
+        "url": "https://phar.phpunit.de/phpunit-13.4.0.phar",
+        "path": "phpunit",
+        "sha256": "c2bf3c0be872eacc31b711f7d207ca8423e35144d466e01b53b9d30e22f391c5"
+      },
+      {
+        "version": "12.5.48",
+        "url": "https://phar.phpunit.de/phpunit-12.5.48.phar",
+        "path": "phpunit",
+        "sha256": "a6c8e768b9b7693f7c92d07302af12078e673e0c5d961ad7940925372f9113c1"
+      },
+      {
+        "version": "11.5.50",
+        "url": "https://phar.phpunit.de/phpunit-11.5.50.phar",
+        "path": "phpunit",
+        "sha256": "dc08233c4d6d83c830feff05c7ab701a1b52a154fbd454ce3670c1792e09e4a7"
+      }
+    ],
+    "pie": [
+      {
+        "version": "1.6.4",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.4/pie.phar",
+        "sha256": "16e87b4e3870dc3045690afaf0b6833dab4af23b418cebd121aedb96ffe1946d",
+        "size": 9778965
+      },
+      {
+        "version": "1.6.3",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.3/pie.phar",
+        "sha256": "88292fa1406b4ded8922f30fc9413510691a143936fbb8733287bde02e41f40f",
+        "size": 9750353
+      },
+      {
+        "version": "1.6.2",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.2/pie.phar",
+        "sha256": "30e4dd8f597fb72599f3ca6129e908f3d8f53095e23f2fb5a2152bb69ace9231",
+        "size": 9750338
+      },
+      {
+        "version": "1.6.1",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.1/pie.phar",
+        "sha256": "e99400532e25cd3b65cb7b6688df93c9296a689f01bb0a4471869a3cbbac83ba",
+        "size": 9301313
+      },
+      {
+        "version": "1.6.0",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.6.0/pie.phar",
+        "sha256": "81041b276f4e23dfdfa6dc941e5745f9adec824a1bcf6141e226181ef43f519e",
+        "size": 9279200
+      },
+      {
+        "version": "1.5.9",
+        "path": "pie",
+        "url": "https://github.com/php/pie/releases/download/1.5.9/pie.phar",
+        "sha256": "da5fb436dc7e1a9b6e08e162302f55815bb8ddda19e3422782f7c7ff3db18a9a",
+        "size": 9823471
+      }
+    ],
+    "pnpm": [
+      {
+        "version": "12.29.0",
+        "url": "https://registry.npmjs.org/@pnpm/exe.darwin-arm64/-/exe.darwin-arm64-12.29.0.tgz",
+        "path": "package/pnpm",
+        "sha512": "4ce44a1c6f4622d0afeffd78910eb36574a7fdbca07b13a68501909c61cd54c8ce6672063bfff7b60c97149198521b150acb7d177265973bd67c58a4c6913d1c",
+        "native": true
+      },
+      {
+        "version": "12.28.0",
+        "url": "https://registry.npmjs.org/@pnpm/exe.darwin-arm64/-/exe.darwin-arm64-12.28.0.tgz",
+        "path": "package/pnpm",
+        "sha512": "46311f54ca6ec302a21089a1b68471a282254715edca4973ca220bec38a3fcfd9b0288fd6d5ea2c8908fe0b8f0169501152c0bc4429fc640ef38d29910d0dbc5",
+        "native": true
+      },
+      {
+        "version": "12.27.0",
+        "url": "https://registry.npmjs.org/@pnpm/exe.darwin-arm64/-/exe.darwin-arm64-12.27.0.tgz",
+        "path": "package/pnpm",
+        "sha512": "b05fb2a21624eb2b8dca3cbb38b4e96c1804ce7646823957286521732594708e7e90bf14a0978851c64cfbad4acd4d0517d0713d1063dbf7d6fe7bfb18bed14f",
+        "native": true
+      },
+      {
+        "version": "12.26.0",
+        "url": "https://registry.npmjs.org/@pnpm/exe.darwin-arm64/-/exe.darwin-arm64-12.26.0.tgz",
+        "path": "package/pnpm",
+        "sha512": "a64d3344c1186547fadcf4a7f6c73d210f2d2e2c474690067a6df8ab228062d4ca10b71bb9f4365f6ef53254ba1096c689c8850b6d5679ade1df0581adad6f1d",
+        "native": true
+      },
+      {
+        "version": "12.25.1",
+        "url": "https://registry.npmjs.org/@pnpm/exe.darwin-arm64/-/exe.darwin-arm64-12.25.1.tgz",
+        "path": "package/pnpm",
+        "sha512": "3571b691a5c0eee8b74fb6b39e10261bc030599fc198a931a93f43208409d235358cb2a446119c7b581bc89f9101e18ac741dc4470096d18b7f257078290ad78",
+        "native": true
+      }
+    ],
+    "postgresql@17": [
+      {
+        "version": "19.0",
+        "path": "bin/postgres",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v3.0/Postgres-3.0-19.dmg",
+        "sha256": "403ac1942c2d505d1784e1c71f2792f88c4d8f87eb4be83a0e7db1114bacf031",
+        "size": 129124913
+      },
+      {
+        "version": "18.7",
+        "path": "bin/postgres",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.7/Postgres-2.9.7-18.dmg",
+        "sha256": "e00a4a45e322bb966253bab691c83fac06ec8eacf6833da27c98d4179f5052f6",
+        "size": 122645410
+      },
+      {
+        "version": "17.12",
+        "path": "bin/postgres",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.7/Postgres-2.9.7-17.dmg",
+        "sha256": "e1f45cf63f2dfc4120e9ef3caae7ffe70dade56d54b9f0e00235dce347f847c9",
+        "size": 119766608
+      },
+      {
+        "version": "17.11",
+        "path": "bin/postgres",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.6/Postgres-2.9.6-17.dmg",
+        "sha256": "b38bb00b8c8702a568270aab85995c550f7f93d1503b818efdc5ff9a519b7168",
+        "size": 119621638
+      },
+      {
+        "version": "17.10",
+        "path": "bin/postgres",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.5/Postgres-2.9.5-17.dmg",
+        "sha256": "9189567e943edfa2441c4bc72751bcfb9b417fb3f7cc32d2252991e92b22d2d0",
+        "size": 119557094
+      },
+      {
+        "version": "17.9",
+        "path": "bin/postgres",
+        "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v2.9.4/Postgres-2.9.4-17.dmg",
+        "sha256": "62a63d5f76752826d6f08340faebd1f1f95d4a867a43a9edb75ccbf3df41c78b",
+        "size": 119482409
+      }
+    ],
+    "python3": [
+      {
+        "version": "20261211",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.13.18%2B20261211-aarch64-apple-darwin-install_only_stripped.tar.gz",
+        "path": "python/bin/python3.13",
+        "sha256": "20f92cc152f5aa46ea47acace237833feb7c1b2a538e7845cca186aa69f99041"
+      },
+      {
+        "version": "20261210",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.13.18%2B20261210-aarch64-apple-darwin-install_only_stripped.tar.gz",
+        "path": "python/bin/python3.13",
+        "sha256": "8c4a13c2e1f8cd5baad0c25c9a0d8a68b916805d0aa1078a62861d32ec0058f1"
+      },
+      {
+        "version": "20261208",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.13.18%2B20261208-aarch64-apple-darwin-install_only_stripped.tar.gz",
+        "path": "python/bin/python3.13",
+        "sha256": "84822e190b61355cb221ae0f376a29e386f0017e908876914c6bc0a15886b45a"
+      },
+      {
+        "version": "20261201",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.13.18%2B20261201-aarch64-apple-darwin-install_only_stripped.tar.gz",
+        "path": "python/bin/python3.13",
+        "sha256": "268742d897c489ab565f7d6d00079ddf27cf5960abae4901dfb9abe51a774474"
+      },
+      {
+        "version": "20261124",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.13.18%2B20261124-aarch64-apple-darwin-install_only_stripped.tar.gz",
+        "path": "python/bin/python3.13",
+        "sha256": "296f0903cccda15a5c9d3d8393cd2204718aeffd9b095a00f812d75c7b1c0967"
+      }
+    ],
+    "rust": [
+      {
+        "version": "1.100.1",
+        "path": "bin/rustc",
+        "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-aarch64-apple-darwin.tar.xz",
+        "sha256": "d3ef86b9c27587497485824d8d485146c6759041c6f343e81f962213b3ea6752"
+      },
+      {
+        "version": "1.100.0",
+        "path": "bin/rustc",
+        "url": "https://static.rust-lang.org/dist/2026-11-12/rust-1.100.0-aarch64-apple-darwin.tar.xz",
+        "sha256": "68ba729fe20df0f74309ef55ffbe518fc982177f327651b06112ef11e8e1de0d"
+      },
+      {
+        "version": "1.99.0",
+        "path": "bin/rustc",
+        "url": "https://static.rust-lang.org/dist/2026-10-01/rust-1.99.0-aarch64-apple-darwin.tar.xz",
+        "sha256": "0306e4813a6fa7d4353de68f0bb9a8216b4ca04b1cdee409d0e301f958e55dd2"
+      },
+      {
+        "version": "1.98.0",
+        "path": "bin/rustc",
+        "url": "https://static.rust-lang.org/dist/2026-08-20/rust-1.98.0-aarch64-apple-darwin.tar.xz",
+        "sha256": "5395f380bd220890b89b7e8ce137f3965cf0625b6f561af11e97c8d5c8743c3b"
+      },
+      {
+        "version": "1.97.0",
+        "path": "bin/rustc",
+        "url": "https://static.rust-lang.org/dist/2026-07-09/rust-1.97.0-aarch64-apple-darwin.tar.xz",
+        "sha256": "44f35089605c8ab8cafb7d21e3497a57c24ae48e789729b5924fd2719dae0388"
+      }
+    ],
+    "rustfs": [
+      {
+        "version": "1.0.7",
+        "path": "rustfs",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-macos-aarch64-v1.0.7.zip",
+        "sha256": "4b8c7cf06c9b1c640bf48efdb92f0ab6857cac2836f591f3642c81d2d2f0813f",
+        "size": 100487074
+      },
+      {
+        "version": "1.0.6",
+        "path": "rustfs",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.6/rustfs-macos-aarch64-v1.0.6.zip",
+        "sha256": "e0bf7e8aeee45490034576fde6513377db81844d8c40e24c57269e9bb274882f",
+        "size": 97957409
+      },
+      {
+        "version": "1.0.5",
+        "path": "rustfs",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.5/rustfs-macos-aarch64-v1.0.5.zip",
+        "sha256": "7c568946ab86df54bb3a7fffee66b4d05896219bec6629f0f7e6366aa69a26ac",
+        "size": 97090032
+      },
+      {
+        "version": "1.0.4",
+        "path": "rustfs",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.4/rustfs-macos-aarch64-v1.0.4.zip",
+        "sha256": "49057482769d7904ef95dc40457d71122f48cbb8e9e0725a0817a3ec6daf8270",
+        "size": 91302787
+      },
+      {
+        "version": "1.0.3",
+        "path": "rustfs",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.3/rustfs-macos-aarch64-v1.0.3.zip",
+        "sha256": "9ec6f2ad89df88db9b8889f59e37bb27f6b67c61ee8a97968dd90aaa2ac4dd30",
+        "size": 91287241
+      },
+      {
+        "version": "1.0.2",
+        "path": "rustfs",
+        "url": "https://github.com/rustfs/rustfs/releases/download/1.0.2/rustfs-macos-aarch64-v1.0.2.zip",
+        "sha256": "80aef3a8c879bfe160ffdc2b983305004fa5a5d2053c2306c0c3831882e1ec46",
+        "size": 91269271
+      }
+    ],
+    "silo": [
+      {
+        "version": "20261207070000.0.0",
+        "path": "silo",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo_20261207070000.0.0_darwin_arm64.tar.gz",
+        "sha256": "2c6ed8bf65fa342ee2bb839fc96a39bbc511c708958f70bc1bdde6d28001e5d6",
+        "size": 35822890
+      },
+      {
+        "version": "20261112000000.0.0",
+        "path": "silo",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-12T00-00-00Z/silo_20261112000000.0.0_darwin_arm64.tar.gz",
+        "sha256": "867a6cdf5521aaab34e87ed3f66df241e0d6e3dc11606721a15b7ed9e1da83c5",
+        "size": 34963586
+      },
+      {
+        "version": "20261109000000.0.0",
+        "path": "silo",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-11-09T00-00-00Z/silo_20261109000000.0.0_darwin_arm64.tar.gz",
+        "sha256": "92efb1199b673aad0f6d4b6e595fcfad30268282d9b8808679832ed832bbe076",
+        "size": 34830083
+      },
+      {
+        "version": "20261026000000.0.0",
+        "path": "silo",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-10-26T00-00-00Z/silo_20261026000000.0.0_darwin_arm64.tar.gz",
+        "sha256": "8478bdf9209962ea82a40f386785c5d0cadc09b0d04d5a58e160bfca7adfc59e",
+        "size": 33015901
+      },
+      {
+        "version": "20261018000000.0.0",
+        "path": "silo",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-10-18T00-00-00Z/silo_20261018000000.0.0_darwin_arm64.tar.gz",
+        "sha256": "fdbc57117200c47d87d769301a32be54589844066028ec57efcc48c2886296f9",
+        "size": 31965587
+      },
+      {
+        "version": "20260916000000.0.0",
+        "path": "silo",
+        "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-09-16T00-00-00Z/silo_20260916000000.0.0_darwin_arm64.tar.gz",
+        "sha256": "6bb442de06b644eeaf7ab0e5827e6fd5ec1dfcc9e9d482343d94f81c4047edb8",
+        "size": 31914755
+      }
+    ],
+    "sqlite3": [
+      {
+        "version": "3.55.0",
+        "url": "https://www.sqlite.org/2026/sqlite-tools-osx-arm64-3550000.zip",
+        "path": "sqlite3",
+        "sha256": "46953198ba5d158507d41b518c8e7aa5621e5ceb9da19f128f18b9f90195e9eb"
+      },
+      {
+        "version": "3.54.0",
+        "url": "https://www.sqlite.org/2026/sqlite-tools-osx-arm64-3540000.zip",
+        "path": "sqlite3",
+        "sha256": "e2683856665411665bb2a7979ba3ae52613530dff039cad584aed97cefc8ada9"
+      },
+      {
+        "version": "3.53.0",
+        "url": "https://www.sqlite.org/2026/sqlite-tools-osx-arm64-3530000.zip",
+        "path": "sqlite3",
+        "sha256": "4fd16681af51b7dd002053a269ce00c95a7dbe76cc7832ffc3505f8228d020bc"
+      },
+      {
+        "version": "3.52.0",
+        "url": "https://www.sqlite.org/2026/sqlite-tools-osx-arm64-3520000.zip",
+        "path": "sqlite3",
+        "sha256": "f50d2c59e52cc820a1658ee9582d8aed11f6ad8c48aa3ff26b2042e44a706bc7"
+      },
+      {
+        "version": "3.51.2",
+        "url": "https://www.sqlite.org/2026/sqlite-tools-osx-arm64-3510200.zip",
+        "path": "sqlite3",
+        "sha256": "0d672a4729817bc92034004b7c81b6876e961f4701416593e051b7bf535c943c"
+      }
+    ],
+    "typesense": [
+      {
+        "version": "30.2",
+        "path": "typesense-server",
+        "native": true,
+        "url": "https://dl.typesense.org/releases/30.2/typesense-server-30.2-darwin-arm64.tar.gz",
+        "size": 38399663,
+        "sha256": "7d8d6d0c33930ad20ea23dd184250547b16615944be891b2078e8a075152fa7e"
+      },
+      {
+        "version": "30.1",
+        "path": "typesense-server",
+        "native": true,
+        "url": "https://dl.typesense.org/releases/30.1/typesense-server-30.1-darwin-arm64.tar.gz",
+        "size": 38380249,
+        "sha256": "dcbf09f30ecea7c3ff3245043611f6ec2eea87a6851b4462572825bb87e3be33"
+      },
+      {
+        "version": "30.0",
+        "path": "typesense-server",
+        "native": true,
+        "url": "https://dl.typesense.org/releases/30.0/typesense-server-30.0-darwin-arm64.tar.gz",
+        "size": 38379262,
+        "sha256": "37af10c9284959e59055ed60458d492d2b2b7ddf7d8434caac888233324f96e5"
+      },
+      {
+        "version": "29.1",
+        "path": "typesense-server",
+        "native": true,
+        "url": "https://dl.typesense.org/releases/29.1/typesense-server-29.1-darwin-arm64.tar.gz",
+        "size": 38153854,
+        "sha256": "047ea1dbb154f6bac6a913e0376da47ce7f76b5c90e089cd558fa6b345979299"
+      },
+      {
+        "version": "29.0",
+        "path": "typesense-server",
+        "native": true,
+        "url": "https://dl.typesense.org/releases/29.0/typesense-server-29.0-darwin-arm64.tar.gz",
+        "size": 38153196,
+        "sha256": "c80391fdb1980501a9f0c965861d322b2aa622d776f887cb89bdd6fa5207c2bd"
+      }
+    ],
+    "wp": [
+      {
+        "version": "v3.0.1",
+        "path": "wp",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar",
+        "sha256": "9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161",
+        "size": 5828830
+      },
+      {
+        "version": "v3.0.0",
+        "path": "wp",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.0/wp-cli-3.0.0.phar",
+        "sha256": "c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99",
+        "size": 5813269
+      },
+      {
+        "version": "v2.12.0",
+        "path": "wp",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar",
+        "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c",
+        "size": 7142777
+      },
+      {
+        "version": "v2.11.0",
+        "sha256": "a39021ac809530ea607580dbf93afbc46ba02f86b6cffd03de4b126ca53079f6",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.11.0/wp-cli-2.11.0.phar",
+        "path": "wp"
+      },
+      {
+        "version": "v2.10.0",
+        "sha256": "4c6a93cecae7f499ca481fa7a6d6d4299c8b93214e5e5308e26770dbfd3631df",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.10.0/wp-cli-2.10.0.phar",
+        "path": "wp"
+      },
+      {
+        "version": "v2.9.0",
+        "sha256": "af6b7ccc21ed0907cb504db5a059f0e120117905a6017bfdd4375cee3c93d864",
+        "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.9.0/wp-cli-2.9.0.phar",
+        "path": "wp"
+      }
+    ],
+    "yarn": [
+      {
+        "version": "v1.22.22",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.22/yarn-v1.22.22.tar.gz",
+        "path": "yarn-v1.22.22/bin/yarn.js",
+        "sha256": "88268464199d1611fcf73ce9c0a6c4d44c7d5363682720d8506f6508addf36a0"
+      },
+      {
+        "version": "v1.22.21",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.21/yarn-v1.22.21.tar.gz",
+        "path": "yarn-v1.22.21/bin/yarn.js",
+        "sha256": "a55bb4e85405f5dfd6e7154a444e7e33ad305d7ca858bad8546e932a6688df08"
+      },
+      {
+        "version": "v1.22.20",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.20/yarn-v1.22.20.tar.gz",
+        "path": "yarn-v1.22.20/bin/yarn.js",
+        "sha256": "b0c3b56a1f6f35ab5045336f357c03969a60b0e6bedfc06dd61eb4d9ca141a94"
+      },
+      {
+        "version": "v1.22.19",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.19/yarn-v1.22.19.tar.gz",
+        "path": "yarn-v1.22.19/bin/yarn.js",
+        "sha256": "732620bac8b1690d507274f025f3c6cfdc3627a84d9642e38a07452cc00e0f2e"
+      },
+      {
+        "version": "v1.22.18",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.18/yarn-v1.22.18.tar.gz",
+        "path": "yarn-v1.22.18/bin/yarn.js",
+        "sha256": "816e5c073b3d35936a398d1fe769ebbcd517298e3510b649e8fc67cd3a62e113"
+      },
+      {
+        "version": "v1.22.17",
+        "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.17/yarn-v1.22.17.tar.gz",
+        "path": "yarn-v1.22.17/bin/yarn.js",
+        "sha256": "267982c61119a055ba2b23d9cf90b02d3d16c202c03cb0c3a53b9633eae37249"
+      }
+    ]
+  },
+  "signature": "bzoKACic4pCC+fi251F7EbmNNLCMjsfWb9W6i6ouenSC2zZRR+J99tgDoyEDWmjs3vFrS4mXtl9b2LwanNVHCg=="
+}

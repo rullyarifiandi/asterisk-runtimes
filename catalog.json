@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1797256738134,
+  "revision": 1797258015538,
   "platforms": {
     "darwin-arm64": {
       "node": [
@@ -102,6 +102,42 @@
       ],
       "redis": [
         {
+          "version": "8.12.2-ast2",
+          "filename": "redis-8.12.2-ast2.tar.gz",
+          "path": "bin/redis-server",
+          "size": 1815476,
+          "sha256": "83be3662c4df5126456c199aff11c4640c67caa081b7a3a67a6e6ffcc62f0736",
+          "tag": "runtime-1797258015538",
+          "url": "https://download.redis.io/releases/redis-8.12.2.tar.gz"
+        },
+        {
+          "version": "8.12.1-ast2",
+          "filename": "redis-8.12.1-ast2.tar.gz",
+          "path": "bin/redis-server",
+          "size": 1814890,
+          "sha256": "798e300db2c0070e5a70add2561ce321f55cc3bf98625e2dbe0c0074c3dea70d",
+          "tag": "runtime-1797258015538",
+          "url": "https://download.redis.io/releases/redis-8.12.1.tar.gz"
+        },
+        {
+          "version": "8.12.0-ast2",
+          "filename": "redis-8.12.0-ast2.tar.gz",
+          "path": "bin/redis-server",
+          "size": 1814673,
+          "sha256": "ba0aabcd98347daa75e75b59e3a482db94df683830f317fa554ca166406c7af7",
+          "tag": "runtime-1797258015538",
+          "url": "https://download.redis.io/releases/redis-8.12.0.tar.gz"
+        },
+        {
+          "version": "8.10.5-ast2",
+          "filename": "redis-8.10.5-ast2.tar.gz",
+          "path": "bin/redis-server",
+          "size": 1607904,
+          "sha256": "1bc27c8b95eb30072c56dc0efd7c4efcd0872c0573d24bb72a87286e46c82242",
+          "tag": "runtime-1797258015538",
+          "url": "https://download.redis.io/releases/redis-8.10.5.tar.gz"
+        },
+        {
           "version": "7.4.2-ast2",
           "filename": "redis-7.4.2-ast2.tar.gz",
           "path": "bin/redis-server",
@@ -112,6 +148,42 @@
         }
       ],
       "memcached": [
+        {
+          "version": "1.6.47-ast2",
+          "filename": "memcached-1.6.47-ast2.tar.gz",
+          "path": "bin/memcached",
+          "size": 199122,
+          "sha256": "eaf089ae867f570143e927ba450a9bd328f02e9b8e4ed56927077a115c94f44c",
+          "tag": "runtime-1797258015538",
+          "url": "https://memcached.org/files/memcached-1.6.47.tar.gz"
+        },
+        {
+          "version": "1.6.46-ast2",
+          "filename": "memcached-1.6.46-ast2.tar.gz",
+          "path": "bin/memcached",
+          "size": 198707,
+          "sha256": "0b91c5ef7f138ff6db12307449d043cad043a7e9c08022685fc49ecc45019fd3",
+          "tag": "runtime-1797258015538",
+          "url": "https://memcached.org/files/memcached-1.6.46.tar.gz"
+        },
+        {
+          "version": "1.6.45-ast2",
+          "filename": "memcached-1.6.45-ast2.tar.gz",
+          "path": "bin/memcached",
+          "size": 198198,
+          "sha256": "f41dd5a782b4d7add0c6a10602196207f633346c7c6348a3c27f3fda026b2ca2",
+          "tag": "runtime-1797258015538",
+          "url": "https://memcached.org/files/memcached-1.6.45.tar.gz"
+        },
+        {
+          "version": "1.6.44-ast2",
+          "filename": "memcached-1.6.44-ast2.tar.gz",
+          "path": "bin/memcached",
+          "size": 197749,
+          "sha256": "10e1cd2dfb46490336170d6b2fbfb4c6603b68a2f1813a498c6463f8c63e4d73",
+          "tag": "runtime-1797258015538",
+          "url": "https://memcached.org/files/memcached-1.6.44.tar.gz"
+        },
         {
           "version": "1.6.38-ast2",
           "filename": "memcached-1.6.38-ast2.tar.gz",
@@ -133,6 +205,42 @@
       ],
       "httpd": [
         {
+          "version": "2.4.72-ast2",
+          "filename": "httpd-2.4.72-ast2.tar.gz",
+          "path": "bin/httpd",
+          "size": 10046644,
+          "sha256": "dff67bd2e76f4abba8d09e230a50cb0d310aca40b2123eeaaa73cb7b4f529cfe",
+          "tag": "runtime-1797258015538",
+          "url": "https://archive.apache.org/dist/httpd/httpd-2.4.72.tar.gz"
+        },
+        {
+          "version": "2.4.71-ast2",
+          "filename": "httpd-2.4.71-ast2.tar.gz",
+          "path": "bin/httpd",
+          "size": 9991703,
+          "sha256": "1469d42bb5aa1aaa1223bf5eb0ba4052a659c16bf12ce6fbbbfef46cdd3e4420",
+          "tag": "runtime-1797258015538",
+          "url": "https://archive.apache.org/dist/httpd/httpd-2.4.71.tar.gz"
+        },
+        {
+          "version": "2.4.70-ast2",
+          "filename": "httpd-2.4.70-ast2.tar.gz",
+          "path": "bin/httpd",
+          "size": 9990674,
+          "sha256": "000f2ef82b15526145f9a36bd644ffdc0cd40129f965ba360eb872edbc40e876",
+          "tag": "runtime-1797258015538",
+          "url": "https://archive.apache.org/dist/httpd/httpd-2.4.70.tar.gz"
+        },
+        {
+          "version": "2.4.69-ast2",
+          "filename": "httpd-2.4.69-ast2.tar.gz",
+          "path": "bin/httpd",
+          "size": 10022649,
+          "sha256": "6e8510104cf75338d561e29e23bf51f85889b0fe9dbafa0d25ef81c0f56fcd6d",
+          "tag": "runtime-1797258015538",
+          "url": "https://archive.apache.org/dist/httpd/httpd-2.4.69.tar.gz"
+        },
+        {
           "version": "2.4.66-ast2",
           "filename": "httpd-2.4.66-ast2.tar.gz",
           "path": "bin/httpd",
@@ -143,6 +251,42 @@
         }
       ],
       "nginx": [
+        {
+          "version": "1.31.11-ast2",
+          "filename": "nginx-1.31.11-ast2.tar.gz",
+          "path": "sbin/nginx",
+          "size": 3214724,
+          "sha256": "795e65bb3cdd19a1943febee6557132f7f06fbbafa6f770a60467998e8dd1a1f",
+          "tag": "runtime-1797258015538",
+          "url": "https://nginx.org/download/nginx-1.31.11.tar.gz"
+        },
+        {
+          "version": "1.31.10-ast2",
+          "filename": "nginx-1.31.10-ast2.tar.gz",
+          "path": "sbin/nginx",
+          "size": 3214377,
+          "sha256": "c2e6cbe3ec447089cd49477799913b8129e7fd6f35549260033b767448be575f",
+          "tag": "runtime-1797258015538",
+          "url": "https://nginx.org/download/nginx-1.31.10.tar.gz"
+        },
+        {
+          "version": "1.31.9-ast2",
+          "filename": "nginx-1.31.9-ast2.tar.gz",
+          "path": "sbin/nginx",
+          "size": 3214453,
+          "sha256": "2d040dc3aef68691eba949feb545aff46b3862b6f1d659b4da86b9528e117768",
+          "tag": "runtime-1797258015538",
+          "url": "https://nginx.org/download/nginx-1.31.9.tar.gz"
+        },
+        {
+          "version": "1.31.8-ast2",
+          "filename": "nginx-1.31.8-ast2.tar.gz",
+          "path": "sbin/nginx",
+          "size": 3214377,
+          "sha256": "de1d8b6d4c2723f0cad8c8e3d3bc97a1525cccaa2f56bbc4be757eeaeaa948ce",
+          "tag": "runtime-1797258015538",
+          "url": "https://nginx.org/download/nginx-1.31.8.tar.gz"
+        },
         {
           "version": "1.28.2-ast2",
           "filename": "nginx-1.28.2-ast2.tar.gz",
@@ -155,6 +299,42 @@
       ],
       "git": [
         {
+          "version": "2.56.1-ast2",
+          "filename": "git-2.56.1-ast2.tar.gz",
+          "path": "bin/git",
+          "size": 26393079,
+          "sha256": "8cce093b0fdf2342193e8d69796b7c2bb2f0199dd6192364bc731e85f1b91301",
+          "tag": "runtime-1797258015538",
+          "url": "https://www.kernel.org/pub/software/scm/git/git-2.56.1.tar.gz"
+        },
+        {
+          "version": "2.56.0-ast2",
+          "filename": "git-2.56.0-ast2.tar.gz",
+          "path": "bin/git",
+          "size": 26377190,
+          "sha256": "2fd8673c7ecda8597d8a2886400cd9c994e698419822cc9898a62640b19000df",
+          "tag": "runtime-1797258015538",
+          "url": "https://www.kernel.org/pub/software/scm/git/git-2.56.0.tar.gz"
+        },
+        {
+          "version": "2.55.0-ast2",
+          "filename": "git-2.55.0-ast2.tar.gz",
+          "path": "bin/git",
+          "size": 25479526,
+          "sha256": "1cd613f04b5380278b51695570d2b47de61bb7e021922062102fd2b92778f352",
+          "tag": "runtime-1797258015538",
+          "url": "https://www.kernel.org/pub/software/scm/git/git-2.55.0.tar.gz"
+        },
+        {
+          "version": "2.54.0-ast2",
+          "filename": "git-2.54.0-ast2.tar.gz",
+          "path": "bin/git",
+          "size": 25215040,
+          "sha256": "e19705c722bc4cd0985415949615ad25b2c1fdd8a64d7fd7b4d05d3d3b662d11",
+          "tag": "runtime-1797258015538",
+          "url": "https://www.kernel.org/pub/software/scm/git/git-2.54.0.tar.gz"
+        },
+        {
           "version": "2.51.2-ast2",
           "filename": "git-2.51.2-ast2.tar.gz",
           "path": "bin/git",
@@ -165,6 +345,42 @@
         }
       ],
       "valkey": [
+        {
+          "version": "9.2.2-ast2",
+          "filename": "valkey-9.2.2-ast2.tar.gz",
+          "path": "bin/valkey-server",
+          "size": 2019601,
+          "sha256": "6c09d4d0659491c46e1880d629a17cea004a92ec7ec1cad2f09a2fcb117c51cb",
+          "tag": "runtime-1797258015538",
+          "url": "https://github.com/valkey-io/valkey/archive/refs/tags/9.2.2.tar.gz"
+        },
+        {
+          "version": "9.2.1-ast2",
+          "filename": "valkey-9.2.1-ast2.tar.gz",
+          "path": "bin/valkey-server",
+          "size": 2016032,
+          "sha256": "382fd0375020f68016972bc9cfefb5ce8a869d096d7e24011d1444d50f8b41ca",
+          "tag": "runtime-1797258015538",
+          "url": "https://github.com/valkey-io/valkey/archive/refs/tags/9.2.1.tar.gz"
+        },
+        {
+          "version": "9.2.0-ast2",
+          "filename": "valkey-9.2.0-ast2.tar.gz",
+          "path": "bin/valkey-server",
+          "size": 2016065,
+          "sha256": "a39bdd04861f40c1158f588eae914cfa785726e956da96f8a245ad721544ed97",
+          "tag": "runtime-1797258015538",
+          "url": "https://github.com/valkey-io/valkey/archive/refs/tags/9.2.0.tar.gz"
+        },
+        {
+          "version": "9.1.0-ast2",
+          "filename": "valkey-9.1.0-ast2.tar.gz",
+          "path": "bin/valkey-server",
+          "size": 1717940,
+          "sha256": "fabb3794d084d8efa4a14143bed3de47bf0c231c2240fda4d532034082da6007",
+          "tag": "runtime-1797258015538",
+          "url": "https://github.com/valkey-io/valkey/archive/refs/tags/9.1.0.tar.gz"
+        },
         {
           "version": "8.1.4-ast2",
           "filename": "valkey-8.1.4-ast2.tar.gz",
@@ -187,6 +403,15 @@
         }
       ],
       "php": [
+        {
+          "version": "8.6.0-ast2",
+          "filename": "php-8.6.0-ast2.tar.gz",
+          "path": "bin/php-fpm",
+          "size": 21162040,
+          "sha256": "af4a13310fac1c02d9413231de815caa2d3ff22a11a9b3c25e9a7f77df546fef",
+          "tag": "runtime-1797258015538",
+          "url": "https://www.php.net/distributions/php-8.6.0.tar.gz"
+        },
         {
           "version": "8.4.15-ast2",
           "filename": "php-8.4.15-ast2.tar.gz",
@@ -529,5 +754,5 @@
       ]
     }
   },
-  "signature": "XlnuKruEw88uWZ5ojBaqYejMg690h+a4l+5TwlL49KHF/uBCPj79tea3uX0OrD6CkzFPMm6cCM37Kzz44hWlDQ=="
+  "signature": "58aEGoRBZptpZSDbq38TQGB5vsWwcnT3fKlL046S8z1EwNnPWttD+UmEcFWUAoAPX/ha6GBuSC+VCyXZX7V7Bw=="
 }

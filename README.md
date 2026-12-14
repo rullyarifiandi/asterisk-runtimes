@@ -72,3 +72,9 @@ git push --atomic origin main "$tag"
 ```
 
 The inventory in `staged.json` signs source archive sizes and SHA-256 digests. GitHub Actions checks both signatures, version history and the exact draft asset set against GitHub's reported sizes and digests before publication. These checks verify the files selected by the maintainer. Each package still needs a license review and a smoke test. Retain source assets alongside the binaries for as long as they are distributed.
+
+## Additional macOS arm64 versions
+
+Desktop 0.7.1 also verifies [upstream.json](./upstream.json) on main with the pinned publisher key. This supplemental index contains download URLs and checksums. RustFS, FrankenPHP, Meilisearch, Bun, Deno, Typesense and pgAdmin 4 download from upstream. These files are subject to each publisher's terms and availability. Refresh the registry for new signed entries. The client keeps a bundled fallback.
+
+This release adds 25 Apple Silicon builds across PHP, Apache HTTP Server, nginx, Memcached, Redis, Valkey and Git. See sources-native.tar for source archives and build instructions, plus the matching sources-redis archives for Redis. Back up databases before switching versions. Separate PostgreSQL major versions use separate clusters and require an explicit data migration.
