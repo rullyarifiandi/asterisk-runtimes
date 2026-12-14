@@ -1,0 +1,9 @@
+*
+!/.github/
+!/.github/workflows/
+!/.github/workflows/releases.yml
+!/.gitignore
+!/README.md
+!/catalog.json
+!/publisher.pem
+!/release.mjs

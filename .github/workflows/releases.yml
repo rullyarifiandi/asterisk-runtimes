@@ -1,0 +1,21 @@
+name: Publish signed runtime catalog
+on:
+  push:
+    tags: ['runtime-*']
+permissions:
+  contents: write
+concurrency:
+  group: runtime-publication
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify catalog and publish official archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node release.mjs publish
