@@ -106,6 +106,8 @@ module.exports = async function probe(id, bin, root, run, cli) {
           "log_errors=1",
           "-d",
           "error_reporting=8191",
+          "-d",
+          "output_buffering=65536",
         );
       if (id === "phpmyadmin")
         fs.writeFileSync(
@@ -122,6 +124,22 @@ module.exports = async function probe(id, bin, root, run, cli) {
           signal: AbortSignal.timeout(3000),
         });
         const body = await res.text();
+        if (
+          id === "phpmyadmin" &&
+          !body.toLowerCase().includes("password") &&
+          !check.reported
+        ) {
+          check.reported = true;
+          console.log(
+            "PHP diagnostics",
+            run(cli, [
+              ...args.slice(0, -4),
+              "-r",
+              'echo PHP_VERSION," ",error_reporting()," ",ini_get("display_errors")," ",ini_get("output_buffering")," ",php_ini_loaded_file();',
+            ]),
+            body.replace(/<[^>]*>/g, "").slice(-520),
+          );
+        }
         if (
           !res.ok ||
           !body.toLowerCase().includes(id) ||
