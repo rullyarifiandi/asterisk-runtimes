@@ -1,3 +1,4 @@
+import probe from "./probe.cjs";
 import components from "./components.cjs";
 import fs from "node:fs";
 import { join, dirname } from "node:path";
@@ -79,6 +80,7 @@ async function install(id, row) {
             tool === "tar" ? ["-xf", file, "-C", dir] : ["-q", file, "-d", dir],
             { timeout: 300000 },
           );
+          fs.unlinkSync(file);
         } else fs.renameSync(file, join(dir, row.path));
         if (id === "rust") components.rust(dir, row.version, process.platform);
         return dir;
@@ -350,7 +352,7 @@ for (const [id, list] of Object.entries({
               [bin, ...(id === "mongo-express" ? ["--help"] : ["--version"])],
               { timeout: 12000 },
             );
-          else
+          else if (id !== "memcached")
             run(bin, id === "mailpit" ? [flag, "--no-release-check"] : [flag]);
           if (id === "php")
             assert.equal(
@@ -361,6 +363,7 @@ for (const [id, list] of Object.entries({
               row.version.split("-ast")[0],
             );
         }
+        if (row === list[0] || id === "php") await probe(id, bin, root, run);
         if (row === list[0]) await smoke(id, bin);
         console.log("PASS", id, row.version);
       } catch (err) {

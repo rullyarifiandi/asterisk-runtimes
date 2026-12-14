@@ -7,6 +7,7 @@ on:
       - 'upstream-*-x64.json'
       - 'check-platform.mjs'
       - 'components.cjs'
+      - 'probe.cjs'
       - 'upstream-*-v2.json'
       - '.github/workflows/platforms.yml'
 permissions:
