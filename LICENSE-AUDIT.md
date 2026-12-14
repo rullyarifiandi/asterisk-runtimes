@@ -22,3 +22,7 @@ Scope covers five public releases through [runtime-1797258015538](https://github
 | pgAdmin 4 and Typesense | Prior URLs used non-GitHub hosts. Excluded for download origin, without a conclusion about redistribution rights. |
 
 For each new release, review exact versions, bundled libraries, attribution, corresponding source and upstream changes before signing. A GitHub URL and a valid signature alone do not establish redistribution rights.
+
+## Supplemental x64 catalogs
+
+The [Windows](./upstream-win32-x64.json) and [Linux](./upstream-linux-x64.json) indexes add signed GitHub release references only. No additional third-party archives are mirrored here. These supplement the previous archive inventory. In particular, [Windows PHP](https://github.com/shivammathur/php-builder-windows), [Linux PHP](https://github.com/publicala/php-ci-static) and [PostgreSQL](https://github.com/theseus-rs/postgresql-binaries) are community builds. Check their upstream licenses, bundled extensions, dependencies and distribution terms before repackaging. An automated smoke test checks operability and integrity, not redistribution rights.

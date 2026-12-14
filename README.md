@@ -80,3 +80,16 @@ The inventory in `staged.json` signs source archive sizes and SHA-256 digests. G
 Desktop 0.7.2 verifies [upstream.json](./upstream.json) on main with the pinned publisher key. Both catalogs use GitHub Releases for downloads. Some packages such as Bun, Deno, Meilisearch Community, FrankenPHP and RustFS download directly from their projects on GitHub. The client excludes SSPL entries in the historical archive catalog. Older clients may still have prior sources configured.
 
 The latest runtime release adds 25 Apple Silicon builds across PHP, Apache HTTP Server, nginx, Memcached, Redis, Valkey and Git. See sources-native.tar for source archives and build instructions, plus the matching sources-redis archives for Redis. Back up databases before switching versions. Separate PostgreSQL major versions use separate clusters and require an explicit data migration.
+
+## Windows and Linux x64
+
+Asterisk Desktop 0.7.2 for Windows x64 and Linux x64 uses a separate signed supplemental catalog per platform. Both use the existing Node.js, Go and SQLite release assets. Additional downloads come directly from project or community release pages on GitHub. The endpoint, executable path, version, digest and platform are signed. Each app also includes a copy of its index for offline listing.
+
+| Target | Index | Packages including the three shared runtimes | Version entries |
+| --- | --- | --- | --- |
+| Windows x64 | [win32-x64](./upstream-win32-x64.json) | 25 | 126 |
+| Linux x64 | [linux-x64](./upstream-linux-x64.json) | 25 | 128 |
+
+The Windows PHP build includes CGI and CLI. Linux PHP uses the CLI and built-in development server. Sites with PHP-FPM need a separate FastCGI installation. PostgreSQL uses separate data directories by major version. Check extensions before migrating. The PostgreSQL archive also supplies the optional CLI tools. Node includes npm.
+
+[Native checks](https://github.com/rullyarifiandi/asterisk-runtimes/actions/workflows/platforms.yml) verify both signatures and download checksums on Windows Server 2025 and Ubuntu 24.04. They exercise all listed PHP, PostgreSQL server and Node versions and the first listed version of each other package. Service probes check local HTTP responses, PostgreSQL executes a query, and the PHP scripts are syntax checked. These checks cover the selected release files independently of the desktop installer and GUI.

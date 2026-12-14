@@ -163,7 +163,13 @@ async function smoke(id, bin) {
     frankenphp: ["php-server", "--listen", addr, "--root", dir],
     caddy: ["file-server", "--listen", addr, "--root", dir],
     meilisearch: ["--http-addr", addr, "--db-path", join(dir, "index")],
-    mailpit: ["--listen", addr, "--smtp", consoleAddr],
+    mailpit: [
+      "--listen",
+      addr,
+      "--smtp",
+      consoleAddr,
+      "--disable-version-check",
+    ],
     rustfs: ["--address", addr, "--console-address", consoleAddr, "."],
     silo: ["server", dir, "--address", addr, "--console-address", consoleAddr],
   };
@@ -261,7 +267,7 @@ for (const [id, list] of Object.entries({
               mkcert: "-version",
               php: "-v",
             }[id] || "--version";
-          run(bin, [flag]);
+          run(bin, id === "mailpit" ? [flag, "--no-release-check"] : [flag]);
           if (id === "php")
             assert.equal(
               run(join(dirname(bin), "php" + suffix), [
