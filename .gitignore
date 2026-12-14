@@ -11,3 +11,7 @@
 !/upstream.json
 !/LICENSE-AUDIT.md
 !/license-inventory.csv
+!/upstream-win32-x64.json
+!/upstream-linux-x64.json
+!/check-platform.mjs
+!/.github/workflows/platforms.yml
