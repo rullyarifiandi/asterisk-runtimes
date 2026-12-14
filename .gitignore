@@ -15,3 +15,5 @@
 !/upstream-linux-x64.json
 !/check-platform.mjs
 !/.github/workflows/platforms.yml
+!/build-linux.sh
+!/.github/workflows/compile.yml

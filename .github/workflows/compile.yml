@@ -1,0 +1,27 @@
+name: Build Linux runtime candidates
+on:
+  push:
+    paths: ['build-linux.sh', '.github/workflows/compile.yml']
+    branches: ['linux-builds']
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [vector, redis, valkey]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: bash build-linux.sh ${{ matrix.target }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: linux-${{ matrix.target }}
+          path: artifacts/*.tar.gz
+          if-no-files-found: warn
+          retention-days: 3
