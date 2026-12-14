@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1797253547819,
+  "revision": 1797255215944,
   "platforms": {
     "darwin-arm64": {
       "node": [
@@ -43,6 +43,279 @@
           "size": 2890564,
           "tag": "runtime-1797253547819",
           "url": "https://www.sqlite.org/2026/sqlite-tools-osx-arm64-3550000.zip"
+        }
+      ],
+      "postgresql@17": [
+        {
+          "version": "17.12-ast2",
+          "filename": "postgresql@17-17.12-ast2.tar.gz",
+          "path": "bin/postgres",
+          "size": 122321503,
+          "sha256": "427f309291da9909cf56370db036c47cc2267f1bea3f98ad6e467cd0bde3afc0",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/PostgresApp/PostgresApp/releases/download/v3.0/Postgres-3.0-14-15-16-17-18-19.dmg"
+        }
+      ],
+      "cloudflared": [
+        {
+          "version": "2026.12.0-ast2",
+          "filename": "cloudflared-2026.12.0-ast2.tar.gz",
+          "path": "cloudflared",
+          "size": 20648180,
+          "sha256": "aa9c306be3f4f42e56c0bd0a1640aa12fc4a3bed69266a5685da11f217608d0b",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-arm64.tgz"
+        }
+      ],
+      "composer": [
+        {
+          "version": "2.11.4-ast2",
+          "filename": "composer-2.11.4-ast2.tar.gz",
+          "path": "composer",
+          "size": 1007151,
+          "sha256": "0b779d8e476400b73a71e1fe5c36cad7067d255a3cc28ed23840134791c7acd8",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/composer/composer/releases/download/2.11.4/composer.phar"
+        }
+      ],
+      "mongodb": [
+        {
+          "version": "7.0.14-ast2",
+          "filename": "mongodb-7.0.14-ast2.tar.gz",
+          "path": "bin/mongod",
+          "size": 73440926,
+          "sha256": "079137578f52c30045a8be09c8dc64b1fea3fc407579f75537e21c0d155ea1f6",
+          "tag": "runtime-1797255215944",
+          "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-7.0.14.tgz"
+        }
+      ],
+      "mysql": [
+        {
+          "version": "8.4.13-ast2",
+          "filename": "mysql-8.4.13-ast2.tar.gz",
+          "path": "bin/mysqld",
+          "size": 176764082,
+          "sha256": "5cae527ea1593278812ded5b86ce642f068a007241ecbfae40003cd5179007d4",
+          "tag": "runtime-1797255215944",
+          "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13-macos15-arm64.tar.gz"
+        }
+      ],
+      "redis": [
+        {
+          "version": "7.4.2-ast2",
+          "filename": "redis-7.4.2-ast2.tar.gz",
+          "path": "bin/redis-server",
+          "size": 1221718,
+          "sha256": "8031adf0cb1c3093c2a2f695cfc0866b5f646457a95c0692d6b61f939f6b94d7",
+          "tag": "runtime-1797255215944",
+          "url": "https://download.redis.io/releases/redis-7.4.2.tar.gz"
+        }
+      ],
+      "memcached": [
+        {
+          "version": "1.6.38-ast2",
+          "filename": "memcached-1.6.38-ast2.tar.gz",
+          "path": "bin/memcached",
+          "size": 186651,
+          "sha256": "d110ba586512f32bf5f7f00b21841546954ba4523c09211c06eb39041f57208b",
+          "tag": "runtime-1797255215944",
+          "url": "https://www.memcached.org/files/memcached-1.6.38.tar.gz"
+        },
+        {
+          "version": "1.6.39-ast2",
+          "filename": "memcached-1.6.39-ast2.tar.gz",
+          "path": "bin/memcached",
+          "size": 186713,
+          "sha256": "9f45f9a9801c77c342d5d04436a636a0253f18fbbed1290929bae442591c2740",
+          "tag": "runtime-1797255215944",
+          "url": "https://www.memcached.org/files/memcached-1.6.39.tar.gz"
+        }
+      ],
+      "httpd": [
+        {
+          "version": "2.4.66-ast2",
+          "filename": "httpd-2.4.66-ast2.tar.gz",
+          "path": "bin/httpd",
+          "size": 9539595,
+          "sha256": "5388e08d6ea6781dffbb5c33ce19dabcee90169a0952058bbdc66f410fa063b6",
+          "tag": "runtime-1797255215944",
+          "url": "https://archive.apache.org/dist/httpd/httpd-2.4.66.tar.gz"
+        }
+      ],
+      "nginx": [
+        {
+          "version": "1.28.2-ast2",
+          "filename": "nginx-1.28.2-ast2.tar.gz",
+          "path": "sbin/nginx",
+          "size": 3175999,
+          "sha256": "cd5abd57103545c92035625de11944da10b55538e2120d5d187dd8a41e1400b8",
+          "tag": "runtime-1797255215944",
+          "url": "https://nginx.org/download/nginx-1.28.2.tar.gz"
+        }
+      ],
+      "git": [
+        {
+          "version": "2.51.2-ast2",
+          "filename": "git-2.51.2-ast2.tar.gz",
+          "path": "bin/git",
+          "size": 12646462,
+          "sha256": "488b03ec59bc7c79275d285a1a2e1275700953a572c8e6483ef3eecfae410635",
+          "tag": "runtime-1797255215944",
+          "url": "https://www.kernel.org/pub/software/scm/git/git-2.51.2.tar.gz"
+        }
+      ],
+      "valkey": [
+        {
+          "version": "8.1.4-ast2",
+          "filename": "valkey-8.1.4-ast2.tar.gz",
+          "path": "bin/valkey-server",
+          "size": 1214891,
+          "sha256": "2d79134225dcd379fda81ffcae774bf3cb674b68cc11a9e9789e08ab130b863c",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/valkey-io/valkey/archive/refs/tags/8.1.4.tar.gz"
+        }
+      ],
+      "mariadb": [
+        {
+          "version": "11.8.3-ast2",
+          "filename": "mariadb-11.8.3-ast2.tar.gz",
+          "path": "bin/mariadbd",
+          "size": 12550906,
+          "sha256": "239952113150f4c80b35bc95b1e9d6f3907aeebc5ac574de6a84e55c806b69a4",
+          "tag": "runtime-1797255215944",
+          "url": "https://archive.mariadb.org/mariadb-11.8.3/source/mariadb-11.8.3.tar.gz"
+        }
+      ],
+      "php": [
+        {
+          "version": "8.4.15-ast2",
+          "filename": "php-8.4.15-ast2.tar.gz",
+          "path": "bin/php-fpm",
+          "size": 18638149,
+          "sha256": "78f57413b4558aef5517b31e69b48db357c591ab4574fa24954b062991df90b4",
+          "tag": "runtime-1797255215944",
+          "url": "https://www.php.net/distributions/php-8.4.15.tar.gz"
+        }
+      ],
+      "mailpit": [
+        {
+          "version": "v1.35.1-ast2",
+          "filename": "mailpit-v1.35.1-ast2.tar.gz",
+          "path": "mailpit",
+          "size": 11155045,
+          "sha256": "a87cd32c3eb9435f9929e4f5784d6bf3e1df33a81a2c98524639c518ae71db47",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/axllent/mailpit/releases/tag/v1.35.1"
+        }
+      ],
+      "caddy": [
+        {
+          "version": "v2.11.9-ast2",
+          "filename": "caddy-v2.11.9-ast2.tar.gz",
+          "path": "caddy",
+          "size": 17946091,
+          "sha256": "082fce49b56578c3d1bb2ca08a0910f0af6c3f94d4b92299bf285caeb3cc042e",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/caddyserver/caddy/releases/tag/v2.11.9"
+        }
+      ],
+      "gh": [
+        {
+          "version": "v2.107.0-ast2",
+          "filename": "gh-v2.107.0-ast2.tar.gz",
+          "path": "gh_2.107.0_macOS_arm64/bin/gh",
+          "size": 14781757,
+          "sha256": "ea73db1499cf5bb2a76e508e9daf2f20df8047b4b2b84ccf21238e60c4b62d1c",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_macOS_arm64.zip"
+        }
+      ],
+      "mkcert": [
+        {
+          "version": "v1.4.4-ast2",
+          "filename": "mkcert-v1.4.4-ast2.tar.gz",
+          "path": "mkcert",
+          "size": 3000604,
+          "sha256": "50aeede2047b27f5ea060804d9ef88a87c07fb4268f9e686b08b5796539cedcb",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/FiloSottile/mkcert/releases/download/v1.4.4/mkcert-v1.4.4-darwin-arm64"
+        }
+      ],
+      "phpunit": [
+        {
+          "version": "12.5.48-ast2",
+          "filename": "phpunit-12.5.48-ast2.tar.gz",
+          "path": "phpunit",
+          "size": 1042961,
+          "sha256": "31dc6b19548254ca0be6a0201c78a6ab78fdb552c6e6edbb586715b11dbbd29c",
+          "tag": "runtime-1797255215944",
+          "url": "https://phar.phpunit.de/phpunit-12.5.48.phar"
+        }
+      ],
+      "ftp": [
+        {
+          "version": "1.73.2-ast2",
+          "filename": "ftp-1.73.2-ast2.tar.gz",
+          "path": "rclone-v1.73.2-osx-arm64/rclone",
+          "size": 31598013,
+          "sha256": "cc97d8d97711f778543c913b0f713b55ba3eff780cdeaa6b5c769a0532af3a31",
+          "tag": "runtime-1797255215944",
+          "url": "https://downloads.rclone.org/v1.73.2/rclone-v1.73.2-osx-arm64.zip"
+        }
+      ],
+      "pnpm": [
+        {
+          "version": "10.32.1-ast2",
+          "filename": "pnpm-10.32.1-ast2.tar.gz",
+          "path": "commands/pnpm",
+          "size": 5252005,
+          "sha256": "8a2bb04480f8bb125698ad3805018cdf96ded24c2a14565c1530f9d79cfd30d0",
+          "tag": "runtime-1797255215944",
+          "url": "https://registry.npmjs.org/pnpm/-/pnpm-10.32.1.tgz"
+        }
+      ],
+      "yarn": [
+        {
+          "version": "v1.22.22-ast2",
+          "filename": "yarn-v1.22.22-ast2.tar.gz",
+          "path": "commands/yarn",
+          "size": 1404367,
+          "sha256": "f81db9e9875eb1efefe2b08da47bc1ccb431cc372610476dc0e89484ac76d374",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/yarnpkg/yarn/releases/download/v1.22.22/yarn-v1.22.22.tar.gz"
+        }
+      ],
+      "codex": [
+        {
+          "version": "v0.177.4-ast2",
+          "filename": "codex-v0.177.4-ast2.tar.gz",
+          "path": "commands/codex",
+          "size": 120697503,
+          "sha256": "567c5710a01fc73010300bdea3a0a6b690b7af35cc491e8eff76ee301b70819d",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-aarch64-apple-darwin.tar.gz"
+        }
+      ],
+      "adminer": [
+        {
+          "version": "6.3.2-ast2",
+          "filename": "adminer-6.3.2-ast2.tar.gz",
+          "path": "adminer.php",
+          "size": 329239,
+          "sha256": "889ecd35a272e06fc8d4e11862c074d184cfe963639c23801f33b3ce8aa2d5a5",
+          "tag": "runtime-1797255215944",
+          "url": "https://github.com/vrana/adminer/releases/download/v6.3.2/adminer-6.3.2.php"
+        }
+      ],
+      "phpmyadmin": [
+        {
+          "version": "5.2.3-ast2",
+          "filename": "phpmyadmin-5.2.3-ast2.tar.gz",
+          "path": "phpMyAdmin-5.2.3-all-languages/index.php",
+          "size": 16228681,
+          "sha256": "f07d040e8f33b6b261c982f140685fd3ba26c977c0de794c91065c0f6c7867a6",
+          "tag": "runtime-1797255215944",
+          "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.tar.gz"
         }
       ]
     },
@@ -135,5 +408,5 @@
       ]
     }
   },
-  "signature": "fjMfNJLmStWhwZgvy2KCMN6GD0cEHEWNt0H6hPR0W06cpVkXQc+exQXqeaHw8ryl1ElUHMyydgBbTqYKK3EPBg=="
+  "signature": "z1KJ42tSeM66IcmDoW0UGOxsuPHy6mOjQaoE/6qmLCMYnsdBLKUsYdyjA9Y5jcxDfDvz+ct/TFs1aMRooO45AQ=="
 }

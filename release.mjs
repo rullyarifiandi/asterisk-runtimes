@@ -69,6 +69,16 @@ function retrieve(url, out) {
   );
   return fs.readFileSync(out);
 }
+function signingKey() {
+  const key = crypto.createPrivateKey(
+    fs.readFileSync(
+      process.env.ASTERISK_SIGNING_KEY ||
+        join(homedir(), ".asterisk-runtime-publisher", "signing.pem"),
+    ),
+  );
+  assert(crypto.createPublicKey(key).equals(crypto.createPublicKey(pub)));
+  return key;
+}
 function stage() {
   assert(
     specs.length,
@@ -77,13 +87,7 @@ function stage() {
   const doc = fs.existsSync(file)
     ? verified(fs.readFileSync(file))
     : { schema: 1, revision: 0, platforms: {} };
-  const key = crypto.createPrivateKey(
-    fs.readFileSync(
-      process.env.ASTERISK_SIGNING_KEY ||
-        join(homedir(), ".asterisk-runtime-publisher", "signing.pem"),
-    ),
-  );
-  assert(crypto.createPublicKey(key).equals(crypto.createPublicKey(pub)));
+  const key = signingKey();
   assert(Date.now() > doc.revision);
   doc.revision = Date.now();
   const tag = "runtime-" + doc.revision;
@@ -177,6 +181,192 @@ function stage() {
   fs.renameSync(file + ".tmp", file);
   console.log("Tag", tag);
 }
+const inventoryFile = "staged.json";
+const reviewed = new Set(
+  "adminer caddy cloudflared codex composer ftp gh git httpd mailpit mariadb memcached mkcert mongodb mysql nginx php phpmyadmin phpunit pnpm postgresql@17 redis valkey yarn".split(
+    " ",
+  ),
+);
+function fingerprint(filename) {
+  const hash = crypto.createHash("sha256"),
+    buf = Buffer.allocUnsafe(2 ** 20);
+  const fd = fs.openSync(filename, "r");
+  let size = 0;
+  try {
+    for (;;) {
+      const n = fs.readSync(fd, buf);
+      if (!n) break;
+      hash.update(buf.subarray(0, n));
+      size += n;
+    }
+  } finally {
+    fs.closeSync(fd);
+  }
+  assert(size > 0 && size < 2 ** 31);
+  return { size, sha256: hash.digest("hex") };
+}
+function expectedAssets(doc, inventory) {
+  const { tag, sources, signature } = inventory;
+  assert.equal(tag, "runtime-" + doc.revision);
+  assert(
+    crypto.verify(
+      null,
+      Buffer.from(JSON.stringify({ tag, sources })),
+      pub,
+      Buffer.from(signature, "base64"),
+    ),
+    "Invalid source signature",
+  );
+  const required = new Set(["sources-native.tar"]);
+  const expected = new Map();
+  for (const [platform, entries] of Object.entries(doc.platforms)) {
+    for (const [id, versions] of Object.entries(entries)) {
+      for (const v of versions.filter((item) => item.tag === tag)) {
+        assert(reviewed.has(id) && platform === "darwin-arm64");
+        const version = v.version.replace(/^v/, "").replace(/-ast[0-9]+$/, "");
+        const base = id.split("@")[0];
+        if (
+          [
+            "postgresql",
+            "mariadb",
+            "mysql",
+            "phpmyadmin",
+            "mongodb",
+            "redis",
+          ].includes(base)
+        ) {
+          const ext =
+            base === "postgresql"
+              ? "tar"
+              : base === "phpmyadmin"
+                ? "tar.xz"
+                : "tar.gz";
+          required.add("sources-" + base + "-" + version + "." + ext);
+        }
+        const asset = platform + "-" + v.filename;
+        assert(!expected.has(asset));
+        expected.set(asset, v);
+      }
+    }
+  }
+  assert(expected.size);
+  assert.deepEqual(
+    Object.keys(sources).sort(),
+    [...required].sort(),
+    "Missing or unexpected source archives",
+  );
+  for (const [name, value] of Object.entries(sources))
+    expected.set(name, value);
+  return expected;
+}
+function stageAssets() {
+  const [folder, rows, tag] = specs;
+  assert(
+    specs.length === 3 && /^runtime-\d{13}$/.test(tag),
+    "Use prepare-assets <folder> <rows.json> <runtime-tag>",
+  );
+  const doc = verified(fs.readFileSync(file));
+  const revision = Number(tag.slice(8));
+  assert(revision > doc.revision && revision <= Date.now());
+  doc.revision = revision;
+  const key = signingKey();
+  const packages = JSON.parse(fs.readFileSync(rows));
+  for (const [platform, entries] of Object.entries(packages)) {
+    assert.equal(platform, "darwin-arm64");
+    for (const [id, list] of Object.entries(entries)) {
+      assert(reviewed.has(id), id);
+      const versions = (doc.platforms[platform][id] ??= []);
+      const fresh = [];
+      for (const { filename, version, path, url } of list) {
+        assert(/^v?\d+(?:\.\d+)+-ast[1-9]\d*$/.test(version));
+        assert.equal(filename, id + "-" + version + ".tar.gz");
+        assert(
+          ![...versions, ...fresh].some((v) => v.version === version),
+          "Duplicate version",
+        );
+        assert(
+          /^[a-zA-Z0-9._+@/-]+$/.test(path) &&
+            path.split("/").every((p) => p && p !== "." && p !== ".."),
+        );
+        const origin = new URL(url);
+        assert(
+          origin.protocol === "https:" &&
+            !origin.username &&
+            !origin.password &&
+            !origin.search &&
+            !origin.hash,
+        );
+        const local = join(folder, platform + "-" + filename);
+        const files = exec("tar", ["tf", local], {
+          encoding: "utf8",
+          maxBuffer: 16e6,
+        }).split("\n");
+        assert(
+          files.includes(path) &&
+            files.includes("ASTERISK-NOTICES/DISTRIBUTION.txt"),
+          filename,
+        );
+        assert(
+          files.every(
+            (p) => !p.startsWith("/") && !p.split("/").includes(".."),
+          ),
+        );
+        fresh.push({
+          version,
+          filename,
+          path,
+          ...fingerprint(local),
+          tag,
+          url,
+        });
+      }
+      versions.unshift(...fresh);
+    }
+  }
+  const sources = Object.fromEntries(
+    fs
+      .readdirSync(folder)
+      .filter((f) => f.startsWith("sources-"))
+      .sort()
+      .map((f) => [f, fingerprint(join(folder, f))]),
+  );
+  const inventory = {
+    tag,
+    sources,
+    signature: crypto
+      .sign(null, Buffer.from(JSON.stringify({ tag, sources })), key)
+      .toString("base64"),
+  };
+  const assets = expectedAssets(doc, inventory);
+  assert.deepEqual([...assets.keys()].sort(), fs.readdirSync(folder).sort());
+  doc.signature = crypto.sign(null, payload(doc), key).toString("base64");
+  for (const [name, data] of [
+    [inventoryFile, inventory],
+    [file, doc],
+  ]) {
+    fs.writeFileSync(name + ".tmp", JSON.stringify(data, null, 2) + "\n");
+    fs.renameSync(name + ".tmp", name);
+  }
+  console.log(tag, assets.size, "assets signed");
+}
+function checkDraft(doc, inventory, gh) {
+  const assets = expectedAssets(doc, inventory);
+  for (const name of [file, inventoryFile]) assets.set(name, fingerprint(name));
+  const draft = JSON.parse(
+    gh("release", "view", inventory.tag, "--json", "isDraft,assets"),
+  );
+  assert(draft.isDraft);
+  assert.equal(draft.assets.length, assets.size);
+  for (const { name, state, size, digest } of draft.assets) {
+    const wanted = assets.get(name);
+    assert(wanted && state === "uploaded", name);
+    assert.equal(size, wanted.size, name);
+    assert.equal(digest, "sha256:" + wanted.sha256, name);
+    assets.delete(name);
+  }
+  assert.equal(assets.size, 0);
+  console.log("Verified draft", inventory.tag, draft.assets.length, "assets");
+}
 function publish() {
   const doc = verified(fs.readFileSync(file)),
     tag = "runtime-" + doc.revision;
@@ -205,6 +395,18 @@ function publish() {
             v,
           );
   }
+  const inventory = fs.existsSync(inventoryFile)
+    ? JSON.parse(fs.readFileSync(inventoryFile))
+    : null;
+  if (inventory?.tag === tag) {
+    checkDraft(doc, inventory, gh);
+    if (mode === "publish")
+      console.log(
+        gh("release", "edit", tag, "--verify-tag", "--draft=false", "--latest"),
+      );
+    return;
+  }
+  assert(mode !== "check-draft", "Expected a signed inventory for this tag");
   const assets = [];
   for (const [platform, entries] of Object.entries(doc.platforms))
     for (const versions of Object.values(entries))
@@ -235,8 +437,9 @@ function publish() {
 }
 try {
   if (mode === "prepare") stage();
-  else if (mode === "publish") publish();
-  else throw Error("Expected prepare or publish");
+  else if (mode === "prepare-assets") stageAssets();
+  else if (mode === "publish" || mode === "check-draft") publish();
+  else throw Error("Expected prepare, prepare-assets, check-draft or publish");
 } finally {
   fs.rmSync(dir, { recursive: true, force: true });
 }
