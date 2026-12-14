@@ -367,7 +367,13 @@ for (const [id, list] of Object.entries({
         if (row === list[0]) await smoke(id, bin);
         console.log("PASS", id, row.version);
       } catch (err) {
-        console.error("FAIL", id, row.version, err.message.slice(0, 480));
+        console.error(
+          "FAIL",
+          id,
+          row.version,
+          err.message.slice(0, 480),
+          String(err.stdout || "").slice(0, 390),
+        );
         process.exitCode = 1;
       }
     });

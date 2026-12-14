@@ -76,13 +76,45 @@ module.exports = async function probe(id, bin, root, run) {
         throw Error("HTTP " + r.status);
     };
   switch (id) {
+    case "ftp":
+      args = [
+        "serve",
+        "ftp",
+        dir,
+        "--addr",
+        addr,
+        "--public-ip",
+        host,
+        "--user",
+        "runner",
+        "--pass",
+        require("node:crypto").randomBytes(16).toString("hex"),
+        "--config",
+        win ? "NUL" : "/dev/null",
+      ];
+      check = () => tcp(port, "QUIT\r\n", "220");
+      break;
+    case "mercure":
+      env.AST_MERCURE_SECRET = require("node:crypto")
+        .randomBytes(32)
+        .toString("hex");
+      fs.writeFileSync(
+        conf,
+        "{\n admin off\n auto_https off\n}\nhttp://" +
+          addr +
+          " {\n bind 127.0.0.1\n mercure {\n issuer https://localhost {\n publisher {\n jwt {env.AST_MERCURE_SECRET} HS256\n }\n subscriber {\n jwt {env.AST_MERCURE_SECRET} HS256\n }\n }\n }\n respond / runtime-ok 200\n}\n",
+      );
+      args = ["run", "--config", conf, "--adapter", "caddyfile"];
+      break;
     case "php": {
       if (basename(bin) === "php") return;
       const file = join(dir, "index.php");
       fs.writeFileSync(file, '<?php echo "runtime-ok";');
       fs.writeFileSync(
         conf,
-        "[global]\nerror_log = /dev/stderr\n[www]\nlisten = " +
+        '[global]\nerror_log = "' +
+          join(dir, "fpm.log") +
+          '"\n[www]\nlisten = ' +
           addr +
           "\npm = ondemand\npm.max_children = 2\ncatch_workers_output = yes\n",
       );
@@ -94,11 +126,13 @@ module.exports = async function probe(id, bin, root, run) {
       fs.mkdirSync(join(dir, "logs"));
       fs.writeFileSync(
         conf,
-        "daemon off;error_log stderr;pid nginx.pid;events{}http{access_log off;client_body_temp_path body;proxy_temp_path proxy;fastcgi_temp_path fastcgi;uwsgi_temp_path uwsgi;scgi_temp_path scgi;server{listen " +
+        "daemon off;error_log stderr;pid nginx.pid;events{}http{access_log off;client_body_temp_path body;proxy_temp_path proxy;fastcgi_temp_path fastcgi;" +
+          (win ? "uwsgi_temp_path uwsgi;scgi_temp_path scgi;" : "") +
+          "server{listen " +
           addr +
           "; return 200 runtime-ok;}}",
       );
-      args = ["-p", norm(dir) + "/", "-c", norm(conf), "-e", "stderr"];
+      args = ["-p", "./", "-c", "config", "-e", "stderr"];
       break;
     case "httpd": {
       fs.writeFileSync(join(dir, "index.html"), "runtime-ok");
@@ -153,8 +187,13 @@ module.exports = async function probe(id, bin, root, run) {
           init,
           win
             ? [db]
-            : [...args.slice(0, 3), "--auth-root-authentication-method=normal"],
-          { timeout: 90000 },
+            : [
+                "--no-defaults",
+                "--basedir=.",
+                db,
+                "--auth-root-authentication-method=normal",
+              ],
+          { timeout: 90000, cwd: base },
         );
       }
       check = () => {
@@ -207,6 +246,7 @@ module.exports = async function probe(id, bin, root, run) {
   }
   const child = spawn(bin, args, {
     cwd: dir,
+    detached: !win,
     env,
     stdio: ["ignore", "pipe", "pipe"],
   });
@@ -228,6 +268,14 @@ module.exports = async function probe(id, bin, root, run) {
     }
     throw Error(String(child.exitCode) + " " + log.slice(-280) + " " + last);
   } finally {
-    if (child.exitCode === null) child.kill("SIGKILL");
+    if (child.pid && !win) {
+      try {
+        process.kill(-child.pid, "SIGKILL");
+      } catch (e) {
+        if (e.code !== "ESRCH") throw e;
+      }
+    } else if (child.exitCode === null) child.kill("SIGKILL");
+    child.stdout.destroy();
+    child.stderr.destroy();
   }
 };
