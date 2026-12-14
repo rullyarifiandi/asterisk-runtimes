@@ -336,7 +336,10 @@ for (const [id, list] of Object.entries({
           ].includes(id)
         ) {
           const php = await install("php", extra.packages.php[0]);
-          run(join(dirname(php), "php" + suffix), ["-l", bin]);
+          const cli = join(dirname(php), "php" + suffix);
+          run(cli, ["-l", bin]);
+          if (["adminer", "phpmyadmin"].includes(id))
+            await probe(id, bin, root, run, cli);
         } else {
           const flag =
             {
@@ -370,7 +373,11 @@ for (const [id, list] of Object.entries({
               row.version.split("-ast")[0],
             );
         }
-        if (row === list[0] || id === "php") await probe(id, bin, root, run);
+        if (
+          !["adminer", "phpmyadmin"].includes(id) &&
+          (row === list[0] || id === "php")
+        )
+          await probe(id, bin, root, run);
         if (row === list[0]) await smoke(id, bin);
         console.log("PASS", id, row.version);
       } catch (err) {

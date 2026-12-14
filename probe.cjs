@@ -55,7 +55,7 @@ function tcp(port, msg, match) {
   });
 }
 let next = 40210;
-module.exports = async function probe(id, bin, root, run) {
+module.exports = async function probe(id, bin, root, run, cli) {
   const dir = fs.mkdtempSync(join(root, "test-")),
     port = String(next++),
     addr = host + ":" + port,
@@ -76,6 +76,50 @@ module.exports = async function probe(id, bin, root, run) {
         throw Error("HTTP " + r.status);
     };
   switch (id) {
+    case "phpmyadmin":
+    case "adminer": {
+      const ext = join(dirname(cli), "ext");
+      args = win
+        ? [
+            "-d",
+            "extension_dir=" + ext,
+            ...[
+              "mysqli",
+              "mbstring",
+              "openssl",
+              "curl",
+              "pdo_mysql",
+              "pdo_pgsql",
+              "zip",
+            ]
+              .filter((x) => fs.existsSync(join(ext, "php_" + x + ".dll")))
+              .flatMap((x) => ["-d", "extension=" + x]),
+          ]
+        : [];
+      args.push("-S", addr, "-t", dirname(bin));
+      if (id === "adminer") args.push(bin);
+      bin = cli;
+      check = async () => {
+        const res = await fetch("http://" + addr + "/", {
+          signal: AbortSignal.timeout(3000),
+        });
+        const body = await res.text();
+        if (
+          !res.ok ||
+          !body.toLowerCase().includes(id) ||
+          !body.toLowerCase().includes("password")
+        )
+          throw Error(
+            res.status +
+              " " +
+              body
+                .replace(/<[^>]*>/g, "")
+                .trim()
+                .slice(0, 170),
+          );
+      };
+      break;
+    }
     case "ftp":
       args = [
         "serve",

@@ -83,13 +83,13 @@ The latest runtime release adds 25 Apple Silicon builds across PHP, Apache HTTP 
 
 ## Windows and Linux x64
 
-Asterisk Desktop 0.7.2 for Windows x64 and Linux x64 uses a separate signed supplemental catalog per platform. Both use the existing Node.js, Go and SQLite release assets. Additional downloads come directly from project or community release pages on GitHub. The endpoint, executable path, version, digest and platform are signed. Each app also includes a copy of its index for offline listing.
+Desktop 0.7.3 includes a signed supplemental index per platform. Older clients retain the original indexes. Downloads are pinned to GitHub release URLs and SHA-256 digests. Counts include Node.js, Go and SQLite from the primary catalog. The available package IDs match the macOS download policy. Version coverage varies.
 
-| Target | Index | Packages including the three shared runtimes | Version entries |
-| --- | --- | --- | --- |
-| Windows x64 | [win32-x64](./upstream-win32-x64.json) | 25 | 126 |
-| Linux x64 | [linux-x64](./upstream-linux-x64.json) | 25 | 128 |
+| Target | Index | Packages | Versions | FastCGI | pgvector | PostGIS |
+| --- | --- | ---: | ---: | --- | --- | --- |
+| Windows x64 | [win32-x64](./upstream-win32-x64-v2.json) | 43 | 182 | PHP-CGI | PG 16–18 | PG 17 |
+| Linux x64 | [linux-x64](./upstream-linux-x64-v2.json) | 43 | 162 | PHP-FPM on ast3 builds | PG 15–19 | PG 15–18 |
 
-The Windows PHP build includes CGI and CLI. Linux PHP uses the CLI and built-in development server. Sites with PHP-FPM need a separate FastCGI installation. PostgreSQL uses separate data directories by major version. Check extensions before migrating. The PostgreSQL archive also supplies the optional CLI tools. Node includes npm.
+Select PostgreSQL 17.12-ast3 for both extensions on either platform. Each extension has a separate signed download reference. Enable extensions per database. Back up before switching database versions. Windows MariaDB 13.2.1 is a preview. Mongo Express requires a separately managed MongoDB instance.
 
-[Native checks](https://github.com/rullyarifiandi/asterisk-runtimes/actions/workflows/platforms.yml) verify both signatures and download checksums on Windows Server 2025 and Ubuntu 24.04. They exercise all listed PHP, PostgreSQL server and Node versions and the first listed version of each other package. Service probes check local HTTP responses, PostgreSQL executes a query, and the PHP scripts are syntax checked. These checks cover the selected release files independently of the desktop installer and GUI.
+[Native checks](https://github.com/rullyarifiandi/asterisk-runtimes/actions/workflows/platforms.yml) cover every listed PHP, PostgreSQL server and Node version and the first entry of each other package on Windows Server 2025 and Ubuntu 24.04. Tests include SQL, vector distance, geometry, FastCGI, cache, FTP and HTTP probes. Some tools receive only a syntax or version check. These tests run independently of the desktop installer and GUI.
