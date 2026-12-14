@@ -16,7 +16,7 @@ jobs:
           persist-credentials: false
       - shell: pwsh
         run: |
-          cmake -S . -B build -A x64 -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DEVENT__DISABLE_OPENSSL=ON -DEVENT__DISABLE_TESTS=ON -DEVENT__DISABLE_SAMPLES=ON
+          cmake -S . -B build -A x64 "-DCMAKE_POLICY_VERSION_MINIMUM=3.5" -DEVENT__DISABLE_OPENSSL=ON -DEVENT__DISABLE_TESTS=ON -DEVENT__DISABLE_SAMPLES=ON
           cmake --build build --config Release --parallel 4 --target event_core_shared
           mkdir artifacts
           Copy-Item LICENSE artifacts
