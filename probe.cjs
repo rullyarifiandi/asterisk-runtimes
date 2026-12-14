@@ -96,6 +96,23 @@ module.exports = async function probe(id, bin, root, run, cli) {
               .flatMap((x) => ["-d", "extension=" + x]),
           ]
         : [];
+      // Keep PHP 8.6 deprecation notices out of the response and session headers.
+      if (id === "phpmyadmin")
+        args.push(
+          "-d",
+          "display_errors=0",
+          "-d",
+          "log_errors=1",
+          "-d",
+          "error_reporting=E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED",
+        );
+      if (id === "phpmyadmin")
+        fs.writeFileSync(
+          join(dirname(bin), "config.inc.php"),
+          "<?php\n$cfg['blowfish_secret'] = '" +
+            require("node:crypto").randomBytes(16).toString("hex") +
+            "';\n$cfg['Servers'][1] = ['auth_type'=>'cookie','host'=>'127.0.0.1','port'=>3307];",
+        );
       args.push("-S", addr, "-t", dirname(bin));
       if (id === "adminer") args.push(bin);
       bin = cli;
